@@ -4448,6 +4448,53 @@
         "stem-toys"
       ],
       "moq": 576
+    },
+    {
+      "id": "9183968000049",
+      "title": "Auto-Fire Pistol Water Gun, Blink Muzzle, 40 Min Run",
+      "handle": "auto-fire-pistol-water-gun-blink-muzzle",
+      "body_html": "<p>A 21.5 cm pistol-format electric water gun with a drum magazine at the grip, a blink-flash muzzle and continuous fire on one press. 7-8 m range, about 40 minutes of play per charge, USB rechargeable. USD 2.16 at MOQ 288.</p>\n\n<h3>What \"blink muzzle\" means</h3>\n<p>The muzzle carries a strobe LED that fires with the water stream. In daylight it reads as a bright flash at the tip; in the product photography on this page it looks like a flame, which is how the item is marketed. What a customer actually gets is water plus a fast white flash — worth knowing before you reproduce the flame look on your own listing.</p>\n\n<h3>The drum and the trigger</h3>\n<p>One press runs the pump continuously, so the stream does not stutter between shots; the drum magazine hangs under the grip and refills from a tap. The tank is described by the factory as double-sealed, which is the part that matters for a toy that lives on a lawn.</p>\n\n<h3>Three things the factory note tells a buyer</h3>\n<p><strong>The battery bay is screw-secured.</strong> That is a safety feature, not an inconvenience: a cell a child can open is a swallow hazard, and the screw is what keeps the product inside most markets' rules. Do not swap it for a snap cover.</p>\n<p><strong>Do not submerge it.</strong> The factory's own instruction is to avoid long immersion — spray and splashing are fine, a bucket is not. Put that on your listing if you sell direct, because \"water gun\" invites the assumption that it is waterproof.</p>\n<p><strong>Play time is about 40 minutes per charge.</strong> Charge time is not stated in our record, and the record carries two different capacity figures for the cell, so we are deliberately not printing a mAh number on this page. If you need the capacity for your own listing, ask us and we will open a unit and photograph the cell.</p>\n\n<h3>Colourways</h3>\n<p>The gun shown is the translucent blue version. The box side panel illustrates four colourways (blue, graphite, purple and red), but our record does not name a colour for this item number. Confirm the colour with us before you print your packaging — a carton of 96 is normally run in a single colour.</p>\n\n<h3>Shipping a lithium toy</h3>\n<p>The cell makes this a UN3481 lithium battery product: sea freight is straightforward, air and express need the battery declared, and carriers usually ask for the cell specification and the Watt-hour rating. We will send the battery documentation with the quotation. Our guide to <a href=\"/blog/battery-toys-un383-air-freight/\">shipping battery toys under UN383 and air freight rules</a> covers what each mode requires.</p>\n\n<h3>Freight</h3>\n<p>One carton holds 96 guns at 0.231 CBM, which is 0.0024 CBM per piece. The MOQ of 288 pcs is exactly three cartons, or 0.69 CBM — a pallet, not a container decision. A 40HQ at a practical 68 CBM usable takes about 294 cartons, roughly 28,000 guns, of this line alone.</p>\n\n<h3>Testing</h3>\n<p>Our record carries no test report for this item, so the specification below reads \"testing on request\" rather than a claim we cannot evidence. A water gun with a lithium cell is normally tested as a toy (EN71 / ASTM F963) plus a battery transport report; the screw-secured bay is also a point an inspector will check. Tell us the destination market and we will quote the right scope on a sample before production.</p>\n\n<h3>Specification</h3>\n<table class=\"spec-table\">\n<tbody>\n<tr><td>Item No.</td><td>S213244 / 2102</td></tr>\n<tr><td>Product Name</td><td>Auto-Fire Pistol Water Gun with Drum Magazine</td></tr>\n<tr><td>Set contents</td><td>Water gun, drum magazine, USB charging cable, rechargeable battery</td></tr>\n<tr><td>Product Size</td><td>21.5 x 11 x 22 cm</td></tr>\n<tr><td>Battery</td><td>3.7V lithium, USB rechargeable (capacity to be confirmed)</td></tr>\n<tr><td>Run Time</td><td>About 40 minutes per charge</td></tr>\n<tr><td>Range</td><td>7-8 m</td></tr>\n<tr><td>Muzzle</td><td>Strobe LED synchronized with the water stream</td></tr>\n<tr><td>Recommended Age</td><td>3+ (printed on the colour box)</td></tr>\n<tr><td>MOQ Minimum Order Quantity</td><td>288 PCS (3 cartons)</td></tr>\n<tr><td>Package Type</td><td>Colour box</td></tr>\n<tr><td>Packaging Size</td><td>21.8 x 6 x 18 cm</td></tr>\n<tr><td>Export Carton Qty</td><td>96 PCS / Carton</td></tr>\n<tr><td>Carton Dimension</td><td>75.5 x 46 x 66.5 cm</td></tr>\n<tr><td>Carton Volume</td><td>0.231 CBM / 8.15 Cuft</td></tr>\n<tr><td>Carton Gross Weight</td><td>24.5 KG</td></tr>\n<tr><td>Carton Net Weight</td><td>22.5 KG</td></tr>\n</tbody>\n</table>",
+      "vendor": "Kidtoy Factory",
+      "type": "Water Guns",
+      "tags": [
+        "Water Gun",
+        "Electric",
+        "Rechargeable",
+        "Drum Magazine",
+        "Summer",
+        "Wholesale"
+      ],
+      "price": 2.16,
+      "compare_at_price": null,
+      "images": [
+        {
+          "src": "/images/213244.webp",
+          "alt": "Translucent blue pistol water gun with drum magazine under the grip and a blinking muzzle flash, water splashing around the body"
+        },
+        {
+          "src": "/images/213244-1.webp",
+          "alt": "The blue blaster beside its colour box, 21.8 x 6 x 18 cm, printed 3+ and WATER GUN"
+        },
+        {
+          "src": "/images/213244-2.webp",
+          "alt": "Child firing the blue water gun in a sunny garden, water arcing from the muzzle"
+        },
+        {
+          "src": "/images/213244-3.webp",
+          "alt": "Colour box front panel showing the blaster, 3+ Ages and the four colourways on the side"
+        }
+      ],
+      "variants": [
+        {
+          "sku": "S213244",
+          "price": 2.16,
+          "inventory_quantity": 0
+        }
+      ],
+      "collections": [
+        "water-guns"
+      ],
+      "moq": 288
     }
   ],
   "collections": [
