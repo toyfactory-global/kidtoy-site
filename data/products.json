@@ -4495,6 +4495,57 @@
         "water-guns"
       ],
       "moq": 288
+    },
+    {
+      "id": "9183968000050",
+      "title": "83cm AK47 Electric Water Gun, Drum Magazine, Full Kit",
+      "handle": "83cm-ak47-electric-water-gun-drum-magazine",
+      "body_html": "<p>An 83 cm AK-pattern electric water blaster with a clear drum magazine and a modular USB battery. Holographic sight, folding stock and flash muzzle included. USD 13.60 at MOQ 90.</p>\n\n<h3>Why the size is the argument</h3>\n<p>At 83 cm this is a two-handed blaster, not a pistol: it is the item a parent buys when the child has outgrown the small guns, and the one that makes a photograph on a beach or at a pool party. The moulding is detailed — railed handguard, folding stock, dummy charging handle, red printed markings — and it is the detailing, not the length, that sells it at this price.</p>\n<p>The drum magazine is clear, so a buyer can see the water level without opening anything. That sounds trivial until you have owned a blaster where you cannot tell whether it is empty or broken.</p>\n\n<h3>What is in the box</h3>\n<p>The blaster, a folding stock, a flash muzzle, a holographic sight, the clear drum tank, a modular battery and a USB charging cable — the six parts the standard-kit strip on this page lists one by one. The fuller configuration shown further up adds a magnifying scope and a barrel light on top of those six.</p>\n<p>Our record does not state which of the two configurations this item number ships as, so confirm it before you order: the price and the carton are the same for both in our system, and a full-kit order needs the scope and torch costed in.</p>\n\n<h3>Battery and water</h3>\n<p>The battery is a modular pack that slides out of the stock and charges over USB — no separate charger to lose, and a spare pack can be swapped mid-game. Capacity and run time are not recorded for this item, so we are not printing a number; ask us and we will open a unit and photograph the cell label.</p>\n<p>Fill through the drum's fill port and seat it firmly: the drum is the part that leaks first on any blaster of this pattern, and a drum that is not clicked home will spray from the seam rather than the muzzle.</p>\n\n<h3>Two things on the artwork to check before you print your own</h3>\n<p><strong>The model designation is inconsistent.</strong> The hero image on this page says \"83cm Large AK47\"; the two neon renders say \"AK74\". The factory's own English name uses AK47. Pick one and use it everywhere — a listing that calls the same blaster both AK47 and AK74 reads as two products, and the search terms are different.</p>\n<p><strong>Two configurations, one item number.</strong> As above: standard kit and full kit are both illustrated. Confirm which you are buying.</p>\n\n<h3>Freight</h3>\n<p>One carton holds 18 blasters at 0.152 CBM, which is 0.0084 CBM per piece. The MOQ of 90 pcs is exactly five cartons, or 0.76 CBM — a pallet. A 40HQ at a practical 68 CBM usable takes about 447 cartons, roughly 8,000 blasters, of this line alone.</p>\n<p>Carton weights for this item are not recorded in our system, so we have left the gross and net weight rows out rather than guess. We will add them the moment the factory confirms; ask for them with the quotation.</p>\n\n<h3>Shipping a lithium toy</h3>\n<p>The modular pack makes this a UN3481 lithium battery product: sea freight is straightforward, air and express need the battery declared, and carriers usually ask for the cell specification and the Watt-hour rating. Our guide to <a href=\"/blog/battery-toys-un383-air-freight/\">shipping battery toys under UN383 and air freight rules</a> sets out what each mode needs.</p>\n\n<h3>Testing</h3>\n<p>Our record carries no test report for this item, so the specification reads \"testing on request\" rather than a claim we cannot evidence. Tell us the destination market and we will quote EN71, ASTM F963 or CPSIA scope on a sample before production, and send the report with the shipment.</p>\n\n<h3>Specification</h3>\n<table class=\"spec-table\">\n<tbody>\n<tr><td>Item No.</td><td>S214963 / ZB682</td></tr>\n<tr><td>Product Name</td><td>83cm AK-Pattern Electric Water Blaster, Drum Magazine</td></tr>\n<tr><td>Set contents</td><td>Blaster, folding stock, flash muzzle, holographic sight, drum tank, modular battery, USB cable</td></tr>\n<tr><td>Overall Length</td><td>83 cm (as printed on the product artwork)</td></tr>\n<tr><td>Battery</td><td>Modular pack, USB rechargeable (capacity not recorded)</td></tr>\n<tr><td>Fire Mode</td><td>Automatic and semi-automatic</td></tr>\n<tr><td>MOQ Minimum Order Quantity</td><td>90 PCS (5 cartons)</td></tr>\n<tr><td>Package Type</td><td>Colour box</td></tr>\n<tr><td>Export Carton Qty</td><td>18 PCS / Carton</td></tr>\n<tr><td>Carton Dimension</td><td>72.5 x 45.5 x 46 cm</td></tr>\n<tr><td>Carton Volume</td><td>0.152 CBM / 5.35 Cuft</td></tr>\n</tbody>\n</table>",
+      "vendor": "Kidtoy Factory",
+      "type": "Water Guns",
+      "tags": [
+        "Water Gun",
+        "Electric",
+        "AK47",
+        "Drum Magazine",
+        "Rechargeable",
+        "Wholesale"
+      ],
+      "price": 13.6,
+      "compare_at_price": null,
+      "images": [
+        {
+          "src": "/images/214963.webp",
+          "alt": "Child holding the 83 cm grey AK-pattern electric water blaster, 3-fold stock, with drum magazine, scope, holo sight and torch fitted"
+        },
+        {
+          "src": "/images/214963-1.webp",
+          "alt": "Standard kit laid out: blaster, stock, flash muzzle, holo sight, drum tank, modular battery and charging cable, with the blue version shown above"
+        },
+        {
+          "src": "/images/214963-2.webp",
+          "alt": "Full-kit configuration on a neon display stand with the laser dot and water jet visible"
+        },
+        {
+          "src": "/images/214963-3.webp",
+          "alt": "High rate of automatic fire shown as a lit water jet from the muzzle on a dark neon backdrop"
+        },
+        {
+          "src": "/images/214963-4.webp",
+          "alt": "Long-range shot angled upward, showing the holo sight, scope and drum tank on the grey blaster"
+        }
+      ],
+      "variants": [
+        {
+          "sku": "S214963",
+          "price": 13.6,
+          "inventory_quantity": 0
+        }
+      ],
+      "collections": [
+        "water-guns"
+      ],
+      "moq": 90
     }
   ],
   "collections": [
