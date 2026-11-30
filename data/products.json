@@ -4397,6 +4397,57 @@
         "water-guns"
       ],
       "moq": 240
+    },
+    {
+      "id": "9183968000048",
+      "title": "Four-in-a-Row Board Game, Heart Counters, 2-4 Players",
+      "handle": "four-in-a-row-board-game-heart-counters",
+      "body_html": "<p>A 15.8 cm tabletop four-in-a-row game: pink board slotted into a teal drip tray, red and green heart-shaped counters, two to four players, ages 3 and up. USD 0.83 at MOQ 576.</p>\n\n<h3>How it plays</h3>\n<p>Players take turns dropping a heart counter into a column. It falls to the lowest free slot, and the first to line up four of their colour — down, across or diagonally — wins. Same mechanic as the games everyone already knows, at a size that sits on a cafe table or in a party bag rather than a coffee table.</p>\n<p>The tray is not decoration: it catches the counters as they drop through, and lifts out so the set packs back into its 14.5 x 3.5 x 12 cm box without losing pieces.</p>\n\n<h3>The box says BINGO — read this before you print your own</h3>\n<p>The stock carton has \"BINGO GAME\" in large type across the top and \"4 IN A LINE\" smaller underneath, while the rules printed on the box describe four-in-a-row. To a shopper, \"bingo\" means a number-calling game with cards — it is a different product category, and it is a different search term.</p>\n<p>If you are selling it under your own brand, label it as four-in-a-row (or connect four style) rather than bingo. We can quote a private-label panel with the correct name before production; using the stock box as-is will pull the wrong traffic and generate the wrong expectations.</p>\n\n<h3>What is in the carton</h3>\n<p>The board, the drip tray and the counters in two colours. No batteries, no assembly, no loose printed rules to lose — the game is one moulded part plus counters, which is the reason it can retail at this price and survive a school fair.</p>\n\n<h3>Who it suits</h3>\n<p>Party bags and favours, classroom reward stock, restaurant kids' packs, and the impulse shelf next to a till. At USD 0.83 it is also a useful filler: 576 pcs is three cartons, under a cubic metre, so it can top up a container of larger goods without changing the loading plan.</p>\n\n<h3>Freight</h3>\n<p>One carton holds 192 sets at 0.268 CBM, which is 0.0014 CBM per set. The MOQ of 576 pcs is exactly three cartons, or 0.80 CBM. A 40HQ at a practical 68 CBM usable takes about 253 cartons — roughly 48,500 sets — of this line alone. Each carton carries two inner boxes, which matters if you distribute to shops that buy by the inner.</p>\n\n<h3>Testing</h3>\n<p>Our record carries no test report for this item, so the specification below reads \"testing on request\" rather than a claim we cannot evidence. A board game with small counters is usually tested as a toy (EN71 / ASTM F963) and the age grading drives the small-parts requirement — tell us the destination market and we will quote the right scope on a sample before production.</p>\n\n<h3>Specification</h3>\n<table class=\"spec-table\">\n<tbody>\n<tr><td>Item No.</td><td>S211625 / 633-82</td></tr>\n<tr><td>Product Name</td><td>Heart Four-in-a-Row Board Game</td></tr>\n<tr><td>Set contents</td><td>Game board, drip tray, red and green heart counters</td></tr>\n<tr><td>Product Size</td><td>15.8 x 9 x 9.5 cm</td></tr>\n<tr><td>Players</td><td>2-4</td></tr>\n<tr><td>Recommended Age</td><td>3+ (printed on the box)</td></tr>\n<tr><td>MOQ Minimum Order Quantity</td><td>576 PCS (3 cartons)</td></tr>\n<tr><td>Package Type</td><td>Colour box</td></tr>\n<tr><td>Packaging Size</td><td>14.5 x 3.5 x 12 cm</td></tr>\n<tr><td>Inner Boxes</td><td>2 per export carton</td></tr>\n<tr><td>Export Carton Qty</td><td>192 PCS / Carton</td></tr>\n<tr><td>Carton Dimension</td><td>68 x 42 x 94 cm</td></tr>\n<tr><td>Carton Volume</td><td>0.268 CBM / 9.47 Cuft</td></tr>\n<tr><td>Carton Gross Weight</td><td>23 KG</td></tr>\n<tr><td>Carton Net Weight</td><td>20.5 KG</td></tr>\n</tbody>\n</table>",
+      "vendor": "Kidtoy Factory",
+      "type": "Board Games",
+      "tags": [
+        "Board Game",
+        "Four in a Row",
+        "Strategy",
+        "Travel Game",
+        "Party Bag",
+        "Wholesale"
+      ],
+      "price": 0.83,
+      "compare_at_price": null,
+      "images": [
+        {
+          "src": "/images/211625.webp",
+          "alt": "Pink four-in-a-row board with heart-shaped red and green counters standing in a teal drip tray"
+        },
+        {
+          "src": "/images/211625-1.webp",
+          "alt": "The board and tray with dimensions marked: 15.8 cm wide, 9 cm deep, 9.5 cm high"
+        },
+        {
+          "src": "/images/211625-2.webp",
+          "alt": "Colour box beside the assembled board, printed AGES 3+, players 2-4 and 4 in a line"
+        },
+        {
+          "src": "/images/211625-3.webp",
+          "alt": "The colour box, 14.5 x 3.5 x 12 cm, showing the board and counters on the front panel"
+        },
+        {
+          "src": "/images/211625-4.webp",
+          "alt": "Box and board side by side, showing the game packs down into the tray"
+        }
+      ],
+      "variants": [
+        {
+          "sku": "S211625",
+          "price": 0.83,
+          "inventory_quantity": 0
+        }
+      ],
+      "collections": [
+        "stem-toys"
+      ],
+      "moq": 576
     }
   ],
   "collections": [
