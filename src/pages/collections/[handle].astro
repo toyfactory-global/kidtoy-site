@@ -109,7 +109,8 @@ const priceText =
       : `USD ${priceMin.toFixed(2)} – ${priceMax.toFixed(2)} per piece`;
 
 const collectionDesc = (() => {
-  const bits = [`${catProducts.length} wholesale lines in the ${collection.title.toLowerCase()} range, from our Chenghai factory (est. 2001).`];
+  const lineWord = catProducts.length === 1 ? 'line' : 'lines';
+  const bits = [`${catProducts.length} wholesale ${lineWord} in the ${collection.title.toLowerCase()} range, from our Chenghai factory (est. 2001).`];
   if (moqMin !== null) bits.push(moqMin === moqMax ? `MOQ ${moqMin} pcs.` : `MOQ ${moqMin}–${moqMax} pcs.`);
   if (priceText) bits.push(`FOB ${priceMin === priceMax ? `USD ${priceMin.toFixed(2)}` : `USD ${priceMin.toFixed(2)}–${priceMax.toFixed(2)}`}.`);
   bits.push('OEM/ODM available.');
@@ -163,7 +164,7 @@ if (cbmAvg && cartonsPer40) {
     </nav>
     <h1 class="text-3xl sm:text-4xl font-extrabold text-navy mb-2">{collection.title}</h1>
     <p class="text-gray-400 mb-4">
-      Factory direct wholesale &bull; {catProducts.length} lines &bull; {moqMin !== null ? (moqMin === moqMax ? `MOQ ${moqMin} pcs` : `MOQ ${moqMin}–${moqMax} pcs`) : 'MOQ quoted per item'} &bull; OEM/ODM supported
+      Factory direct wholesale &bull; {catProducts.length} {catProducts.length === 1 ? 'line' : 'lines'} &bull; {moqMin !== null ? (moqMin === moqMax ? `MOQ ${moqMin} pcs` : `MOQ ${moqMin}–${moqMax} pcs`) : 'MOQ quoted per item'} &bull; OEM/ODM supported
     </p>
 
     <!-- Editorial intro: these pages used to be a bare image wall -->

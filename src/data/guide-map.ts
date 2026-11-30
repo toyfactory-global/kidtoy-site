@@ -43,4 +43,11 @@ export const GUIDE_MAP: Record<string, GuideLink[]> = {
     { slug: 'kids-nail-polish-safety', title: 'Nail polish: what the limits really are' },
     { slug: 'wholesale-toy-price-points-by-channel', title: 'Price points by sales channel' },
   ],
+  'dollhouse': [
+    { slug: 'container-loading-calculation-cartons-cbm', title: 'How many cartons fit in a container' },
+    { slug: 'toy-moq-landed-cost-calculation', title: 'MOQ and landed cost, calculated' },
+    { slug: 'battery-toys-un383-air-freight', title: 'Button cells: shipping and paperwork' },
+    { slug: 'toy-age-grading-explained', title: 'Age grading, and what it changes' },
+    { slug: 'carton-drop-test-and-crushed-boxes', title: 'Drop tests and crushed cartons' },
+  ],
 };

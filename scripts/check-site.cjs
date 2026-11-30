@@ -521,7 +521,7 @@ function checkDeclaredFacts() {
 
   for (const c of collections) {
     const n = products.filter((p) => (p.collections || []).includes(c.handle)).length;
-    expect.push([`${c.handle} line count`, new RegExp(`${c.handle}[^\\n]*?—\\s*${n} lines`)]);
+    expect.push([`${c.handle} line count`, new RegExp(`${c.handle}[^\\n]*?—\\s*${n} lines?`)]);
   }
 
   const stale = expect.filter(([, re]) => !re.test(text)).map(([label]) => label);
