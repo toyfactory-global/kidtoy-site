@@ -4546,6 +4546,61 @@
         "water-guns"
       ],
       "moq": 90
+    },
+    {
+      "id": "9183968000051",
+      "title": "Electric Space Water Gun, Auto-Fire, 8m Range",
+      "handle": "electric-space-water-gun-auto-fire",
+      "body_html": "<p>A compact electric water blaster with a translucent shell, a strobe-lit muzzle and an 8 m range. Slide-out modular battery, USB charged, 30.5 cm long. USD 3.60 at MOQ 108.</p>\n\n<h3>The clear shell is the sell</h3>\n<p>Most blasters at this price are opaque, so a child cannot see what happens when the trigger is pulled. This one is moulded in translucent blue (and orange) over a coloured core: the pump, the motor and the water path are visible while it fires. It is a gimmick, but it is a gimmick that works on a shelf — a shopper can see the mechanism move without picking the item up.</p>\n\n<h3>What it does</h3>\n<p>Automatic fire on a held trigger, no pumping between shots. The muzzle carries a strobe LED that flashes as the water leaves, which is what the marketing shots turn into a flame effect — in daylight it is a bright white flash, not fire. Rated range is 8 m, which for a blaster this size is the number a parent will compare against the bigger guns.</p>\n\n<h3>Power and water</h3>\n<p>The battery is a modular pack that slides into the grip and charges over the USB cable in the box — no separate charger, and a spare pack can be swapped mid-fight. Capacity and run time are not recorded for this item, so we are not printing a number; ask us and we will open a unit and photograph the cell label.</p>\n<p>Fill the tank at the cap, seat it firmly, and keep the shell out of long immersion: it is watertight enough to fire, not to swim with.</p>\n\n<h3>Two colours, one item number</h3>\n<p>The blaster is made in translucent blue (shown here) and translucent orange. Our record does not name a colour for this item number, so confirm the colour with us before printing packaging — a 36-piece carton is normally run in a single colour.</p>\n\n<h3>Freight</h3>\n<p>One carton holds 36 blasters at 0.159 CBM, which is 0.0044 CBM per piece. The MOQ of 108 pcs is exactly three cartons, or 0.48 CBM — a first order sits on half a pallet. A 40HQ at a practical 68 CBM usable takes about 427 cartons, roughly 15,000 blasters, of this line alone.</p>\n<p>Carton weights for this item are not recorded in our system, so the gross and net rows are left out rather than guessed; we will add them as soon as the factory confirms.</p>\n\n<h3>Shipping a lithium toy</h3>\n<p>The modular pack makes this a UN3481 lithium battery product: sea freight is straightforward, air and express need the battery declared, and carriers usually ask for the cell specification and the Watt-hour rating. Our guide to <a href=\"/blog/battery-toys-un383-air-freight/\">shipping battery toys under UN383 and air freight rules</a> sets out what each mode requires.</p>\n\n<h3>Testing</h3>\n<p>Our record carries no test report for this item, so the specification reads \"testing on request\" rather than a claim we cannot evidence. Tell us the destination market and we will quote EN71, ASTM F963 or CPSIA scope on a sample before production.</p>\n\n<h3>Specification</h3>\n<table class=\"spec-table\">\n<tbody>\n<tr><td>Item No.</td><td>S214965 / JY-877</td></tr>\n<tr><td>Product Name</td><td>Electric Space Water Gun, Auto-Fire, 8m</td></tr>\n<tr><td>Set contents</td><td>Water blaster, modular battery pack, USB charging cable</td></tr>\n<tr><td>Product Size</td><td>30.5 x 13.5 x 5 cm (factory record; artwork prints 30 x 13.5 x 4.5 cm)</td></tr>\n<tr><td>Range</td><td>8 m</td></tr>\n<tr><td>Battery</td><td>Modular pack, USB rechargeable (capacity not recorded)</td></tr>\n<tr><td>Muzzle</td><td>Strobe LED synchronized with the water stream</td></tr>\n<tr><td>MOQ Minimum Order Quantity</td><td>108 PCS (3 cartons)</td></tr>\n<tr><td>Package Type</td><td>Colour box</td></tr>\n<tr><td>Export Carton Qty</td><td>36 PCS / Carton</td></tr>\n<tr><td>Carton Dimension</td><td>62 x 37 x 69.5 cm</td></tr>\n<tr><td>Carton Volume</td><td>0.159 CBM / 5.63 Cuft</td></tr>\n</tbody>\n</table>",
+      "vendor": "Kidtoy Factory",
+      "type": "Water Guns",
+      "tags": [
+        "Water Gun",
+        "Electric",
+        "Rechargeable",
+        "Transparent Shell",
+        "Summer",
+        "Wholesale"
+      ],
+      "price": 3.6,
+      "compare_at_price": null,
+      "images": [
+        {
+          "src": "/images/214965.webp",
+          "alt": "Translucent blue electric water blaster with lime green muzzle ring and the POWER WATER GUN side plate, on white"
+        },
+        {
+          "src": "/images/214965-1.webp",
+          "alt": "Child firing the blue blaster beside a swimming pool, water arcing from the lit muzzle"
+        },
+        {
+          "src": "/images/214965-2.webp",
+          "alt": "Blue blaster on a neon stand firing, with the strobe muzzle lit and the tank, battery and auto-fire points marked"
+        },
+        {
+          "src": "/images/214965-3.webp",
+          "alt": "Close-up of the clear shell showing the internal mechanism and the green POWER WATER GUN plate"
+        },
+        {
+          "src": "/images/214965-4.webp",
+          "alt": "Angled shot under a large 8M mark: accurate range up to 8 m with a strong jet"
+        },
+        {
+          "src": "/images/214965-5.webp",
+          "alt": "Blue blaster with the modular battery pack and coiled USB charging cable, size 30 x 13.5 x 4.5 cm"
+        }
+      ],
+      "variants": [
+        {
+          "sku": "S214965",
+          "price": 3.6,
+          "inventory_quantity": 0
+        }
+      ],
+      "collections": [
+        "water-guns"
+      ],
+      "moq": 108
     }
   ],
   "collections": [
