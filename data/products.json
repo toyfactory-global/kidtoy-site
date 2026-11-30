@@ -4192,6 +4192,91 @@
         "dollhouse"
       ],
       "moq": 90
+    },
+    {
+      "id": "9183968000045",
+      "title": "Electric Bubble Gun, 4 Designs, Unicorn & Dinosaur",
+      "handle": "electric-bubble-gun-4-designs-unicorn-dinosaur",
+      "body_html": "<p>A hand-sized electric bubble gun in four character prints — unicorn castle, dinosaur, ocean dolphin and shark attack — with a bottle of bubble solution screwed under the barrel and a window box that shows both the gun and the bottle. All four designs run on one item number at USD 1.36 and MOQ 288 pcs.</p>\n\n<h3>Why the price point works</h3>\n<p>This is a party-favour and pocket-money item, not a toy that gets compared on features. Two things decide whether it sells: the box has to show the product (it is a window box, so the gun and the solution bottle are visible through the carton), and it has to be usable the moment it is opened (the solution is in the pack, screwed to the barrel, not sold separately). Both are already done at USD 1.36.</p>\n<p>The four prints cover the two buying patterns we see in this category: unicorn and dolphin sell to the gift-and-party channel, dinosaur and shark to the impulse bin next to the till.</p>\n\n<h3>Four designs, one item number</h3>\n<p>Unicorn Castle (pink and purple), Dinosaur (green), Ocean Dolphin (yellow and blue) and Shark Attack (red and blue). The price and the carton are identical for all four, so the assortment is your decision rather than a pricing decision. Tell us the ratio you want — a mixed 96-piece carton is quoted on request, and we will confirm what the factory can pack per carton before you commit.</p>\n\n<h3>What is in the pack</h3>\n<p>The gun measures 12.5 x 4.8 x 13.5 cm and sits in a window box of 16.5 x 4.5 x 16.5 cm. One bottle of bubble solution is included and attaches under the barrel. The box is printed 3+.</p>\n\n<h3>Batteries — confirm before you print a claim</h3>\n<p>An electric bubble gun needs cells, and our record for this item does not state the cell count or size. We are not printing a number we cannot see on the sample: ask us and we will photograph the battery compartment and tell you the cell type, or send a sample so you can check it yourself. Whatever the answer, budget for cells not included unless you tell us to pack them.</p>\n\n<h3>Freight: the cheapest cube in our catalogue</h3>\n<p>One carton holds 96 guns at 0.166 CBM, which is 0.0017 CBM per piece — around eight times more efficient than our dollhouses. The MOQ of 288 pcs is exactly three cartons, or 0.5 CBM, so a first order is a parcel rather than a pallet decision. A 40HQ at a practical 68 CBM usable takes about 409 cartons, roughly 39,000 guns, of this line alone.</p>\n<p>That is also why this item works as a filler: 288 pcs costs half a cubic metre, so it can be added to a container of larger goods to use up the last few cubic metres without changing the loading plan.</p>\n\n<h3>Testing</h3>\n<p>Our record carries no test report for this item, so the specification below reads \"testing on request\" rather than a claim we cannot evidence. Bubble guns are usually tested as toys (EN71 / ASTM F963) and the solution may attract a separate chemical review in some markets — tell us the destination and we will quote the right scope on a sample before production.</p>\n\n<h3>The clip</h3>\n<p>The demonstration video was filmed with the dinosaur colourway. The mechanism is identical across all four prints, so treat it as a mechanism demo rather than a picture of the exact design you order.</p>\n\n<h3>Specification</h3>\n<table class=\"spec-table\">\n<tbody>\n<tr><td>Item No.</td><td>S211137 / 333-01B</td></tr>\n<tr><td>Product Name</td><td>Electric Bubble Gun, 4 Character Designs</td></tr>\n<tr><td>Set contents</td><td>Bubble gun plus 1 bottle of bubble solution</td></tr>\n<tr><td>Designs</td><td>Unicorn Castle, Dinosaur, Ocean Dolphin, Shark Attack</td></tr>\n<tr><td>Product Size</td><td>12.5 x 4.8 x 13.5 cm</td></tr>\n<tr><td>Recommended Age</td><td>3+ (printed on the box)</td></tr>\n<tr><td>MOQ Minimum Order Quantity</td><td>288 PCS (3 cartons)</td></tr>\n<tr><td>Package Type</td><td>Window box</td></tr>\n<tr><td>Packaging Size</td><td>16.5 x 4.5 x 16.5 cm</td></tr>\n<tr><td>Inner Boxes</td><td>2 per export carton</td></tr>\n<tr><td>Bubble Solution</td><td>1 bottle included, attaches under the barrel</td></tr>\n<tr><td>Export Carton Qty</td><td>96 PCS / Carton</td></tr>\n<tr><td>Carton Dimension</td><td>63 x 36 x 73 cm</td></tr>\n<tr><td>Carton Volume</td><td>0.166 CBM / 5.84 Cuft</td></tr>\n<tr><td>Carton Gross Weight</td><td>29 KG</td></tr>\n<tr><td>Carton Net Weight</td><td>26.5 KG</td></tr>\n</tbody>\n</table>",
+      "vendor": "Kidtoy Factory",
+      "type": "Bubble Toys",
+      "tags": [
+        "Bubble Gun",
+        "Electric",
+        "Unicorn",
+        "Dinosaur",
+        "Party",
+        "Wholesale"
+      ],
+      "price": 1.36,
+      "compare_at_price": null,
+      "images": [
+        {
+          "src": "/images/211137.webp",
+          "alt": "Pink electric bubble gun with unicorn castle print and a bottle of bubble solution screwed under the barrel"
+        },
+        {
+          "src": "/images/211137-1.webp",
+          "alt": "Child in a park firing the unicorn bubble gun with a stream of bubbles around her"
+        },
+        {
+          "src": "/images/211137-2.webp",
+          "alt": "Green dinosaur print version of the same electric bubble gun with solution bottle attached"
+        },
+        {
+          "src": "/images/211137-3.webp",
+          "alt": "Yellow and blue ocean dolphin print version of the electric bubble gun"
+        },
+        {
+          "src": "/images/211137-4.webp",
+          "alt": "Red and blue shark attack print version of the electric bubble gun"
+        },
+        {
+          "src": "/images/211137-5.webp",
+          "alt": "Window box with the unicorn bubble gun and solution bottle visible, printed 3+ and Bubble World"
+        }
+      ],
+      "variants": [
+        {
+          "title": "Unicorn Castle",
+          "sku": "S211137",
+          "price": 1.36,
+          "inventory_quantity": 0,
+          "image": "/images/211137.webp"
+        },
+        {
+          "title": "Dinosaur",
+          "price": 1.36,
+          "inventory_quantity": 0,
+          "image": "/images/211137-2.webp"
+        },
+        {
+          "title": "Ocean Dolphin",
+          "price": 1.36,
+          "inventory_quantity": 0,
+          "image": "/images/211137-3.webp"
+        },
+        {
+          "title": "Shark Attack",
+          "price": 1.36,
+          "inventory_quantity": 0,
+          "image": "/images/211137-4.webp"
+        }
+      ],
+      "collections": [
+        "bubble-toys"
+      ],
+      "moq": 288,
+      "video": {
+        "src": "/videos/211137.mp4",
+        "poster": "/videos/211137-poster.webp",
+        "width": 480,
+        "height": 852,
+        "duration": "PT19S",
+        "durationLabel": "19 seconds",
+        "uploadDate": "2026-11-30",
+        "caption": "Demo clip: trigger, bubble stream and solution bottle, filmed with the dinosaur colourway"
+      }
     }
   ],
   "collections": [
