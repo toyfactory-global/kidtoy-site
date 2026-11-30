@@ -5,7 +5,6 @@ description: "What actually changes when you put your own brand on a children's 
 date: "2026-10-24"
 related:
   - washable-kids-makeup-toy-kit-with-cute-bag
-  - wholesale-kids-diy-makeup-set-cute-animal-themed-washable-cosmetic-kit-for-girls-safe-non-toxic-pretend-play-toy
 ---
 
 **Short answer:** private label on a makeup kit means printing your artwork on the box and the case — the formulation does not change. The MOQ that applies is the **printed packaging MOQ**, which is usually higher than the stock-pack MOQ, and the label must carry fields that a toy label never needed.
@@ -67,7 +66,7 @@ A stock item ships on the factory's schedule. A private label order adds artwork
 
 ## Where to start
 
-Two practical entry points in our range: the [washable makeup kit with fabric bag](/products/washable-kids-makeup-toy-kit-with-cute-bag) at MOQ 72, and the [animal-themed DIY makeup set](/products/wholesale-kids-diy-makeup-set-cute-animal-themed-washable-cosmetic-kit-for-girls-safe-non-toxic-pretend-play-toy) at MOQ 60. Both are stock-pack items — ask for the custom-pack MOQ and setup cost for whichever one fits your range, and we will quote both so you can see the step.
+Two practical entry points in our range: the [washable makeup kit with fabric bag](/products/washable-kids-makeup-toy-kit-with-cute-bag) at MOQ 72, and the [unicorn plush bag makeup set](/products/unicorn-plush-bag-kids-makeup-set) at MOQ 60. Both are stock-pack items — ask for the custom-pack MOQ and setup cost for whichever one fits your range, and we will quote both so you can see the step.
 
 ---
 
