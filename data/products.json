@@ -5012,6 +5012,63 @@
           "inventory_quantity": 0
         }
       ]
+    },
+    {
+      "id": 8197043108,
+      "title": "Electric Princess Wings, Mist, Lights & Music",
+      "handle": "electric-princess-wings-mist-lights-music",
+      "body_html": "<p>Wearable princess wings that flap on a motor, spray a mist, light up in four colours and play music, all from a wired two-button remote. Lithium cell included. USD 9.16 at MOQ 108.</p>\n\n<h3>What it does when the child presses the button</h3>\n<p>The wings sit on a backpack unit with a shoulder strap. One button works the flapping and the mist; the other cycles the effects. The factory note describes lights and music with a three-position switch and four colours, and a spray function controlled separately from the wings — so the mist can be run on its own, which is what stops it soaking the costume.</p>\n\n<h3>The mist is the part buyers underestimate</h3>\n<p>A wing set that only lights up is a shelf item. The mist gives it a photo moment — the child stands in the garden, the wings glow, the spray catches the light. That is what sells it in short video, and it is also why the reservoir has to be filled with water before the first play, so put that on the front of your listing rather than in the manual.</p>\n\n<h3>Assembly and power</h3>\n<p>The carton breaks down into the backpack, four wing panels, the mist bottle, strap, battery and remote, and the child clips the panels on. The cell is lithium and comes with the set; charging is over the supplied cable. The factory note says single-colour lighting is available on request — ask us for the minimum if you want it for a specific costume.</p>\n\n<h3>Freight</h3>\n<p>0.325 CBM per carton of 36, so 0.0090 CBM per set. MOQ 108 is three cartons, 0.975 CBM. A 40HQ at about 68 CBM holds roughly 209 cartons, about 7,500 sets. Two inner boxes per carton, 22 kg gross.</p>\n\n<h3>Testing</h3>\n<p>The factory record carries no test report, so testing reads \"on request\". A wearable with a lithium cell and a water reservoir attracts attention from both toy and battery regulators, so tell us your market and we will quote the full package with the order.</p>\n\n<h3>Specification</h3>\n<table class=\"spec-table\">\n<tbody>\n<tr><td>Item No.</td><td>S208442 / 3688-T3</td></tr>\n<tr><td>Product Name</td><td>Electric Princess Wings with Mist, Lights and Music</td></tr>\n<tr><td>Set contents</td><td>Backpack unit, 4 wing panels, mist bottle, strap, lithium battery, charging cable, wired remote</td></tr>\n<tr><td>Backpack Size</td><td>32 x 26.8 x 8.3 cm</td></tr>\n<tr><td>Recommended Age</td><td>3+ as printed on the box</td></tr>\n<tr><td>Functions</td><td>Motorised flapping, mist spray, four-colour lights, music, three-position switch</td></tr>\n<tr><td>Battery</td><td>Lithium, included, rechargeable over the supplied cable</td></tr>\n<tr><td>MOQ Minimum Order Quantity</td><td>108 SET (3 cartons)</td></tr>\n<tr><td>Package Type</td><td>Colour box</td></tr>\n<tr><td>Packaging Size</td><td>28 x 28.5 x 9 cm, as printed on the box</td></tr>\n<tr><td>Export Carton Qty</td><td>36 SET / Carton (2 inner boxes)</td></tr>\n<tr><td>Carton Dimension</td><td>86 x 31 x 122 cm</td></tr>\n<tr><td>Carton Volume</td><td>0.325 CBM / 11.48 Cuft</td></tr>\n<tr><td>Carton Gross Weight</td><td>22 KG</td></tr>\n<tr><td>Carton Net Weight</td><td>20 KG</td></tr>\n</tbody>\n</table>",
+      "vendor": "Kidtoy Factory",
+      "product_type": "Dress Up",
+      "tags": [
+        "Dress Up",
+        "Princess Wings",
+        "Light Up",
+        "Mist",
+        "Role Play",
+        "Wholesale"
+      ],
+      "price": 9.16,
+      "compare_at_price": null,
+      "moq": 108,
+      "unit": "SET",
+      "collections": [
+        "kids-makeup"
+      ],
+      "images": [
+        {
+          "src": "/images/208442.webp",
+          "alt": "Dream Princess wings with the illustrated princess, the two-button wired remote, and the assembly parts list: backpack, wing panels, mist bottle, strap, battery and remote"
+        },
+        {
+          "src": "/images/208442-1.webp",
+          "alt": "Girl outdoors wearing the glowing wings with musical notes and the caption wired controller for easy operation"
+        },
+        {
+          "src": "/images/208442-2.webp",
+          "alt": "Girl in a meadow wearing pink and mint wings, with badges for cool lighting, role play, parent-child interaction and wonderful music"
+        },
+        {
+          "src": "/images/208442-3.webp",
+          "alt": "Retail box 28 x 28.5 x 9 cm printed Dream Princess Wings, with the princess and wing illustration"
+        }
+      ],
+      "variants": [
+        {
+          "sku": "S208442",
+          "price": 9.16,
+          "inventory_quantity": 0
+        }
+      ],
+      "video": {
+        "src": "/videos/208442.mp4",
+        "poster": "/videos/208442-poster.webp",
+        "width": 1280,
+        "height": 720,
+        "duration": 43,
+        "uploadDate": "2026-12-01",
+        "caption": "Electric princess wings flapping with mist and lights"
+      }
     }
   ],
   "collections": [
