@@ -165,6 +165,35 @@ const metaDescShort = (() => {
   return `${cut} MOQ ${product.moq} ${productUnit}.`;
 })();
 
+/* Carton arithmetic lifted from the spec rows once, used by the snippet top-up
+   and by the FAQ further down. Nothing here is estimated: if a row is absent the
+   derived value stays 0 and the sentence that would use it is not rendered. */
+const cbmValue = (() => {
+  const m = String(fCartonCbm || '').match(/([0-9]+(?:\.[0-9]+)?)\s*CBM/i);
+  return m ? parseFloat(m[1]) : 0;
+})();
+const cartonQtyNum = parseInt(String(fCartonQty || '').match(/^(\d+)/)?.[1] || '', 10) || 0;
+const cartonsForMoq = cartonQtyNum ? Math.ceil(product.moq / cartonQtyNum) : 0;
+const cartonsPer40 = cbmValue ? Math.floor(68 / cbmValue) : 0;
+const unitsPer40 = cartonsPer40 && cartonQtyNum ? cartonsPer40 * cartonQtyNum : 0;
+const unitWord = (n) => `${n} ${n === 1 ? productUnitOne : productUnit}`;
+
+/* A short snippet wastes the SERP slot: 28 product pages were rendering under
+   110 characters. Top them up with this SKU's own carton facts, never with
+   filler text, and stop as soon as the snippet is a useful length. */
+const metaDescFinal = (() => {
+  let text = metaDescShort;
+  const qty = String(fCartonQty || '').match(/^(\d+)/)?.[1] || '';
+  const cartonBit = qty ? `${qty} per carton${fCartonSize ? `, ${fCartonSize}` : ''}.` : '';
+  const cbmBit = cbmValue ? `Carton volume ${cbmValue} CBM.` : '';
+  const certBit = certText ? `${certText}.` : 'Testing on request.';
+  for (const bit of [cartonBit, cbmBit, certBit]) {
+    if (text.length >= 120) break;
+    if (bit && !text.includes(bit)) text = `${text} ${bit}`;
+  }
+  return text;
+})();
+
 const catHandle = (product.collections || [])[0] || '';
 const catTitle = productsData.collections.find((c) => c.handle === catHandle)?.title || 'All Products';
 
@@ -173,18 +202,73 @@ const catTitle = productsData.collections.find((c) => c.handle === catHandle)?.t
 const others = productsData.products.filter((p) => p.handle !== product.handle);
 const inSameCat = others.filter((p) => catHandle && (p.collections || []).includes(catHandle));
 const inOtherCat = others.filter((p) => !(catHandle && (p.collections || []).includes(catHandle)));
-const relatedProducts = [...inSameCat.slice(0, 4), ...inOtherCat.slice(0, 8 - Math.min(4, inSameCat.length))];
+const relatedProducts = [...inSameCat.slice(0, 6), ...inOtherCat.slice(0, 6)];
+
+/* Text links for the siblings that did not fit in the card grid: cards carry
+   images, this list carries plain product-name anchors, which is what the
+   crawler follows and what an answer engine reads as a category inventory. */
+const moreSameCat = inSameCat.filter((p) => !relatedProducts.includes(p)).slice(0, 8);
 
 /* Closing the loop: articles link to products, so products link back to the
    guides a buyer of this category actually needs. */
 const relatedGuides = GUIDE_MAP[catHandle] || [];
+
+/* ---- Buyer FAQ ---------------------------------------------------------
+   None of the 95 product pages carried a FAQ before this, and FAQPage is the
+   format answer engines quote most often. Every answer below is generated
+   from this SKU's own spec rows, so no two pages end up with the same text -
+   a shared boilerplate block would just be duplicate content across 95 URLs. */
+const faqs = [
+  {
+    q: 'What is the minimum order quantity?',
+    a: `The MOQ is ${unitWord(product.moq)}${
+      cartonQtyNum ? `, which is ${cartonsForMoq} export carton${cartonsForMoq > 1 ? 's' : ''} of ${cartonQtyNum}` : ''
+    }. Ordering in whole cartons keeps the freight cost per unit down.`,
+  },
+  {
+    q: 'What does it cost per unit?',
+    a: `${
+      product.price > 0
+        ? `USD ${product.price.toFixed(2)} per ${productUnitOne} FOB China at MOQ ${product.moq} ${productUnit}.`
+        : 'Price is quoted per order.'
+    } That is the price for the item as specified below; custom packaging, a colour change or a different carton count is quoted separately.`,
+  },
+  fCartonQty || fCartonSize
+    ? {
+        q: 'How is the export carton packed?',
+        a: `${cartonQtyNum ? `Each carton holds ${cartonQtyNum} ${productUnit}` : 'Carton quantity is confirmed per order'}${
+          fCartonSize ? ` and measures ${fCartonSize}` : ''
+        }${cbmValue ? `, ${cbmValue} CBM` : ''}${fCartonGw ? `, ${fCartonGw} gross` : ''}. ${
+          fPack ? `Retail packaging is ${fPack}.` : ''
+        }`.trim(),
+      }
+    : null,
+  unitsPer40
+    ? {
+        q: 'How many units fit in a 40-foot container?',
+        a: `About ${unitsPer40.toLocaleString('en-US')} ${productUnit} at ${cbmValue} CBM per carton, which is ${cartonsPer40.toLocaleString(
+          'en-US'
+        )} cartons in a 40HQ loaded to roughly 68 CBM. Mixed containers are quoted per SKU.`,
+      }
+    : null,
+  {
+    q: 'Is it certified for my market?',
+    a: certText
+      ? `${certText} for item ${productSku}. Ask us for the current report against this item before you print your listing, because certificates are issued per production run.`
+      : `No test report is bound to item ${productSku} in our records, so testing is quoted per destination market with the order rather than claimed here.`,
+  },
+  {
+    q: 'Can you produce it under our own brand?',
+    a: `Yes. OEM and ODM are available for item ${productSku}, including custom packaging, artwork and colourways. Send your artwork and target quantity and we will confirm the print or tooling cost with the quotation.`,
+  },
+].filter(Boolean) as { q: string; a: string }[];
 
 
 const priceValidUntil = new Date(Date.now() + 365 * 864e5).toISOString().slice(0, 10);
 const absoluteImage = (src) => (src?.startsWith('http') ? src : SITE + src);
 ---
 
-<BaseLayout title={product.title} description={metaDescShort} ogImage={absoluteImage(mainImage)}>
+<BaseLayout title={product.title} description={metaDescFinal} ogImage={absoluteImage(mainImage)}>
   <article class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
     <nav class="text-sm text-gray-400 mb-8">
       <a href="/" class="hover:text-orange">Home</a> / 
@@ -449,6 +533,19 @@ const absoluteImage = (src) => (src?.startsWith('http') ? src : SITE + src);
       })} />
     )}
 
+    <!-- FAQPage: same array as the visible block, so the markup can never
+         disagree with what the buyer reads on the page. -->
+    <script type="application/ld+json" set:html={JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "@id": `${SITE}/products/${product.handle}/#faq`,
+      "mainEntity": faqs.map((f) => ({
+        "@type": "Question",
+        "name": f.q,
+        "acceptedAnswer": { "@type": "Answer", "text": f.a }
+      }))
+    })} />
+
     <!-- Breadcrumb JSON-LD -->
     <script type="application/ld+json" set:html={JSON.stringify({
       "@context": "https://schema.org",
@@ -459,6 +556,20 @@ const absoluteImage = (src) => (src?.startsWith('http') ? src : SITE + src);
         { "@type": "ListItem", "position": 3, "name": product.title, "item": `https://kidtoycn.com/products/${product.handle}` }
       ]
     })} />
+
+    <!-- Ordering questions: generated from this SKU's own spec rows and
+         mirrored byte-for-byte into the FAQPage JSON-LD below. -->
+    <section class="mt-14 pt-10 border-t border-gray-100">
+      <h2 class="text-xl font-extrabold text-navy mb-5">Ordering Questions</h2>
+      <div class="divide-y divide-gray-100 border-y border-gray-100">
+        {faqs.map((f) => (
+          <div class="py-5">
+            <h3 class="text-sm font-bold text-navy mb-2">{f.q}</h3>
+            <p class="text-sm text-gray-600 leading-relaxed">{f.a}</p>
+          </div>
+        ))}
+      </div>
+    </section>
 
     <!-- Related buying guides (product -> article half of the internal link loop) -->
     {relatedGuides.length > 0 && (
@@ -493,6 +604,23 @@ const absoluteImage = (src) => (src?.startsWith('http') ? src : SITE + src);
             />
           ))}
         </div>
+        {moreSameCat.length > 0 && (
+          <div class="mt-8 border-t border-gray-100 pt-6">
+            <p class="text-xs font-bold uppercase tracking-widest text-gray-400 mb-3">Also in the {catTitle} range</p>
+            <ul class="flex flex-wrap gap-x-6 gap-y-2">
+              {moreSameCat.map((mp) => (
+                <li>
+                  <a
+                    href={`/products/${mp.handle}/`}
+                    class="text-sm font-semibold text-navy hover:text-orange transition-colors"
+                  >
+                    {mp.title}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
         <div class="text-center mt-10">
           <a
             href={catHandle ? `/collections/${catHandle}/` : '/collections/all/'}

@@ -21,7 +21,37 @@ const fullTitle = title
     ? title + TITLE_SUFFIX
     : title
   : 'Experienced Toy Manufacturer | B2B Wholesale Supply Chenghai';
-const fullDesc = description || 'Direct source for high-quality toys and children\'s makeup from Chenghai. Professional OEM/ODM factory with competitive wholesale pricing.';
+/* 45 pages were emitting a 165-228 character description, which Google cuts
+   somewhere in the tail - usually losing the differentiator. Clamp centrally so
+   every template benefits: end on a sentence when one fits inside the limit,
+   otherwise on a word boundary, and always close the string so the snippet does
+   not look truncated. */
+const clampDesc = (raw: string, max = 158) => {
+  const s = String(raw || '').replace(/\s+/g, ' ').trim();
+  if (s.length <= max) return s;
+  // Keep as many whole sentences as fit: a snippet cut mid-clause reads like an
+  // error, and one short sentence wastes the slot.
+  const sentences = s.match(/[^.!?]*[.!?]+\s*/g) || [];
+  let out = '';
+  for (const sentence of sentences) {
+    if ((out + sentence).trim().length > max) break;
+    out += sentence;
+  }
+  out = out.trim();
+  if (out.length >= 110) return out;
+  // Too short: extend along the next clause and close it with a full stop.
+  const room = s.slice(0, max);
+  const clause = room.match(/^([\s\S]*[,;:])\s/);
+  if (clause && clause[1].length >= 110) return clause[1].replace(/[,;:]$/, '.');
+  if (out.length >= 90) return out;
+  const cut = s.slice(0, max).replace(/[\s,;:.\-]+$/, '');
+  return cut.replace(/\s+\S*$/, '') + '.';
+};
+
+const fullDesc = clampDesc(
+  description ||
+    'Direct source for high-quality toys and children\'s makeup from Chenghai. Professional OEM/ODM factory with competitive wholesale pricing.'
+);
 ---
 
 <!doctype html>

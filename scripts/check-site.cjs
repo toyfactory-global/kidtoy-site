@@ -532,6 +532,17 @@ function checkDeclaredFacts() {
         `MOQ ${moqMin}-${moqMax}, FOB ${priceMin}-${priceMax}, ${posts} guides. Update the file.`
     );
   }
+
+  // The generated product index is what answer engines read to see the
+  // catalogue at all. If a product is added and the index is not regenerated,
+  // the file quietly advertises an incomplete range - block that here.
+  const indexed = (text.match(/^- \[[^\]]+\]\(https:\/\/kidtoycn\.com\/products\//gm) || []).length;
+  if (indexed !== products.length) {
+    fail(
+      `LLMS product index lists ${indexed} items but the catalogue has ${products.length}. ` +
+        `Run node scripts/gen-llms-index.mjs (npm run build runs it automatically).`
+    );
+  }
 }
 
 /* -------------------------------------------------------------- runner */

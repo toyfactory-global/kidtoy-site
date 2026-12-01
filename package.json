@@ -5,7 +5,7 @@
   "scripts": {
     "dev": "astro dev",
     "start": "astro dev",
-    "build": "astro build && node scripts/check-site.cjs",
+    "build": "node scripts/gen-llms-index.mjs && astro build && node scripts/check-site.cjs",
     "verify": "node scripts/check-site.cjs",
     "preview": "astro preview"
   },
