@@ -214,6 +214,15 @@ async function logLead(env, request, form, verdict) {
     return s.length > max ? s.slice(0, max) : s;
   };
 
+  // The form asks for an order quantity; D1 has no column for it. Appending a
+  // marker keeps the log readable and lets the digest treat "gave a quantity"
+  // as a qualified inquiry without a schema migration.
+  const withQty = () => {
+    const msg = String(form.get("message") || "");
+    const qty = String(form.get("quantity") || "").trim();
+    return qty ? `${msg}\n\n[qty] ${qty}` : msg;
+  };
+
   try {
     await env.LEADS.prepare(
       `INSERT INTO inquiries (ts, site, page, name, email, country, subject, message, flag, ip, ua)
@@ -226,8 +235,8 @@ async function logLead(env, request, form, verdict) {
         cut(form.get("name") || ""),
         cut(form.get("email") || ""),
         cut(form.get("country") || ""),
-        cut(form.get("_subject") || ""),
-        cut(form.get("message") || ""),
+         cut(form.get("_subject") || ""),
+         cut(withQty()),
         // "unverified" is not "spam": it means the challenge could not be
         // checked. The digest shows it as 待定 rather than binning a real buyer.
         verdict === "pass" ? "real" : "unverified",

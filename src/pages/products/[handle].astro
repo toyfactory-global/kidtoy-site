@@ -268,7 +268,7 @@ const priceValidUntil = new Date(Date.now() + 365 * 864e5).toISOString().slice(0
 const absoluteImage = (src) => (src?.startsWith('http') ? src : SITE + src);
 ---
 
-<BaseLayout title={product.title} description={metaDescFinal} ogImage={absoluteImage(mainImage)}>
+<BaseLayout title={product.seo_title || product.title} description={metaDescFinal} ogImage={absoluteImage(mainImage)}>
   <article class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
     <nav class="text-sm text-gray-400 mb-8">
       <a href="/" class="hover:text-orange">Home</a> / 

@@ -139,15 +139,25 @@
       });
     };
 
+    // Progressive requirement: the quantity field is only mandatory when this
+    // script runs. A visitor with JS off keeps the native submit path — that
+    // fallback is deliberate, so the attribute is never in the markup itself.
+    function requireQuantity() {
+      var els = document.querySelectorAll('form[action="/api/inquiry"] [name="quantity"]');
+      for (var i = 0; i < els.length; i++) els[i].required = true;
+    }
+
     // Warm both caches while the buyer is still typing.
     if (document.readyState === "loading") {
       document.addEventListener("DOMContentLoaded", function () {
         getTicket();
         renderWidget();
+        requireQuantity();
       });
     } else {
       getTicket();
       renderWidget();
+      requireQuantity();
     }
   })();
 </script>
