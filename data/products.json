@@ -5133,6 +5133,62 @@
           "inventory_quantity": 0
         }
       ]
+    },
+    {
+      "id": 8197043110,
+      "title": "Folding Bunny Bakery Pretend Play House",
+      "handle": "folding-bunny-bakery-pretend-play-house",
+      "body_html": "<p>A folding bakery shop that packs flat into a 45 cm box and opens out to 42 x 27.5 x 28 cm. It brings four rabbits, a corgi, a staircase, a parasol table and a lollipop rack. USD 7.36 at MOQ 60.</p>\n\n<h3>It folds open, so it displays as a shop</h3>\n<p>The factory record gives two footprints: 45 x 16.5 x 20 cm closed, 42 x 27.5 x 28 cm opened. That difference is the product's real advantage for a shop or a market stall - it ships as a flat sleeve and stands up into a two-level bakery with a balcony, a counter and a staircase, so a retailer can show it assembled without giving up shelf depth.</p>\n\n<h3>What a child gets to do</h3>\n<p>Four rabbit figures with different outfits, a corgi, a staircase to the balcony, a parasol table with two chairs, a bread display behind the counter, a donut sign over the door and a rack of lollipops and fruit ice pops. The play pattern is a bakery: take the order at the counter, carry it up the stairs, serve it at the parasol table. Modelling at this scale - rabbits just under 5 cm - is what sells it to the pocket-money buyer.</p>\n\n<h3>Material and finish</h3>\n<p>ABS plus PP, which is the right combination for a set this small: ABS holds the counter and balcony rail edges crisp, PP keeps the hinge and sleeve panels from cracking when they are opened and closed repeatedly. The parts are moulded in soft pastel pink with printed signage, so there is no decal sheet to lose.</p>\n\n<h3>Freight</h3>\n<p>0.207 CBM per carton of 12, so 0.01725 CBM per unit - one of the leanest items in our dollhouse range. A 40HQ at about 68 CBM takes roughly 328 cartons, about 3,900 sets. MOQ 60 is 5 cartons, 1.04 CBM. Gross 12.4 kg and net 9.4 kg per carton, so about 1 kg per boxed set.</p>\n\n<h3>Testing</h3>\n<p>The factory record carries no test report, so testing reads \"on request\". A set of this size aimed at young children will be asked for small-parts testing in most markets; tell us the destination and we will quote the full package with the order.</p>\n\n<h3>Specification</h3>\n<table class=\"spec-table\">\n<tbody>\n<tr><td>Item No.</td><td>S196818 / 6668</td></tr>\n<tr><td>Product Name</td><td>Folding Bunny Bakery Pretend Play House</td></tr>\n<tr><td>Set contents</td><td>Folding shop with balcony, staircase, counter, donut sign, bread display, lollipop rack, parasol table with two chairs, 4 rabbit figures, 1 corgi figure</td></tr>\n<tr><td>Closed Size</td><td>45 x 16.5 x 20 cm</td></tr>\n<tr><td>Opened Size</td><td>42 x 27.5 x 28 cm</td></tr>\n<tr><td>Material</td><td>ABS + PP</td></tr>\n<tr><td>MOQ Minimum Order Quantity</td><td>60 PCS (5 cartons)</td></tr>\n<tr><td>Package Type</td><td>Colour box</td></tr>\n<tr><td>Packaging Size</td><td>45 x 16.5 x 20 cm</td></tr>\n<tr><td>Export Carton Qty</td><td>12 PCS / Carton</td></tr>\n<tr><td>Carton Dimension</td><td>70 x 47 x 63 cm</td></tr>\n<tr><td>Carton Volume</td><td>0.207 CBM / 7.31 Cuft</td></tr>\n<tr><td>Carton Gross Weight</td><td>12.4 KG</td></tr>\n<tr><td>Carton Net Weight</td><td>9.4 KG</td></tr>\n</tbody>\n</table>",
+      "vendor": "Kidtoy Factory",
+      "product_type": "Pretend Play",
+      "tags": [
+        "Pretend Play",
+        "Dollhouse",
+        "Bunny",
+        "Bakery",
+        "Folding Playset",
+        "Wholesale"
+      ],
+      "price": 7.36,
+      "compare_at_price": null,
+      "moq": 60,
+      "unit": "pcs",
+      "collections": [
+        "dollhouse"
+      ],
+      "images": [
+        {
+          "src": "/images/196818.webp",
+          "alt": "White background shot of the pink folding bakery shop with balcony, donut sign, staircase, parasol table and chairs, four rabbit figures and a corgi"
+        },
+        {
+          "src": "/images/196818-1.webp",
+          "alt": "The full playset arranged on artificial grass in front of a pink bokeh backdrop"
+        },
+        {
+          "src": "/images/196818-2.webp",
+          "alt": "Rabbit figure in a knitted top holding a pink swirl lollipop at the bread display counter"
+        },
+        {
+          "src": "/images/196818-3.webp",
+          "alt": "Rabbit in blue gingham dungarees sitting at the parasol table with a strawberry drink and a ketchup bottle"
+        },
+        {
+          "src": "/images/196818-4.webp",
+          "alt": "Rabbit in a green lace dress on the balcony holding a purple heart-shaped lollipop"
+        },
+        {
+          "src": "/images/196818-5.webp",
+          "alt": "Retail display box 45 x 16.5 x 20 cm printed with the bakery shop and four rabbit figures"
+        }
+      ],
+      "variants": [
+        {
+          "sku": "S196818",
+          "price": 7.36,
+          "inventory_quantity": 0
+        }
+      ]
     }
   ],
   "collections": [
