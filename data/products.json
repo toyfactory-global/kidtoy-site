@@ -4737,6 +4737,62 @@
           "inventory_quantity": 0
         }
       ]
+    },
+    {
+      "id": 8197042596,
+      "title": "Luxury Villa Dollhouse, 5 Floors, 17 Rooms",
+      "handle": "luxury-villa-dollhouse-5-floors-17-rooms",
+      "body_html": "<p>A five-storey pink villa dollhouse with 17 furnished rooms, four princess dolls and four puppies, packed flat in a 34 x 47 x 10 cm box. USD 12.02 at MOQ 60.</p>\n\n<h3>Seventeen rooms, four dolls, four puppies</h3>\n<p>Five floors open front-to-back: a bedroom with a canopied bed, a lounge with a tufted sofa, a bathroom with a scalloped tub, a study with a book wall, a dining room, a dressing room with a lit vanity mirror, a balcony deck on top and a three-storey wing on each side. Four princess dolls and four puppies are in the carton, plus a garden set, parasol, cacti and a full white picket fence that assembles around the base.</p>\n\n<h3>It lights up</h3>\n<p>The supplier's photographs show the villa glowing at night, and the retail box carries the same image. Our factory record does not state the battery format, so we are not printing one on this page — confirm on your sample before you advertise a battery type. If the light matters to your listing, ask us and we will open a unit and photograph the compartment.</p>\n\n<h3>What the box does for you</h3>\n<p>The retail pack is 34 x 47 x 10 cm — tall, thin and printed with the full villa, so it stacks densely and reads well face-on. The front panel also carries the count of floors, rooms, dolls and puppies, which is the quickest thing a parent can compare on a shelf.</p>\n\n<h3>Freight</h3>\n<p>0.214 CBM per carton of 12, so 0.0178 CBM per set. MOQ 60 is five cartons, 1.07 CBM. A 40HQ at about 68 CBM holds roughly 317 cartons, about 3,800 sets. Carton weight 24 kg gross, 22.2 kg net.</p>\n\n<h3>Testing</h3>\n<p>The factory record carries no test report, so testing reads \"on request\". Tell us your market and we will quote the EN71 or ASTM package with the order.</p>\n\n<h3>Specification</h3>\n<table class=\"spec-table\">\n<tbody>\n<tr><td>Item No.</td><td>S196965 / 1239-9</td></tr>\n<tr><td>Product Name</td><td>Luxury Villa Dollhouse, 5 Floors, 17 Rooms</td></tr>\n<tr><td>Set contents</td><td>5 floors, 17 rooms, 4 princess dolls, 4 puppies, garden set, parasol, picket fence</td></tr>\n<tr><td>Recommended Age</td><td>3+</td></tr>\n<tr><td>MOQ Minimum Order Quantity</td><td>60 PCS (5 cartons)</td></tr>\n<tr><td>Package Type</td><td>Colour box</td></tr>\n<tr><td>Packaging Size</td><td>34 x 47 x 10 cm</td></tr>\n<tr><td>Export Carton Qty</td><td>12 PCS / Carton</td></tr>\n<tr><td>Carton Dimension</td><td>64 x 48.5 x 69 cm</td></tr>\n<tr><td>Carton Volume</td><td>0.214 CBM / 7.56 Cuft</td></tr>\n<tr><td>Carton Gross Weight</td><td>24 KG</td></tr>\n<tr><td>Carton Net Weight</td><td>22.2 KG</td></tr>\n</tbody>\n</table>",
+      "vendor": "Kidtoy Factory",
+      "product_type": "Dollhouses",
+      "tags": [
+        "Dollhouse",
+        "Luxury Villa",
+        "Five Floors",
+        "Role Play",
+        "Gift",
+        "Wholesale"
+      ],
+      "price": 12.02,
+      "compare_at_price": null,
+      "moq": 60,
+      "collections": [
+        "dollhouse"
+      ],
+      "images": [
+        {
+          "src": "/images/196965.webp",
+          "alt": "Pink five-storey luxury villa dollhouse with 17 furnished rooms, four princess dolls, puppies, slide, garden set and white picket fence, with an inset showing it lit at night"
+        },
+        {
+          "src": "/images/196965-1.webp",
+          "alt": "Girl with arms open behind the built villa beside its retail box, with a banner reading 5 Floors, 17 Rooms, 4 Princesses, 4 Puppies"
+        },
+        {
+          "src": "/images/196965-2.webp",
+          "alt": "Six close-up panels of the furnished rooms: wardrobe with lit mirror, bathroom with scalloped tub, study, bedroom, dining room and dressing table"
+        },
+        {
+          "src": "/images/196965-3.webp",
+          "alt": "Girl playing with the villa surrounded by five badges: hands-on ability, creative imagination, colour matching, role-play with friends, parent-child interaction"
+        }
+      ],
+      "variants": [
+        {
+          "sku": "S196965",
+          "price": 12.02,
+          "inventory_quantity": 0
+        }
+      ],
+      "video": {
+        "src": "/videos/196965.mp4",
+        "poster": "/videos/196965-poster.webp",
+        "width": 1276,
+        "height": 720,
+        "duration": 23,
+        "uploadDate": "2026-12-01",
+        "caption": "Tour of the 17-room luxury villa dollhouse"
+      }
     }
   ],
   "collections": [
