@@ -4909,6 +4909,62 @@
           "inventory_quantity": 0
         }
       ]
+    },
+    {
+      "id": 8197042895,
+      "title": "12-in-1 Electric Robot Kit, Type-C Rechargeable",
+      "handle": "12-in-1-electric-robot-kit-12-models",
+      "body_html": "<p>One kit builds twelve battery-driven models, from a beetle to a tractor, and charges over Type-C. Lithium cell and USB cable included. USD 4.76 at MOQ 120.</p>\n\n<h3>Twelve builds from one box</h3>\n<p>Each model is a variation on the same core: a motor module, a chassis, two gearboxes, a sensor head and a set of clip-on wheels, tracks or limbs. That is why twelve is possible at this price — the kit shares one power unit instead of shipping twelve. It is also why the play value holds: a child builds the racing car, takes it apart, and builds the dinosaur out of the same parts.</p>\n\n<h3>Type-C, not AA</h3>\n<p>The unit charges over Type-C from the supplied cable, so there is no disposable battery to keep buying — a real selling point against the AA-driven robot kits on the same shelf. The cell is lithium, so air freight needs the usual declaration.</p>\n\n<h3>8+ is printed on the box, and it matters</h3>\n<p>This is a clip-together kit with small pins and a gear train, assembled to a printed plan. The box prints 8+, and that is the honest ceiling for the patience it needs: a five-year-old can build two of the twelve and will need an adult for the rest. If you sell to families with younger children, say so in your listing rather than let the returns arrive later.</p>\n\n<h3>Certification on file</h3>\n<p>The factory record lists ASTM F963, CE, CPC and 10P for this item. A fifth entry is truncated in our system, so if you sell into the EU ask us to read the full certificate before you print the marks — we will not claim EN71 until we can see it on the document.</p>\n\n<h3>Freight</h3>\n<p>0.145 CBM per carton of 24, so 0.0060 CBM per set. MOQ 120 is five cartons, 0.725 CBM. A 40HQ at about 68 CBM holds roughly 469 cartons, about 11,250 sets. Each assembled model is about 14 x 6.5 x 8 cm; the retail box is 28 x 24 x 8 cm.</p>\n\n<h3>Specification</h3>\n<table class=\"spec-table\">\n<tbody>\n<tr><td>Item No.</td><td>S195655 / 703</td></tr>\n<tr><td>Product Name</td><td>12-in-1 Electric Robot Kit, Self-Assembly</td></tr>\n<tr><td>Set contents</td><td>12 build plans, motor and gear module, chassis parts, wheels and tracks, sensor head, Type-C cable</td></tr>\n<tr><td>Model Size</td><td>14 x 6.5 x 8 cm per build</td></tr>\n<tr><td>Recommended Age</td><td>8+ as printed on the box</td></tr>\n<tr><td>Battery</td><td>Lithium, Type-C charging port, USB cable included</td></tr>\n<tr><td>Certification</td><td>ASTM F963, CE, CPC, 10P</td></tr>\n<tr><td>MOQ Minimum Order Quantity</td><td>120 PCS (5 cartons)</td></tr>\n<tr><td>Package Type</td><td>Colour box</td></tr>\n<tr><td>Packaging Size</td><td>28 x 24 x 8 cm</td></tr>\n<tr><td>Export Carton Qty</td><td>24 PCS / Carton</td></tr>\n<tr><td>Carton Dimension</td><td>58 x 50 x 50 cm</td></tr>\n<tr><td>Carton Volume</td><td>0.145 CBM / 5.12 Cuft</td></tr>\n<tr><td>Carton Gross Weight</td><td>14.7 KG</td></tr>\n<tr><td>Carton Net Weight</td><td>13.2 KG</td></tr>\n</tbody>\n</table>",
+      "vendor": "Kidtoy Factory",
+      "product_type": "STEM Toys",
+      "tags": [
+        "STEM",
+        "Robot Kit",
+        "12 in 1",
+        "Building Toy",
+        "Rechargeable",
+        "Wholesale"
+      ],
+      "price": 4.76,
+      "compare_at_price": null,
+      "moq": 120,
+      "collections": [
+        "stem-toys"
+      ],
+      "images": [
+        {
+          "src": "/images/195655.webp",
+          "alt": "Electric robot kit box with the assembled dune buggy robot and twelve alternative models laid out around it"
+        },
+        {
+          "src": "/images/195655-1.webp",
+          "alt": "Close-up of the engineering vehicle build with rubber tracks, grey frame, transparent orange light cover and blue gear train"
+        },
+        {
+          "src": "/images/195655-2.webp",
+          "alt": "12 in 1 kit graphic naming each build: beetle, tank, crawler robot, Robot 2.0, Robot 1.0, dinosaur, engineering vehicle, three wheeled robot, Robot 3.0, motorcycle, tractor and racing car"
+        },
+        {
+          "src": "/images/195655-3.webp",
+          "alt": "All twelve builds spread on white with their names labelled beneath"
+        }
+      ],
+      "variants": [
+        {
+          "sku": "S195655",
+          "price": 4.76,
+          "inventory_quantity": 0
+        }
+      ],
+      "video": {
+        "src": "/videos/195655.mp4",
+        "poster": "/videos/195655-poster.webp",
+        "width": 848,
+        "height": 480,
+        "duration": 30,
+        "uploadDate": "2026-12-01",
+        "caption": "The 12-in-1 electric robot kit building and driving"
+      }
     }
   ],
   "collections": [
