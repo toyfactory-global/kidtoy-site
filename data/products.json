@@ -4793,6 +4793,66 @@
         "uploadDate": "2026-12-01",
         "caption": "Tour of the 17-room luxury villa dollhouse"
       }
+    },
+    {
+      "id": 8197042680,
+      "title": "Bead Matching Game, 5 Test Tubes & 15 Cards",
+      "handle": "bead-matching-game-test-tubes-tweezers",
+      "body_html": "<p>A colour-matching and fine-motor game: five test tubes, five tweezers, 40 beads and 15 printed pattern cards, all sitting in an orange base tray. USD 2.98 at MOQ 144.</p>\n\n<h3>How it plays</h3>\n<p>Take a card, a tube and a bead tray. The card prints a stack of coloured beads in order; the child picks the matching beads with the tweezers and stacks them from the bottom up, then checks the result against the card. It is pattern copying with a pincer-grip exercise built in, which is why it sells on educational shelves rather than beside the plush toys.</p>\n\n<h3>Five of everything, which is the point</h3>\n<p>Five tubes and five tweezers means five children can work at once from one set — a classroom or a siblings' table. That is an unusual ratio at this price, where most sets ship one tool and one player.</p>\n\n<h3>Small parts — read this before you list it</h3>\n<p>The beads are small and there are 40 of them. This is a small-parts product in every market we sell into, so the age marking on the box has to be right: in the EU and UK that generally means an over-3 warning, and in the US a small-parts label. Our factory record does not carry an age grading for this item, so confirm it on your sample and print it on your listing before you take orders. We can supply the test report for the beads on request with the order.</p>\n\n<h3>Freight</h3>\n<p>0.122 CBM per carton of 48, so 0.0025 CBM per set — the sort of cube that fills the last half metre of a mixed container. MOQ 144 is three cartons, 0.366 CBM. A 40HQ at about 68 CBM holds roughly 557 cartons, about 26,700 sets. Box is 23 x 6 x 16 cm, so it hangs or stacks on a pegboard.</p>\n\n<h3>Testing</h3>\n<p>The factory record carries no test report, so testing reads \"on request\". Tell us your market and we will quote the EN71 or ASTM package with the order.</p>\n\n<h3>Specification</h3>\n<table class=\"spec-table\">\n<tbody>\n<tr><td>Item No.</td><td>S180752 / M8C</td></tr>\n<tr><td>Product Name</td><td>Bead Matching Game with Test Tubes and Tweezers</td></tr>\n<tr><td>Set contents</td><td>5 test tubes, 5 tweezers, 40 beads, 15 pattern cards, 1 base tray</td></tr>\n<tr><td>MOQ Minimum Order Quantity</td><td>144 PCS (3 cartons)</td></tr>\n<tr><td>Package Type</td><td>Colour box</td></tr>\n<tr><td>Packaging Size</td><td>23 x 6 x 16 cm</td></tr>\n<tr><td>Export Carton Qty</td><td>48 PCS / Carton (2 inner boxes)</td></tr>\n<tr><td>Carton Dimension</td><td>48 x 34 x 75 cm</td></tr>\n<tr><td>Carton Volume</td><td>0.122 CBM / 4.32 Cuft</td></tr>\n<tr><td>Carton Gross Weight</td><td>23 KG</td></tr>\n<tr><td>Carton Net Weight</td><td>19.5 KG</td></tr>\n</tbody>\n</table>",
+      "vendor": "Kidtoy Factory",
+      "product_type": "Educational Toys",
+      "tags": [
+        "Educational",
+        "Fine Motor",
+        "Colour Matching",
+        "Montessori Style",
+        "STEM",
+        "Wholesale"
+      ],
+      "price": 2.98,
+      "compare_at_price": null,
+      "moq": 144,
+      "collections": [
+        "stem-toys"
+      ],
+      "images": [
+        {
+          "src": "/images/180752.webp",
+          "alt": "Two children playing the bead matching game, copying coloured bead patterns into clear test tubes on an orange tray"
+        },
+        {
+          "src": "/images/180752-1.webp",
+          "alt": "Orange base tray with five clear test tubes partly filled with coloured beads, loose beads and pattern cards"
+        },
+        {
+          "src": "/images/180752-2.webp",
+          "alt": "A hand using green plastic tweezers to place beads into a test tube, following a pattern card"
+        },
+        {
+          "src": "/images/180752-3.webp",
+          "alt": "Contents: 5 test tubes, 15 pattern cards, 40 beads, 1 base tray and 5 tweezers"
+        },
+        {
+          "src": "/images/180752-4.webp",
+          "alt": "How to play: take a card and a test tube, then follow the bead order from the bottom up and check the stack"
+        }
+      ],
+      "variants": [
+        {
+          "sku": "S180752",
+          "price": 2.98,
+          "inventory_quantity": 0
+        }
+      ],
+      "video": {
+        "src": "/videos/180752.mp4",
+        "poster": "/videos/180752-poster.webp",
+        "width": 720,
+        "height": 960,
+        "duration": 31,
+        "uploadDate": "2026-12-01",
+        "caption": "Bead matching game in play: sorting colours with the tweezers"
+      }
     }
   ],
   "collections": [
