@@ -4690,6 +4690,53 @@
           "inventory_quantity": 0
         }
       ]
+    },
+    {
+      "id": 8197042497,
+      "title": "Fashion Villa Dollhouse, DIY Kit, Slide & Piano",
+      "handle": "diy-fashion-villa-dollhouse-slide-piano",
+      "body_html": "<p>A DIY fashion villa dollhouse that builds to 37 inches wide across three floors. Pink curly slide, piano room, two dolls and a furnished garden, flat in a 41 x 30 x 13 cm box. USD 15.96 at MOQ 40.</p>\n\n<h3>Check the footprint before you order</h3>\n<p>Assembled, this is about 37 x 29 x 24 inches — roughly 95 x 75 x 62 cm. That is a metre of shelf, not a corner of one. Retailers who buy it as a \"big gift\" are right; retailers who picture it on a standard gondola end are not. Measure first, because the box gives no clue: it is 13 cm deep.</p>\n\n<h3>What the parts sheet tells your buyer</h3>\n<p>The kit is broken down part by part with quantities printed on the sheet — 50 of the smallest clips, 22 long rails, 21 short rails, 29 fence panels and so on. That sheet is the honest answer to \"will my child actually finish this\", so we can send it as a PDF for your own listing. It also tells you what breaks first: the clips.</p>\n\n<h3>What is inside</h3>\n<p>Two dolls, a curly pink slide from the first floor, a piano room, a bedroom with a teal-framed bed, a lounge with a white tufted sofa, a bathroom, a dressing table, an archway with hanging ornaments, a pergola with parasol and garden table, chairs, four pets, two trees and a full white picket fence with gate.</p>\n\n<h3>Freight</h3>\n<p>0.153 CBM per carton of 8, so 0.0191 CBM per set. MOQ 40 is five cartons, 0.765 CBM. A 40HQ at about 68 CBM holds roughly 444 cartons, about 3,550 sets. The flat 13 cm box stacks well, which is what keeps the landed cost reasonable on a set this size.</p>\n\n<h3>Testing</h3>\n<p>The factory record carries no test report, so testing reads \"on request\". Tell us your market and we will quote the EN71 or ASTM package with the order.</p>\n\n<h3>Specification</h3>\n<table class=\"spec-table\">\n<tbody>\n<tr><td>Item No.</td><td>S197041 / 1237-3</td></tr>\n<tr><td>Product Name</td><td>DIY Fashion Villa Dollhouse, 3 Floors</td></tr>\n<tr><td>Assembled Size</td><td>37.3 x 29.4 x 24.2 in (94.7 x 74.7 x 61.5 cm), as printed on the artwork</td></tr>\n<tr><td>Set contents</td><td>2 dolls, slide, piano, bedroom, lounge, bathroom, pergola, pets, trees, fence</td></tr>\n<tr><td>MOQ Minimum Order Quantity</td><td>40 PCS (5 cartons)</td></tr>\n<tr><td>Package Type</td><td>Colour box</td></tr>\n<tr><td>Packaging Size</td><td>41 x 30 x 13 cm</td></tr>\n<tr><td>Export Carton Qty</td><td>8 PCS / Carton</td></tr>\n<tr><td>Carton Dimension</td><td>85 x 29 x 62 cm</td></tr>\n<tr><td>Carton Volume</td><td>0.153 CBM / 5.39 Cuft</td></tr>\n<tr><td>Carton Gross Weight</td><td>22 KG</td></tr>\n<tr><td>Carton Net Weight</td><td>19 KG</td></tr>\n</tbody>\n</table>",
+      "vendor": "Kidtoy Factory",
+      "product_type": "Dollhouses",
+      "tags": [
+        "Dollhouse",
+        "DIY Assembly",
+        "Fashion Villa",
+        "Role Play",
+        "Gift",
+        "Wholesale"
+      ],
+      "price": 15.96,
+      "compare_at_price": null,
+      "moq": 40,
+      "collections": [
+        "dollhouse"
+      ],
+      "images": [
+        {
+          "src": "/images/197041.webp",
+          "alt": "Pink three-storey fashion villa dollhouse with curly slide, piano room, furnished balconies, garden parasol and white fence"
+        },
+        {
+          "src": "/images/197041-1.webp",
+          "alt": "Parts sheet listing every wall panel, rail, furniture piece and doll in the kit, each with its quantity"
+        },
+        {
+          "src": "/images/197041-2.webp",
+          "alt": "Dimension sheet showing the villa at 37.3 x 29.4 x 24.2 inches assembled, with the retail box and doll for scale"
+        },
+        {
+          "src": "/images/197041-3.webp",
+          "alt": "Close-up of two dolls sliding down the pink curly slide inside the villa"
+        }
+      ],
+      "variants": [
+        {
+          "sku": "S197041",
+          "price": 15.96,
+          "inventory_quantity": 0
+        }
+      ]
     }
   ],
   "collections": [
