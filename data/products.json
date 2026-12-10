@@ -5965,6 +5965,64 @@
           "image": "/images/301302-3.webp"
         }
       ]
+    },
+    {
+      "id": 301300,
+      "title": "Floating Ball Elephant, Lights & Music",
+      "handle": "floating-ball-elephant-lights-music",
+      "body_html": "<p>An air-powered push-along elephant: a fan in the body lifts a striped ball on a stream of air, and light and music run while the ball is up. Grey or blue, graded 3+. USD 2.50 at MOQ 432.</p>\n\n<h3>The same idea as the crocodile, in a different shape</h3>\n<p>If you already stock the crocodile version, this is the shelf-mate: one body shape for the boys' side of the aisle, one for the girls', both working the same way. A child pushes the elephant, the ball floats along in front of the trunk, and the moment the ball drops the sound stops, which teaches cause and effect without a word of instruction.</p>\n\n<h3>What it does</h3>\n<p>Ball levitates on the air stream from the yellow crown nozzle, LED light, music, and four gliding wheels under the base. The ears and the trunk are soft moulded relief on a single rounded body, and the eye is a printed decal rather than a glued part, so there is nothing for a toddler to pick off in the first week.</p>\n\n<h3>Two colours, one code</h3>\n<p>Grey body with lime ears, and blue body with yellow ears. Both ship under one item number at one price, so a carton can be split; tell us the ratio when you order.</p>\n\n<h3>Age grading differs from the crocodile</h3>\n<p>The box marks this one 3+, while the crocodile in the same family is marked 18M+. Both have a small ball, so check which grading your market accepts for the bin you are filling before mixing the two on the same shelf.</p>\n\n<h3>Battery</h3>\n<p>The current factory sheet does not record the cell count or size for this item, so we have left it off the specification rather than guess. Ask us before you print battery information on your listing or your packaging.</p>\n\n<h3>Carton figures</h3>\n<p>A hundred and forty-four pieces go into 72 x 47 x 83 cm, 0.281 CBM, 31.7 kg gross against 28.7 kg net. That is 0.001951 CBM per unit and about 0.22 kg each, marginally tighter than the crocodile version, so the two can share a container plan.</p>\n<p>At MOQ 432 you are buying three cartons, about 0.84 CBM. A 40HQ at roughly 68 CBM takes 242 cartons, or about 34,850 pieces.</p>\n\n<table class=\"w-full text-sm\">\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Item No.</td><td>S301300</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Factory No.</td><td>JF63208-1</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Product Category</td><td>Baby push-along toy, floating ball elephant</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Functions</td><td>Levitating ball, LED light, music, gliding wheels</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Colour Options</td><td>Grey / green, blue / yellow</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Package Type &amp; Size</td><td>Colour Box, 14.2 x 8.2 x 12.8 cm</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Age Grading</td><td>3+</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Export Carton Qty</td><td>144 pcs</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Carton Dimension</td><td>72 x 47 x 83 cm</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Carton Volume</td><td>0.281 CBM</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Carton Gross Weight</td><td>31.7 KG</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Carton Net Weight</td><td>28.7 KG</td></tr>\n</table>",
+      "vendor": "Kidtoy Factory",
+      "product_type": "Baby push-along toy",
+      "tags": [
+        "baby toys",
+        "push along",
+        "floating ball",
+        "light and music",
+        "3+"
+      ],
+      "price": 2.5,
+      "compare_at_price": 0,
+      "moq": 432,
+      "unit": "pcs",
+      "collections": [
+        "baby-toys"
+      ],
+      "images": [
+        {
+          "src": "/images/301300.webp",
+          "alt": "Floating ball elephant toys in grey and blue with the striped ball hovering above the yellow nozzle, on a bedroom floor"
+        },
+        {
+          "src": "/images/301300-1.webp",
+          "alt": "A toddler in dungarees touching the hovering striped ball above the grey elephant"
+        },
+        {
+          "src": "/images/301300-2.webp",
+          "alt": "Four detail panels: the elephant face, the levitating ball on its air stream, the soft ear relief and the gliding wheels"
+        },
+        {
+          "src": "/images/301300-3.webp",
+          "alt": "Specifications sheet showing the grey and blue elephants, the colour box and the 3+ age marking"
+        },
+        {
+          "src": "/images/301300-4.webp",
+          "alt": "The grey and blue elephants beside their colour box on a white background"
+        }
+      ],
+      "variants": [
+        {
+          "sku": "S301300",
+          "title": "Grey / green",
+          "price": 2.5,
+          "image": "/images/301300-1.webp"
+        },
+        {
+          "sku": "S301300",
+          "title": "Blue / yellow",
+          "price": 2.5,
+          "image": "/images/301300-3.webp"
+        }
+      ]
     }
   ],
   "collections": [
@@ -6007,7 +6065,7 @@
       "id": 467021955311,
       "title": "Baby Toys",
       "handle": "baby-toys",
-      "body_html": "<p>First-year toys chosen for what a toddler actually does with them: push, chase, chew and drop. Rounded mouldings, no glue-on parts, and age grading that starts at 18 months rather than 3 years, so the range fits a baby aisle instead of a general toy shelf.</p>"
+      "body_html": "<p>First-year toys chosen for what a toddler actually does with them: push, chase, chew and drop. Rounded mouldings, no glue-on parts, and age grading from 18 months upward, so the range fits a baby aisle instead of a general toy shelf. Each line states its own grading, because 18M+ and 3+ are not interchangeable in every market.</p>"
     }
   ]
 }
