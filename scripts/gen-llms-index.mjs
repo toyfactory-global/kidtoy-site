@@ -101,6 +101,12 @@ if (llms.includes(START) && llms.includes(END)) {
    against data/products.json. Keeping them in the generator means adding a
    product or a whole category can never leave llms.txt stale. */
 const catCounts = {};
+const moqValues = products.products.map((p) => Number(p.moq)).filter((n) => n > 0);
+const priceValues = products.products.map((p) => Number(p.price)).filter((n) => n > 0);
+const moqMin = Math.min(...moqValues);
+const moqMax = Math.max(...moqValues);
+const priceMin = Math.min(...priceValues);
+const priceMax = Math.max(...priceValues);
 products.products.forEach((p) => (p.collections || []).forEach((k) => (catCounts[k] = (catCounts[k] || 0) + 1)));
 const outLines = llms.split(/\r?\n/);
 for (let i = 0; i < outLines.length; i++) {
@@ -109,6 +115,14 @@ for (let i = 0; i < outLines.length; i++) {
     outLines[i] = line
       .replace(/Catalogue size:\s*\d+ product lines/, `Catalogue size: ${products.products.length} product lines`)
       .replace(/across\s+\d+\s+categor/, `across ${products.collections.length} categor`);
+  }
+  if (/Minimum order quantity/.test(line)) {
+    outLines[i] = line
+      .replace(/from \d+ pcs/, `from ${moqMin} pcs`)
+      .replace(/is [\d.]+[–-][\d.]+ pcs/, `is ${moqMin}–${moqMax} pcs`);
+  }
+  if (/FOB price range/.test(line)) {
+    outLines[i] = outLines[i].replace(/USD [\d.]+[–-][\d.]+/, `USD ${priceMin.toFixed(2)}–${priceMax.toFixed(2)}`);
   }
   const m = line.match(/collections\/([a-z0-9-]+)\//);
   if (m && catCounts[m[1]]) {
