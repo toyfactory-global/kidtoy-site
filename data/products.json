@@ -6388,6 +6388,57 @@
           "price": 4.18
         }
       ]
+    },
+    {
+      "id": 217888,
+      "title": "Magnetic Cut Fruit Picnic Box, 25 Pieces",
+      "handle": "magnetic-cut-fruit-picnic-box-25-pieces",
+      "body_html": "<p>A 25-piece magnetic cut-fruit set in a lunch-box style picnic case: 13 fruit pieces, cutting board, knife and a table service for two. USD 5.96 at MOQ 72.</p>\n\n<h3>Magnets, not velcro</h3>\n<p>Most cutting toys hold their pieces together with hook-and-loop tape, which frays and stops gripping after a few hundred cuts. This one uses magnets: the two halves pull back together and line up by themselves, so the fruit looks whole again in one movement, and there is nothing to wear out. That is the single reason this set costs more than a velcro version and the reason it survives a playgroup.</p>\n\n<h3>The box is the carry case</h3>\n<p>A moulded tray with dividers holds every piece, a clear lid closes over it and a handle folds flat. Nothing is loose in a bag, and the set packs away in one object - which is also how it is meant to be sold: as a picnic box, not as 25 parts.</p>\n\n<h3>What is in the 25 pieces</h3>\n<p>Thirteen fruit pieces: pineapple, avocado, strawberry, lemon, banana, durian, dragon fruit, passion fruit, orange, a watermelon cut in half, plus a whole watermelon, a tomato and a green melon. Then a cutting board, a knife with a red handle, two cups, two saucers, two spoons, two forks and two white cutlery knives. Enough for two children to serve each other.</p>\n\n<h3>Age and play value</h3>\n<p>The box is marked 3+. The cutting action is the fine-motor part - holding the fruit steady while the blade goes through - and the magnetic rejoin is what lets a child do it over and over without the set degrading.</p>\n\n<h3>Carton figures</h3>\n<p>Twenty-four sets go into 77 x 39.5 x 80 cm, 0.243 CBM, 22.3 kg gross against 20.3 kg net. That is 0.010125 CBM per set and about 0.93 kg each.</p>\n<p>At MOQ 72 you are buying three cartons, about 0.73 CBM. A 40HQ at roughly 68 CBM takes 279 cartons, or about 6,700 sets.</p>\n\n<table class=\"w-full text-sm\">\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Item No.</td><td>S217888</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Factory No.</td><td>995-11</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Product Category</td><td>Magnetic cut fruit set, pretend play picnic box</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Pieces</td><td>25 pcs: 13 fruit pieces, cutting board, knife, 2 cups, 2 saucers, 2 spoons, 2 forks, 2 cutlery knives</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Assembly</td><td>Magnetic - halves pull together and align without hook-and-loop tape</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Package Type &amp; Size</td><td>Colour Box, 37 x 25.5 x 9.5 cm</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Age Grading</td><td>3+</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Export Carton Qty</td><td>24 sets</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Carton Dimension</td><td>77 x 39.5 x 80 cm</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Carton Volume</td><td>0.243 CBM</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Carton Gross Weight</td><td>22.3 KG</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Carton Net Weight</td><td>20.3 KG</td></tr>\n</table>",
+      "vendor": "Kidtoy Factory",
+      "product_type": "Pretend play food set",
+      "tags": [
+        "pretend play",
+        "cutting toy",
+        "magnetic",
+        "play food",
+        "picnic set"
+      ],
+      "price": 5.96,
+      "compare_at_price": 0,
+      "moq": 72,
+      "unit": "sets",
+      "collections": [
+        "pretend-play-toys"
+      ],
+      "images": [
+        {
+          "src": "/images/217888.webp",
+          "alt": "Magnetic cut fruit picnic box open on a green check mat with the 25 pieces laid out around it, knife and board in front"
+        },
+        {
+          "src": "/images/217888-1.webp",
+          "alt": "A girl cutting a strawberry with the red-handled knife at a garden table, the picnic box full of fruit beside her"
+        },
+        {
+          "src": "/images/217888-2.webp",
+          "alt": "Close-up of the cutting board with a dragon fruit cut in half, the red-handled knife, a cup and fork beside the tray"
+        },
+        {
+          "src": "/images/217888-3.webp",
+          "alt": "Accessories sheet: cutting board, knife, two cups and saucers, six pieces of cutlery and thirteen fruit pieces"
+        },
+        {
+          "src": "/images/217888-4.webp",
+          "alt": "The picnic box colour box marked 37 by 25.5 by 9.5 cm with the fruit set and table service shown on the front"
+        }
+      ],
+      "variants": [
+        {
+          "sku": "S217888",
+          "title": "Fruit set, 25 pcs",
+          "price": 5.96
+        }
+      ]
     }
   ],
   "collections": [
@@ -6437,6 +6488,12 @@
       "title": "Sport Toys",
       "handle": "sport-toys",
       "body_html": "<p>Indoor training pieces for children who need somewhere to put the energy: punching targets, rebound boards and reaction games. Built for a bedroom rather than a gym, with no floor anchors, no sharp hardware and a volume a parent can live with.</p>"
+    },
+    {
+      "id": 467021955313,
+      "title": "Pretend Play Toys",
+      "handle": "pretend-play-toys",
+      "body_html": "<p>Role-play sets built around one action a child can repeat: cutting, serving, stacking or filling. Every item here is a self-contained kit in its own carry case, so it travels to a restaurant table or a grandparent's house without losing half its pieces.</p>"
     }
   ]
 }
