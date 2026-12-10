@@ -5517,6 +5517,62 @@
           "inventory_quantity": 0
         }
       ]
+    },
+    {
+      "id": 201142,
+      "title": "Villa Building Set, 312 Pieces, 15 Rooms, Twin Slides",
+      "handle": "villa-building-set-312-pieces-15-rooms-twin-slides",
+      "body_html": "<p>A 312-piece injection-moulded villa that builds to 96 cm tall across five floors, fifteen rooms and two balconies, with two spiral slides and a fenced ranch pen at the foot. USD 17.96 at MOQ 40.</p>\n\n<h3>Two slides is the reason to pick this one</h3>\n<p>The contents list records two spiral slides, not one. On the built model that means a long slide sweeping down the left front and a second one curling down the right flank, so two children can run the villa at the same time. Between them sits a straight slide, and the fifteen printed rooms sit behind all three.</p>\n\n<h3>Narrow but deep: 59 x 63 x 96 cm</h3>\n<p>This is the version for a corner. Assembled it is 59 cm wide, 63 cm deep and 96 cm tall, which is around 0.37 square metres of floor - wider than it looks front on, because the front section projects toward the viewer. Compare that to a bay before you commit: this is a floor or end-cap item, not a shelf item, and the depth is the number that catches people out.</p>\n\n<h3>Five floors, fifteen rooms</h3>\n<p>Five stacked levels carry fifteen printed rooms and two balconies with white filigree railings and yellow tassels. Interiors include a pink bedroom at the top of the taller tower, a bathroom with a blue tiled wall and tub, a kitchen with stove and sink, a lounge with blue armchairs and a dressing room. Every floor is printed rather than left blank, which is what holds the price up at retail.</p>\n\n<h3>The ranch pen earns its place</h3>\n<p>The set includes a white fenced pen with a horse, a cow and a deer, plus a paddling pool, a parasol with two chairs, a small pink table with two white chairs, a blue pet carrier, a cat and a dog. That outdoor group is what stops the ground level from being an empty plinth, and it is the part children reach for first.</p>\n<p>Beyond those, the factory contents list adds six furniture pieces, six potted plants, a bookshelf, a lounge chair set, a lounge bed and one doll.</p>\n\n<h3>About the lights</h3>\n<p>The factory name records the set as supplied with a light string, and one string is listed in the contents. Which cell it uses and whether it is replaceable are not recorded, so confirm that before you write anything about batteries on your listing.</p>\n\n<h3>Carton figures</h3>\n<p>Eight colour boxes go into a carton of 61 x 52.5 x 82.5 cm, 0.264 CBM, 29 kg gross against 26 kg net. Eight boxes at 0.0295 CBM each come to 0.236 CBM inside that carton, so about eleven per cent is air and the cube per unit lands at 0.033 CBM.</p>\n<p>At MOQ 40 you are buying five cartons, about 1.3 CBM. A 40HQ at roughly 68 CBM takes 257 cartons, or about 2,050 pieces, on its own. This is the heaviest cube in the range per unit, so pair it with a flat-packed set if you are filling a container.</p>\n\n<h3>Age grading and small parts</h3>\n<p>The box is marked 3+ and carries a small-parts warning. Animals, chairs, tableware and plants are loose enough to matter, so if your market needs a translated choking-hazard statement, confirm that before you print your own carton marking.</p>\n\n<table class=\"w-full text-sm\">\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Item No.</td><td>S201142</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Factory No.</td><td>556-106A</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Product Category</td><td>DIY assembling villa, castle dollhouse</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Pieces</td><td>312 pcs, as marked on the colour box</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Assembled Size</td><td>59 x 63 x 96 cm</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Layout</td><td>5 floors, 15 rooms, 2 balconies</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Slides</td><td>2 spiral slides and 1 straight slide</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Package Type &amp; Size</td><td>Colour Box, 59 x 12.5 x 40 cm</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Age Grading</td><td>3+ with small-parts warning</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Export Carton Qty</td><td>8 pcs</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Carton Dimension</td><td>61 x 52.5 x 82.5 cm</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Carton Volume</td><td>0.264 CBM</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Carton Gross Weight</td><td>29 KG</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Carton Net Weight</td><td>26 KG</td></tr>\n</table>",
+      "vendor": "Kidtoy Factory",
+      "product_type": "DIY building set, dollhouse villa",
+      "tags": [
+        "dollhouse",
+        "building set",
+        "villa",
+        "312 pieces",
+        "pretend play",
+        "ranch"
+      ],
+      "price": 17.96,
+      "compare_at_price": 0,
+      "moq": 40,
+      "unit": "pcs",
+      "collections": [
+        "dollhouse"
+      ],
+      "images": [
+        {
+          "src": "/images/201142.webp",
+          "alt": "Pink villa building set, 312 pieces, five levels with two roofed towers, two magenta spiral slides, the doll and the fenced ranch pen on white"
+        },
+        {
+          "src": "/images/201142-1.webp",
+          "alt": "A girl kneeling on a rug placing an animal into the white ranch pen in front of the pink villa"
+        },
+        {
+          "src": "/images/201142-2.webp",
+          "alt": "Close-up of the right spiral slide, the kitchen, the bathroom with tub and the doll at the base"
+        },
+        {
+          "src": "/images/201142-3.webp",
+          "alt": "Assembled villa with the 59 cm width, 63 cm depth and 96 cm height marked"
+        },
+        {
+          "src": "/images/201142-4.webp",
+          "alt": "Colour box measuring 59 by 12.5 by 40 cm, marked 3+, 312 pieces and 15 rooms"
+        },
+        {
+          "src": "/images/201142-5.webp",
+          "alt": "The assembled villa beside its colour box on white"
+        }
+      ],
+      "variants": [
+        {
+          "sku": "S201142",
+          "price": 17.96,
+          "inventory_quantity": 0
+        }
+      ]
     }
   ],
   "collections": [
