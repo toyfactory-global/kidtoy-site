@@ -6686,6 +6686,57 @@
           "price": 5.2
         }
       ]
+    },
+    {
+      "id": 203067,
+      "title": "Mini Fried Chicken Shop, 52 Pieces",
+      "handle": "mini-fried-chicken-shop-52-pieces",
+      "body_html": "<p>A counter-top fried chicken stand with the same cold trick as our teppanyaki shop: food goes into the basket with ice water and changes colour. 52 pieces. USD 4.02 at MOQ 60.</p>\n\n<h3>Two activities, not one</h3>\n<p>Frying is the first: the basket holds iced water, the chicken pieces go in, and they change colour on contact. Building is the second: the burger comes apart into bun, lettuce, patty and cheese and stacks back together, so the set covers both cooking and assembly.</p>\n\n<h3>The shop front does the selling</h3>\n<p>A lit GUGU CHICKEN sign on an awning post, a cutlery cup, a service-hours board, three priced menu trays (egg tarts, chicken, chips), a $30 fried chicken poster, a 24H sign and a QR payment stand. The takeaway bag is the part children repeat: pack the burger and fries, hand it over, start again.</p>\n\n<h3>What is in the 52 pieces</h3>\n<p>The stand with frying basket, spatula and tongs, the takeaway bag, burger with separate layers, chicken pieces, fries, nuggets box, pizza box, egg tarts, sausage, tomato, lettuce, sauce bottle, two cola cups, three coffee cups, the menu trays and the payment sign.</p>\n\n<h3>Same carton as the teppanyaki shop</h3>\n<p>This is built on the same chassis as our mini teppanyaki stand, and it ships in an identical carton: 50 x 31 x 55 cm, 0.085 CBM, 12 pieces. If you stock the two together you deal with one pallet pattern and one freight quote, and the two stands sit side by side in a display without looking mismatched.</p>\n<p>Weight is lower on this one - 10.2 kg gross against 8.67 kg net - so 0.007083 CBM and about 0.85 kg per unit. MOQ 60 is five cartons, about 0.43 CBM. A 40HQ takes 800 cartons, roughly 9,600 pieces.</p>\n\n<h3>Power - one gap to close</h3>\n<p>The frying sound and light need cells, but the factory sheet does not record the type or count, so we have left it off the specification rather than guess. Ask us before you print battery information on your box or listing.</p>\n\n<h3>Age grading</h3>\n<p>The box is marked 3+. The burger layers and the smaller food pieces are the reason to keep that marking on your own listing.</p>\n\n<table class=\"w-full text-sm\">\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Item No.</td><td>S203067</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Factory No.</td><td>889-293A</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Product Category</td><td>Play kitchen, mini fried chicken shop</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Functions</td><td>Ice-water colour-changing food, DIY burger assembly, frying sound and light, takeaway packing, QR payment stand</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Pieces</td><td>52 pcs including takeaway bag, menu trays and play food</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Product Size</td><td>41.5 x 25.8 x 39.2 cm</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Package Type &amp; Size</td><td>Colour Box, 26.5 x 8 x 30 cm</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Age Grading</td><td>3+</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Export Carton Qty</td><td>12 pcs</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Carton Dimension</td><td>50 x 31 x 55 cm</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Carton Volume</td><td>0.085 CBM</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Carton Gross Weight</td><td>10.2 KG</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Carton Net Weight</td><td>8.67 KG</td></tr>\n</table>",
+      "vendor": "Kidtoy Factory",
+      "product_type": "Play kitchen",
+      "tags": [
+        "pretend play",
+        "fried chicken",
+        "colour changing food",
+        "play kitchen",
+        "52 pcs"
+      ],
+      "price": 4.02,
+      "compare_at_price": 0,
+      "moq": 60,
+      "unit": "pcs",
+      "collections": [
+        "pretend-play-toys"
+      ],
+      "images": [
+        {
+          "src": "/images/203067.webp",
+          "alt": "Mini fried chicken shop on white with GUGU CHICKEN awning sign, frying basket, menu trays at 10 59 and 12, cola cups and coffee cups"
+        },
+        {
+          "src": "/images/203067-1.webp",
+          "alt": "A boy kneeling on the floor pressing a chicken piece into the frying basket of the GUGU CHICKEN stand"
+        },
+        {
+          "src": "/images/203067-2.webp",
+          "alt": "Three numbered features: colour-changing food in the basket, DIY hamburger assembly from separate layers, and packing the takeaway bag"
+        },
+        {
+          "src": "/images/203067-3.webp",
+          "alt": "Four side panels showing the ice water colour change, burger assembly, takeaway packing and the full ingredient set, with 41.5 by 25.8 by 39.2 cm dimensions"
+        },
+        {
+          "src": "/images/203067-4.webp",
+          "alt": "Specifications: package 26.5 by 8 by 30 cm, 12 per carton, carton 50 by 31 by 55 cm, 10.2 kg gross, with the MINI KITCHEN fried chicken box shown"
+        }
+      ],
+      "variants": [
+        {
+          "sku": "S203067",
+          "title": "Fried chicken shop, 52 pcs",
+          "price": 4.02
+        }
+      ]
     }
   ],
   "collections": [
