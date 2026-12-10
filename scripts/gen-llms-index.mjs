@@ -96,5 +96,28 @@ if (llms.includes(START) && llms.includes(END)) {
   llms = `${llms.trimEnd()}\n\n${block}\n`;
 }
 
+
+/* The declared totals and per-category counts are what check-site.cjs compares
+   against data/products.json. Keeping them in the generator means adding a
+   product or a whole category can never leave llms.txt stale. */
+const catCounts = {};
+products.products.forEach((p) => (p.collections || []).forEach((k) => (catCounts[k] = (catCounts[k] || 0) + 1)));
+const outLines = llms.split(/\r?\n/);
+for (let i = 0; i < outLines.length; i++) {
+  const line = outLines[i];
+  if (/Catalogue size:/.test(line)) {
+    outLines[i] = line
+      .replace(/Catalogue size:\s*\d+ product lines/, `Catalogue size: ${products.products.length} product lines`)
+      .replace(/across\s+\d+\s+categor/, `across ${products.collections.length} categor`);
+  }
+  const m = line.match(/collections\/([a-z0-9-]+)\//);
+  if (m && catCounts[m[1]]) {
+    const n = catCounts[m[1]];
+    const word = `${n} line${n === 1 ? "" : "s"}`;
+    if (/—\s*\d+\s+lines?/.test(line)) outLines[i] = line.replace(/—\s*\d+\s+lines?/, `— ${word}`);
+    else outLines[i] = line.replace(/\s*$/, ` — ${word}`);
+  }
+}
+llms = outLines.join("\n");
 fs.writeFileSync('public/llms.txt', llms);
 console.log(`[llms] product index: ${listed} items, file ${llms.length} bytes`);

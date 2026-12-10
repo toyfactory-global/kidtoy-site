@@ -50,4 +50,12 @@ export const GUIDE_MAP: Record<string, GuideLink[]> = {
     { slug: 'toy-age-grading-explained', title: 'Age grading, and what it changes' },
     { slug: 'carton-drop-test-and-crushed-boxes', title: 'Drop tests and crushed cartons' },
   ],
+  'baby-toys': [
+    { slug: 'toy-age-grading-explained', title: 'Age grading: what 18M+ actually means' },
+    { slug: 'toy-safety-labeling-requirements', title: 'What has to be on the label' },
+    { slug: 'battery-toys-un383-air-freight', title: 'UN38.3 for battery toys, in plain terms' },
+    { slug: 'wholesale-toy-price-points-by-channel', title: 'Price points by sales channel' },
+    { slug: 'container-loading-calculation-cartons-cbm', title: 'How many cartons fit in a container' },
+    { slug: 'hs-code-9503-toy-import-duty', title: 'How toy import duty is calculated' },
+  ],
 };
