@@ -5846,6 +5846,67 @@
           "price": 20.36
         }
       ]
+    },
+    {
+      "id": 218725,
+      "title": "Water Marbling Art Kit, 40 Sheets, 12 Pigments",
+      "handle": "water-marbling-art-kit-40-sheets-12-pigments",
+      "body_html": "<p>A water marbling kit: pour the base liquid into the A5 tray, drip pigment, comb a pattern and lift it off with paper. 40 sheets, 12 pigments and four plaster shapes to marble and keep. USD 2.70 at MOQ 180.</p>\n\n<h3>Nobody has to be able to draw</h3>\n<p>This is the reason the format sells. The pattern floats on the surface of the tray before any paper touches it, so the child is choosing colours and combing them, not drawing a picture. A four-year-old and an adult get results from the same tray, which is why the box leans on parent-child interaction rather than on a finished artwork.</p>\n\n<h3>What is in the box</h3>\n<p>One A5 plastic tray, two 250 ml bottles of base liquid, 40 sheets of paper, 12 pigment bottles, a comb, two straws, six scratch awls, a 50 ml measuring cup, tweezers, a wipe-clean apron, one instruction booklet and four plaster shapes.</p>\n\n<h3>The plaster shapes are the difference</h3>\n<p>Paper kits end up in a drawer. The four plaster pieces can be marbled the same way and then kept as ornaments, which gives the kit a second, slower session after the paper is gone - and gives you something to photograph for your own listing.</p>\n\n<h3>Consumables, and what to watch</h3>\n<p>Forty sheets works out at about ten sessions of four prints. The paper runs out before the pigments do, and schools will ask for both. If you are selling to classrooms rather than to parents, ask us for a refill quote with your order so the second purchase is not a surprise.</p>\n\n<h3>Colours and mess</h3>\n<p>Pigment stains fabric, so the apron in the box is not decoration. Keep the tray on a wipe-clean surface, and keep the pigments away from children under three even though the box is marked 3+.</p>\n\n<h3>Carton figures</h3>\n<p>Thirty-six kits go into 81 x 30 x 66 cm, 0.16 CBM, 15 kg gross against 13 kg net. That is 0.004444 CBM per kit and about 0.42 kg each.</p>\n<p>At MOQ 180 you are buying five cartons, about 0.8 CBM. A 40HQ at roughly 68 CBM takes 425 cartons, or about 15,300 kits, so this is a low-freight line that suits being mixed with bulkier toys.</p>\n\n<table class=\"w-full text-sm\">\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Item No.</td><td>S218725</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Factory No.</td><td>YS11</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Product Category</td><td>Water marbling art kit, ebru painting set</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Set Contents</td><td>A5 tray x1, 250 ml base liquid x2, paper x40, pigment x12, comb x1, straw x2, scratch awl x6, 50 ml cup x1, tweezers x1, apron x1, instructions x1, plaster shape x4</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Package Type &amp; Size</td><td>Colour Box, 29 x 21.5 x 6.5 cm</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Age Grading</td><td>3+</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Export Carton Qty</td><td>36 pcs</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Carton Dimension</td><td>81 x 30 x 66 cm</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Carton Volume</td><td>0.16 CBM</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Carton Gross Weight</td><td>15 KG</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Carton Net Weight</td><td>13 KG</td></tr>\n</table>",
+      "vendor": "Kidtoy Factory",
+      "product_type": "Water marbling art kit",
+      "tags": [
+        "stem",
+        "art kit",
+        "water marbling",
+        "ebru",
+        "craft kit"
+      ],
+      "price": 2.7,
+      "compare_at_price": 0,
+      "moq": 180,
+      "unit": "sets",
+      "collections": [
+        "stem-toys"
+      ],
+      "images": [
+        {
+          "src": "/images/218725.webp",
+          "alt": "Water marbling kit on a table: box, tray of swirled paint, twelve pigment bottles, apron, comb, awls and four marbled plaster shapes"
+        },
+        {
+          "src": "/images/218725-1.webp",
+          "alt": "Foil-blocked box beside two marbled prints hanging on a line with wooden pegs"
+        },
+        {
+          "src": "/images/218725-2.webp",
+          "alt": "The four steps: pour the base liquid, drip pigment, draw the pattern with an awl, then lay paper on the surface"
+        },
+        {
+          "src": "/images/218725-3.webp",
+          "alt": "Kit contents laid out: A5 tray, two 250 ml bottles, instructions, 40 sheets of paper, tweezers, apron, twelve pigments, comb, cup, straws and six awls"
+        },
+        {
+          "src": "/images/218725-4.webp",
+          "alt": "Box front beside the labelled contents sheet and four plaster shapes shown as plain gypsum pieces"
+        }
+      ],
+      "variants": [
+        {
+          "sku": "S218725",
+          "title": "Full kit",
+          "price": 2.7
+        }
+      ],
+      "video": {
+        "src": "/videos/218725.mp4",
+        "poster": "/videos/218725-poster.webp",
+        "width": 720,
+        "height": 1280,
+        "duration": "PT29S",
+        "durationLabel": "29 seconds",
+        "uploadDate": "2026-12-10",
+        "caption": "Demo: dripping pigment into the tray, combing a pattern and lifting it onto paper"
+      }
     }
   ],
   "collections": [
