@@ -10,7 +10,7 @@
 - Location: Chenghai District, Shantou, Guangdong, China
 - Facility: 5,000 m² manufacturing site in Chenghai, the toy production cluster of Guangdong
 - Business model: B2B wholesale, factory direct. OEM (build to buyer specification) and ODM (buyer selects from existing moulds, factory applies their branding)
-- Catalogue size: 110 product lines across 6 categories
+- Catalogue size: 111 product lines across 6 categories
 - Minimum order quantity: from 40 pcs on selected items; the range is 30–576 pcs depending on the item and the packaging
 - FOB price range: USD 0.83–24.80 per piece across the current catalogue
 - Safety standards referenced: CE, EN71, ASTM, CPSIA. Testing scope is item-specific
@@ -27,12 +27,12 @@
 - [STEM toys](https://kidtoycn.com/collections/stem-toys/): soft sensory construction blocks, gel craft kits, touch-reactive music toys, face-changing cube games, handheld rhythm pads, electronic XO chess, magic sets, tabletop football games, buildable robot kits, app and voice control robots, engineering vehicle sets, bluetooth speaker builds, desert rescue robot sets, dinosaur robot builds — 24 lines
 - [Kids makeup](https://kidtoycn.com/collections/kids-makeup/): washable cosmetics, nail art, craft boxes and pretend-play beauty cases, DIY beading machines and charm jewellery boxes, nail art dressing tables and beaded dressing tables and charm jewellery tins and three-tier aluminium cases and plush bag sets and light-up drawing board sets and trolley cases makeup handbags and charm jewellery display boxes and beaded designer boxes and unicorn and butterfly makeup cases — 40 lines
 - [DOLLHOUSE](https://kidtoycn.com/collections/dollhouse/): flat-packed princess villa dollhouses from 64 to 493 pieces, with dolls, furniture, roof lights and glow-in-the-dark versions, sold by the carton — 18 lines
-- [Baby toys](https://kidtoycn.com/collections/baby-toys/): air-powered push-along crocodiles with floating ball, lights and music, graded 18M+ for first-year play — 3 lines
+- [Baby toys](https://kidtoycn.com/collections/baby-toys/): air-powered push-along crocodiles with floating ball, lights and music, graded 18M+ for first-year play — 4 lines
 - [Full catalogue](https://kidtoycn.com/collections/all/)
 
 <!-- PRODUCT-INDEX:START -->
 
-## Product index (110 items)
+## Product index (111 items)
 
 One line per sellable item: FOB unit price in USD, MOQ, units per export carton, carton CBM recorded for that item. Every line links to the product page that carries the full spec table.
 
@@ -158,11 +158,12 @@ One line per sellable item: FOB unit price in USD, MOQ, units per export carton,
 - [Five-Storey Villa Building Set, 314 Pieces, 14 Rooms](https://kidtoycn.com/products/five-storey-villa-building-set-314-pieces-14-rooms/) - USD 17.70/pc, MOQ 40, 8/carton, 0.264 CBM per carton
 - [Villa Building Set, 312 Pieces, 15 Rooms, Twin Slides](https://kidtoycn.com/products/villa-building-set-312-pieces-15-rooms-twin-slides/) - USD 17.96/pc, MOQ 40, 8/carton, 0.264 CBM per carton
 
-### Baby Toys (3 items)
+### Baby Toys (4 items)
 
 - [Floating Ball Crocodile, Lights & Music](https://kidtoycn.com/products/floating-ball-crocodile-lights-music/) - USD 2.50/pc, MOQ 432, 144/carton, 0.326 CBM per carton
 - [Floating Ball Elephant, Lights & Music](https://kidtoycn.com/products/floating-ball-elephant-lights-music/) - USD 2.50/pc, MOQ 432, 144/carton, 0.281 CBM per carton
 - [Press and Go Animal Cars, Pack of 4](https://kidtoycn.com/products/press-and-go-animal-cars-pack-of-4/) - USD 4.70/set, MOQ 144, 48/carton, 0.326 CBM per carton
+- [Baby Stroller Rattle Pendant, 3M+](https://kidtoycn.com/products/baby-stroller-rattle-pendant-3m/) - USD 5.06/pc, MOQ 192, 64/carton, 0.308 CBM per carton
 
 <!-- PRODUCT-INDEX:END -->
 
