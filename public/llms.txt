@@ -144,7 +144,7 @@ One line per sellable item: FOB unit price in USD, MOQ, units per export carton,
 - [Folding Bunny Bakery Pretend Play House](https://kidtoycn.com/products/folding-bunny-bakery-pretend-play-house/) - USD 7.36/pc, MOQ 60, 12/carton, 0.207 CBM per carton
 - [Bunny Windmill Castle Pretend Play Set](https://kidtoycn.com/products/bunny-windmill-castle-pretend-play-set/) - USD 9.70/pc, MOQ 30, 6/carton, 0.246 CBM per carton
 - [Bunny Dessert Shop Pretend Play Dollhouse](https://kidtoycn.com/products/bunny-dessert-shop-pretend-play-dollhouse/) - USD 10.80/pc, MOQ 50, 10/carton, 0.319 CBM per carton
-- [Dream Home Dollhouse Villa with Twin Slides and Pool](https://kidtoycn.com/products/dream-home-dollhouse-villa-twin-slides-pool/) - USD 12.76/pc, MOQ 60
+- [Dream Home Dollhouse Villa with Twin Slides and Pool](https://kidtoycn.com/products/dream-home-dollhouse-villa-twin-slides-pool/) - USD 12.76/pc, MOQ 60, 12/carton, 0.201 CBM per carton
 
 <!-- PRODUCT-INDEX:END -->
 
