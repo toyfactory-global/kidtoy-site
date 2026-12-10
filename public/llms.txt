@@ -10,7 +10,7 @@
 - Location: Chenghai District, Shantou, Guangdong, China
 - Facility: 5,000 m² manufacturing site in Chenghai, the toy production cluster of Guangdong
 - Business model: B2B wholesale, factory direct. OEM (build to buyer specification) and ODM (buyer selects from existing moulds, factory applies their branding)
-- Catalogue size: 116 product lines across 8 categories
+- Catalogue size: 117 product lines across 8 categories
 - Minimum order quantity: from 20 pcs on selected items; the range is 20–576 pcs depending on the item and the packaging
 - FOB price range: USD 0.83–24.80 per piece across the current catalogue
 - Safety standards referenced: CE, EN71, ASTM, CPSIA. Testing scope is item-specific
@@ -29,12 +29,12 @@
 - [DOLLHOUSE](https://kidtoycn.com/collections/dollhouse/): flat-packed princess villa dollhouses from 64 to 493 pieces, with dolls, furniture, roof lights and glow-in-the-dark versions, sold by the carton — 18 lines
 - [Baby toys](https://kidtoycn.com/collections/baby-toys/): air-powered push-along crocodiles with floating ball, lights and music, graded 18M+ for first-year play — 5 lines
 - [Sport toys](https://kidtoycn.com/collections/sport-toys/): indoor boxing targets and rebound trainers for children, with speed settings, lights and Bluetooth audio — 2 lines
-- [Pretend play toys](https://kidtoycn.com/collections/pretend-play-toys/): role-play kits in carry cases, including magnetic cut fruit and table service sets — 2 lines
+- [Pretend play toys](https://kidtoycn.com/collections/pretend-play-toys/): role-play kits in carry cases, including magnetic cut fruit and table service sets — 3 lines
 - [Full catalogue](https://kidtoycn.com/collections/all/)
 
 <!-- PRODUCT-INDEX:START -->
 
-## Product index (116 items)
+## Product index (117 items)
 
 One line per sellable item: FOB unit price in USD, MOQ, units per export carton, carton CBM recorded for that item. Every line links to the product page that carries the full spec table.
 
@@ -173,10 +173,11 @@ One line per sellable item: FOB unit price in USD, MOQ, units per export carton,
 - [Dinosaur Boxing Target, Bluetooth Music, 4 Pads](https://kidtoycn.com/products/dinosaur-boxing-target-bluetooth-music-4-pads/) - USD 7.96/pc, MOQ 72, 24/carton, 0.163 CBM per carton
 - [Mecha Robot Boxing Target, 6 Pads, Bluetooth](https://kidtoycn.com/products/mecha-robot-boxing-target-6-pads-bluetooth/) - USD 11.20/pc, MOQ 72, 24/carton, 0.19 CBM per carton
 
-### Pretend Play Toys (2 items)
+### Pretend Play Toys (3 items)
 
 - [Magnetic Cut Fruit Picnic Box, 25 Pieces](https://kidtoycn.com/products/magnetic-cut-fruit-picnic-box-25-pieces/) - USD 5.96/set, MOQ 72, 24/carton, 0.243 CBM per carton
 - [Spraying Kitchen, 103 cm, 110 Pieces](https://kidtoycn.com/products/spraying-kitchen-103cm-110-pieces/) - USD 20.96/pc, MOQ 20, 4/carton, 0.186 CBM per carton
+- [Voice Cash Register with Conveyor, 67 Pieces](https://kidtoycn.com/products/voice-cash-register-with-conveyor-67-pieces/) - USD 8.00/pc, MOQ 72, 24/carton, 0.129 CBM per carton
 
 <!-- PRODUCT-INDEX:END -->
 
