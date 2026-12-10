@@ -193,7 +193,17 @@ const catTitle = productsData.collections.find((c) => c.handle === catHandle)?.t
 const others = productsData.products.filter((p) => p.handle !== product.handle);
 const inSameCat = others.filter((p) => catHandle && (p.collections || []).includes(catHandle));
 const inOtherCat = others.filter((p) => !(catHandle && (p.collections || []).includes(catHandle)));
-const relatedProducts = [...inSameCat.slice(0, 6), ...inOtherCat.slice(0, 6)];
+/* Neighbour-first: products added together (a series, or two sizes of the same
+   villa) sit next to each other in products.json, so ranking same-category
+   items by array distance makes a new product link to its own siblings instead
+   of always linking back to the six oldest pages. */
+const selfIndex = productsData.products.findIndex((p) => p.handle === product.handle);
+const byDistance = [...inSameCat].sort(
+  (a, b) =>
+    Math.abs(productsData.products.findIndex((p) => p.handle === a.handle) - selfIndex) -
+    Math.abs(productsData.products.findIndex((p) => p.handle === b.handle) - selfIndex)
+);
+const relatedProducts = [...byDistance.slice(0, 6), ...inOtherCat.slice(0, 6)];
 
 /* Text links for the siblings that did not fit in the card grid: cards carry
    images, this list carries plain product-name anchors, which is what the
