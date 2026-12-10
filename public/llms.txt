@@ -10,7 +10,7 @@
 - Location: Chenghai District, Shantou, Guangdong, China
 - Facility: 5,000 m² manufacturing site in Chenghai, the toy production cluster of Guangdong
 - Business model: B2B wholesale, factory direct. OEM (build to buyer specification) and ODM (buyer selects from existing moulds, factory applies their branding)
-- Catalogue size: 104 product lines across 5 categories
+- Catalogue size: 105 product lines across 5 categories
 - Minimum order quantity: from 40 pcs on selected items; the range is 30–576 pcs depending on the item and the packaging
 - FOB price range: USD 0.83–24.80 per piece across the current catalogue
 - Safety standards referenced: CE, EN71, ASTM, CPSIA. Testing scope is item-specific
@@ -24,14 +24,14 @@
 
 - [Bubble toys](https://kidtoycn.com/collections/bubble-toys/): electric bubble machines and bubble guns (dinosaur egg, sunflower, cartoon wands, multi-hole blowers) — 14 lines
 - [Water guns](https://kidtoycn.com/collections/water-guns/): battery-powered electric water blasters and bubble/water combos — 11 lines
-- [STEM toys](https://kidtoycn.com/collections/stem-toys/): soft sensory construction blocks, gel craft kits, touch-reactive music toys, face-changing cube games, handheld rhythm pads, electronic XO chess, magic sets, tabletop football games, buildable robot kits, app and voice control robots, engineering vehicle sets, bluetooth speaker builds, desert rescue robot sets, dinosaur robot builds — 21 lines
+- [STEM toys](https://kidtoycn.com/collections/stem-toys/): soft sensory construction blocks, gel craft kits, touch-reactive music toys, face-changing cube games, handheld rhythm pads, electronic XO chess, magic sets, tabletop football games, buildable robot kits, app and voice control robots, engineering vehicle sets, bluetooth speaker builds, desert rescue robot sets, dinosaur robot builds — 22 lines
 - [Kids makeup](https://kidtoycn.com/collections/kids-makeup/): washable cosmetics, nail art, craft boxes and pretend-play beauty cases, DIY beading machines and charm jewellery boxes, nail art dressing tables and beaded dressing tables and charm jewellery tins and three-tier aluminium cases and plush bag sets and light-up drawing board sets and trolley cases makeup handbags and charm jewellery display boxes and beaded designer boxes and unicorn and butterfly makeup cases — 40 lines
 - [DOLLHOUSE](https://kidtoycn.com/collections/dollhouse/): flat-packed princess villa dollhouses from 64 to 493 pieces, with dolls, furniture, roof lights and glow-in-the-dark versions, sold by the carton — 18 lines
 - [Full catalogue](https://kidtoycn.com/collections/all/)
 
 <!-- PRODUCT-INDEX:START -->
 
-## Product index (104 items)
+## Product index (105 items)
 
 One line per sellable item: FOB unit price in USD, MOQ, units per export carton, carton CBM recorded for that item. Every line links to the product page that carries the full spec table.
 
@@ -109,7 +109,7 @@ One line per sellable item: FOB unit price in USD, MOQ, units per export carton,
 - [Electric LED Shark Bubble Wand, 27 cm](https://kidtoycn.com/products/electric-led-shark-bubble-wand-27cm/) - USD 1.46/pc, MOQ 216, 72/carton, 0.21 CBM per carton
 - [Electric Train Bubble Wand with LED Light](https://kidtoycn.com/products/electric-train-bubble-wand-with-led-light/) - USD 1.56/pc, MOQ 216, 72/carton, 0.16 CBM per carton
 
-### STEM Toys (21 items)
+### STEM Toys (22 items)
 
 - [Banana Sensor Rhythm Piano, Touch-Reactive Plush](https://kidtoycn.com/products/wholesale-banana-sensor-rhythm-piano-toy-touch-induction-musical-plush-with-dual-player-mode-for-kids-early-education/) - USD 2.52/pc, MOQ 240, 48/carton, 0.074 CBM per carton
 - [Jelly Building Blocks 60 PCS, Soft TPE Sensory](https://kidtoycn.com/products/wholesale-jelly-building-blocks-60-pcs-soft-rubber-sensory-building-blocks-set-with-flexible-soft-tpe-material-for-toddlers-stem-educational-toy/) - USD 10.63/pc, MOQ 120, 24/carton, 0.105 CBM per carton
@@ -132,6 +132,7 @@ One line per sellable item: FOB unit price in USD, MOQ, units per export carton,
 - [12-in-1 Electric Robot Kit, Type-C Rechargeable](https://kidtoycn.com/products/12-in-1-electric-robot-kit-12-models/) - USD 4.76/pc, MOQ 120, 24/carton, 0.145 CBM per carton
 - [Snap Circuit Electronic Blocks, 57 Pieces](https://kidtoycn.com/products/snap-circuit-electronic-blocks-57-pieces/) - USD 17.56/set, MOQ 90, 18/carton, 0.286 CBM per carton
 - [Snap Circuit Kit with Recorder and Piano, 58 Pieces](https://kidtoycn.com/products/snap-circuit-kit-with-recorder-and-piano-58-pieces/) - USD 17.98/set, MOQ 90, 18/carton, 0.286 CBM per carton
+- [Snap Circuit Kit, 61 Pieces, Projector and Sound](https://kidtoycn.com/products/snap-circuit-kit-61-pieces-projector-and-sound/) - USD 20.36/set, MOQ 90, 18/carton, 0.286 CBM per carton
 
 ### DOLLHOUSE (18 items)
 

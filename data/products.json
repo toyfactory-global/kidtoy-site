@@ -5795,6 +5795,57 @@
           "price": 17.98
         }
       ]
+    },
+    {
+      "id": 218336,
+      "title": "Snap Circuit Kit, 61 Pieces, Projector and Sound",
+      "handle": "snap-circuit-kit-61-pieces-projector-and-sound",
+      "body_html": "<p>A 61-piece snap circuit kit with a projector, sound modules, a mist sprayer and a fan, and 1290 documented combinations. USD 20.36 at MOQ 90.</p>\n\n<h3>What the extra pieces buy you</h3>\n<p>Against the 57-piece and 58-piece versions, this one adds a projector, a mist sprayer and a fan to the sound modules, and the combination count roughly doubles to 1290. In practice that means the manual is the product: a child works through it, and a retailer gets a kit that a parent can hand over on a rainy afternoon rather than a single trick that is finished in ten minutes.</p>\n\n<h3>The projector is the shelf demo</h3>\n<p>Of the eleven module types in the factory list, the projector is the one that works in a shop window: it throws an image, so it reads from three metres away and it does not depend on a child standing there to look interesting. If you only power one module on your display, power this one. The mist unit is the second - it produces visible vapour within seconds, which photographs well for your own listings.</p>\n\n<h3>What is in the 61 pieces</h3>\n<p>The factory module list covers a piano keyboard, a speaker, a projector, a mist sprayer, an isolated power-take module, a fan, a traffic light, a flying-saucer disc, a three-colour flashing light, an infinity light, a light-guide arch with rainbow LEDs, a levitating disc, a vacuum unit and a hand-crank generator, plus the switches, leads, LED blocks and baseplate that connect them. A printed circuit manual is in the box.</p>\n\n<h3>One carton size across the whole range</h3>\n<p>All three versions ship in the same carton: 85.5 x 36 x 93 cm, 0.286 CBM, 18 sets, two inner boxes. If you split an order across the 57, 58 and 61-piece versions, you are still dealing with one pallet pattern and one freight quote, and the price ladder lets a shop put three price points on one shelf.</p>\n<p>That is 0.015889 CBM per set on this version too. A 40HQ at roughly 68 CBM takes 237 cartons, about 4,260 sets. Gross weight is around 1.61 kg per set.</p>\n\n<h3>Power</h3>\n<p>Three AA cells at 1.5 V, and the factory record is explicit that batteries are not included. Budget for cells separately, and check the courier channel once batteries are inside the box.</p>\n\n<h3>Age grading</h3>\n<p>The box is marked 3+. The press-fit parts and the leads are the reason to keep that marking on your own listing.</p>\n\n<table class=\"w-full text-sm\">\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Item No.</td><td>S218336</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Factory No.</td><td>555-33</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Product Category</td><td>Electronic building blocks, snap circuit kit with projector</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Pieces</td><td>61 pcs</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Documented Combinations</td><td>1290 (as printed on the box)</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Package Type &amp; Size</td><td>Colour Box, 44.5 x 33.5 x 9 cm</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Battery</td><td>3 x AA, 1.5 V, not included</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Age Grading</td><td>3+</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Inner Boxes</td><td>2</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Export Carton Qty</td><td>18 pcs</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Carton Dimension</td><td>85.5 x 36 x 93 cm</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Carton Volume</td><td>0.286 CBM</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Carton Gross Weight</td><td>29 KG</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Carton Net Weight</td><td>24 KG</td></tr>\n</table>",
+      "vendor": "Kidtoy Factory",
+      "product_type": "STEM circuit kit",
+      "tags": [
+        "stem",
+        "circuit kit",
+        "electronic blocks",
+        "projector",
+        "science toy"
+      ],
+      "price": 20.36,
+      "compare_at_price": 0,
+      "moq": 90,
+      "unit": "sets",
+      "collections": [
+        "stem-toys"
+      ],
+      "images": [
+        {
+          "src": "/images/218336.webp",
+          "alt": "Electronic building blocks box beside a built circuit with a projector throwing light, mist sprayer, fan, bulb and traffic light"
+        },
+        {
+          "src": "/images/218336-1.webp",
+          "alt": "A boy connecting modules on the baseplate with the projector, mist, fan, bulb and traffic light running"
+        },
+        {
+          "src": "/images/218336-2.webp",
+          "alt": "Four panels: fan light and spray, snap-together switches, the projector with traffic light, and the loose module set"
+        },
+        {
+          "src": "/images/218336-3.webp",
+          "alt": "Size sheet showing the 44.5 x 33.5 x 9 cm box, 61 pieces, 1290 combinations and 18 per carton"
+        },
+        {
+          "src": "/images/218336-4.webp",
+          "alt": "Close-up of the projector with its lens and focus ring beside the traffic light module on the grey baseplate"
+        }
+      ],
+      "variants": [
+        {
+          "sku": "S218336",
+          "title": "61-piece set",
+          "price": 20.36
+        }
+      ]
     }
   ],
   "collections": [
