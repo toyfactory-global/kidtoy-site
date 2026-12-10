@@ -5744,6 +5744,57 @@
           "price": 17.56
         }
       ]
+    },
+    {
+      "id": 218335,
+      "title": "Snap Circuit Kit with Recorder and Piano, 58 Pieces",
+      "handle": "snap-circuit-kit-with-recorder-and-piano-58-pieces",
+      "body_html": "<p>The sound version of the snap-circuit kit: 58 pieces including a voice recorder, a speaker and a keyboard module, wired onto the same baseplate. USD 17.98 at MOQ 90.</p>\n\n<h3>Why the sound modules matter</h3>\n<p>Most circuit kits in this price band give a child light and motion. This one gives light, motion and sound, and sound is what holds attention: a recorder that plays a child's own voice back is the module that gets shown to a parent, and the speaker and keyboard turn a demo into a five-minute performance. If you are choosing between this and the projector version, choose this one for a toy shop with a demo table and the other for a science-museum or classroom account.</p>\n\n<h3>What is in the 58 pieces</h3>\n<p>The factory module list covers a piano keyboard, a speaker, a voice recorder, a three-colour flashing light, an infinity light, a light-guide arch with rainbow LEDs, an electromagnet module, a traffic light, a flying-saucer disc, a large indicator lamp and a hand-crank generator, plus the switches, leads, LED blocks and baseplate that connect them. A printed circuit manual is in the box.</p>\n<p>The arch is the module that shows a force rather than a light: current runs up one leg and down the other, and the two columns light in sequence. It is the one page in the manual a child will ask about.</p>\n\n<h3>No soldering, no tools</h3>\n<p>Modules snap onto the baseplate and connect with plug leads. A circuit that does not work is a lead in the wrong socket, not a burnt component, so the fault is fixed in seconds and the kit does not come back to you as a return.</p>\n\n<h3>Power</h3>\n<p>Three AA cells at 1.5 V, and the factory record is explicit that batteries are not included. Budget for them separately and check the courier channel once cells are inside the box.</p>\n\n<h3>Carton figures</h3>\n<p>Eighteen sets go into 85.5 x 36 x 93 cm, 0.286 CBM, 29 kg gross against 24 kg net, packed in two inner boxes so a carton can be split between two shops. That is 0.015889 CBM per set.</p>\n<p>At MOQ 90 you are buying five cartons, about 1.43 CBM. A 40HQ at roughly 68 CBM takes 237 cartons, or about 4,260 sets. Gross weight per set is around 1.61 kg.</p>\n\n<h3>Age grading</h3>\n<p>The box is marked 3+. The press-fit parts and the leads are the reason to keep that marking on your own listing.</p>\n\n<table class=\"w-full text-sm\">\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Item No.</td><td>S218335</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Factory No.</td><td>555-32</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Product Category</td><td>Electronic building blocks, snap circuit kit with sound modules</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Pieces</td><td>58 pcs</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Documented Combinations</td><td>925 (as printed on the box)</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Package Type &amp; Size</td><td>Colour Box, 44.5 x 33.5 x 9 cm</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Battery</td><td>3 x AA, 1.5 V, not included</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Age Grading</td><td>3+</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Inner Boxes</td><td>2</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Export Carton Qty</td><td>18 pcs</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Carton Dimension</td><td>85.5 x 36 x 93 cm</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Carton Volume</td><td>0.286 CBM</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Carton Gross Weight</td><td>29 KG</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Carton Net Weight</td><td>24 KG</td></tr>\n</table>",
+      "vendor": "Kidtoy Factory",
+      "product_type": "STEM circuit kit",
+      "tags": [
+        "stem",
+        "circuit kit",
+        "electronic blocks",
+        "recorder",
+        "science toy"
+      ],
+      "price": 17.98,
+      "compare_at_price": 0,
+      "moq": 90,
+      "unit": "sets",
+      "collections": [
+        "stem-toys"
+      ],
+      "images": [
+        {
+          "src": "/images/218335.webp",
+          "alt": "Electronic building blocks box beside a built circuit with recorder, speaker, keyboard, traffic light and glowing LED modules"
+        },
+        {
+          "src": "/images/218335-1.webp",
+          "alt": "Four panels: recorder with fan and lights, snap-together switches, traffic light with the clear arch, and the loose module set"
+        },
+        {
+          "src": "/images/218335-2.webp",
+          "alt": "A boy pressing a switch module on the baseplate with the open circuit manual beside him"
+        },
+        {
+          "src": "/images/218335-3.webp",
+          "alt": "Close-up of the voice recorder module with its speaker grille, microphone port and two buttons, wired to lit LED blocks"
+        },
+        {
+          "src": "/images/218335-4.webp",
+          "alt": "Close-up of the clear arch light guide lighting green and purple beside the traffic light module"
+        }
+      ],
+      "variants": [
+        {
+          "sku": "S218335",
+          "title": "58-piece set",
+          "price": 17.98
+        }
+      ]
     }
   ],
   "collections": [
