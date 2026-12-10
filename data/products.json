@@ -6208,6 +6208,74 @@
         "uploadDate": "2026-12-10",
         "caption": "Demo: clamping the pendant to a stroller and spinning the fan and bee wings"
       }
+    },
+    {
+      "id": 217940,
+      "title": "Dinosaur Boxing Target, Bluetooth Music, 4 Pads",
+      "handle": "dinosaur-boxing-target-bluetooth-music-4-pads",
+      "body_html": "<p>A four-pad dinosaur boxing target with Bluetooth audio, three speed settings and lights in the eyes and chest. USB rechargeable, built-in lithium cell. USD 7.96 at MOQ 72.</p>\n\n<h3>What it actually does</h3>\n<p>Four sprung pads take the punches and light up on contact, the eyes glow red and the chest strip pulses blue. Three speed settings change how fast the pads respond, so the same board works for a six-year-old and for an adult using it as a desk break.</p>\n\n<h3>Bluetooth is the reason it beats a plain pad</h3>\n<p>It pairs with a phone, so the child trains to their own music instead of a fixed demo loop. That single feature is what turns a novelty into something used every day, and it is the easiest thing to demo in a shop: pair your phone, hand over the gloves, let them hit it for thirty seconds.</p>\n\n<h3>Power and shipping</h3>\n<p>The cell is built into the board and charges over USB, so there is nothing to open and nothing for a child to swallow. It is still a lithium cell, so air freight needs a UN38.3 test summary and a battery declaration from the shipper; tell us the shipping mode when you book.</p>\n\n<h3>Size</h3>\n<p>29.7 cm wide, 33.5 cm tall and only 5.1 cm deep, so it stores flat against a wall and does not need a floor footprint in a small bedroom. Punching height suits a child standing; an adult will use it lower.</p>\n\n<h3>What the factory lists</h3>\n<p>The contents list on the factory record is the target board with its built-in battery. The boxing gloves and the small dinosaur figure that appear in some supplier renders are not on that list, so ask us before you advertise them as included.</p>\n\n<h3>Carton figures</h3>\n<p>Twenty-four pieces go into 73.5 x 35.5 x 62.5 cm, 0.163 CBM, 20.6 kg gross against 18.7 kg net. That is 0.006792 CBM per unit and about 0.86 kg each.</p>\n<p>At MOQ 72 you are buying three cartons, about 0.49 CBM. A 40HQ at roughly 68 CBM takes 417 cartons, or about 10,000 pieces, so a sports-aisle order fills a container quickly on this line.</p>\n\n<table class=\"w-full text-sm\">\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Item No.</td><td>S217940</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Factory No.</td><td>JG1817</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Product Category</td><td>Boxing target board, indoor sports toy</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Functions</td><td>4 sprung punch pads, Bluetooth audio, 3 speed settings, LED eyes and chest strip</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Power</td><td>Built-in rechargeable lithium battery, USB charging</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Product Size</td><td>29.7 x 5.1 x 33.5 cm</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Package Type &amp; Size</td><td>Colour Box, 30 x 34 x 5.9 cm</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Export Carton Qty</td><td>24 pcs</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Carton Dimension</td><td>73.5 x 35.5 x 62.5 cm</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Carton Volume</td><td>0.163 CBM</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Carton Gross Weight</td><td>20.6 KG</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Carton Net Weight</td><td>18.7 KG</td></tr>\n</table>",
+      "vendor": "Kidtoy Factory",
+      "product_type": "Boxing target toy",
+      "tags": [
+        "sport toys",
+        "boxing target",
+        "bluetooth",
+        "indoor sports",
+        "rechargeable"
+      ],
+      "price": 7.96,
+      "compare_at_price": 0,
+      "moq": 72,
+      "unit": "pcs",
+      "collections": [
+        "sport-toys"
+      ],
+      "images": [
+        {
+          "src": "/images/217940.webp",
+          "alt": "Green and black dinosaur boxing targets side by side on white with Bluetooth, three-speed, battery, sound and music icons below"
+        },
+        {
+          "src": "/images/217940-1.webp",
+          "alt": "A boy in boxing gloves punching the green dinosaur target in a bedroom, music and Bluetooth icons above"
+        },
+        {
+          "src": "/images/217940-2.webp",
+          "alt": "Front view of the green target with glowing red eyes, lit chest strip and four black punch pads"
+        },
+        {
+          "src": "/images/217940-3.webp",
+          "alt": "Dimension view showing the target at 33.5 cm tall, 29.7 cm wide and 5.1 cm deep beside the mascot figure"
+        },
+        {
+          "src": "/images/217940-4.webp",
+          "alt": "The colour box printed with the series robot boxing artwork, marked 32.5 by 5.7 by 38.8 cm"
+        }
+      ],
+      "variants": [
+        {
+          "sku": "S217940",
+          "title": "Green",
+          "price": 7.96,
+          "image": "/images/217940-2.webp"
+        },
+        {
+          "sku": "S217940",
+          "title": "Black",
+          "price": 7.96,
+          "image": "/images/217940.webp"
+        }
+      ],
+      "video": {
+        "src": "/videos/217940.mp4",
+        "poster": "/videos/217940-poster.webp",
+        "width": 720,
+        "height": 960,
+        "duration": "PT39S",
+        "durationLabel": "39 seconds",
+        "uploadDate": "2026-12-10",
+        "caption": "Demo: punching the four pads with the speed setting and Bluetooth music running"
+      }
     }
   ],
   "collections": [
@@ -6251,6 +6319,12 @@
       "title": "Baby Toys",
       "handle": "baby-toys",
       "body_html": "<p>First-year toys chosen for what a toddler actually does with them: push, chase, chew and drop. Rounded mouldings, no glue-on parts, and age grading from 18 months upward, so the range fits a baby aisle instead of a general toy shelf. Each line states its own grading, because 18M+ and 3+ are not interchangeable in every market.</p>"
+    },
+    {
+      "id": 467021955312,
+      "title": "Sport Toys",
+      "handle": "sport-toys",
+      "body_html": "<p>Indoor training pieces for children who need somewhere to put the energy: punching targets, rebound boards and reaction games. Built for a bedroom rather than a gym, with no floor anchors, no sharp hardware and a volume a parent can live with.</p>"
     }
   ]
 }
