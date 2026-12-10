@@ -5573,6 +5573,68 @@
           "inventory_quantity": 0
         }
       ]
+    },
+    {
+      "id": 218764,
+      "title": "Electric LED Shark Bubble Wand, 27 cm",
+      "handle": "electric-led-shark-bubble-wand-27cm",
+      "body_html": "<p>An electric bubble wand shaped like a shark, with an LED ring set into the mouth and a screw-on bubble bottle in the base. USD 1.46 at MOQ 216.</p>\n\n<h3>The light is the selling point</h3>\n<p>Plain shark wands are everywhere at this price. The difference here is the ring of LEDs inside the mouth, so the bubbles come out lit and the wand still works as a toy after dark. That is what makes it photographable for your listing and what makes it sell at a night market or a summer festival stall rather than only in daylight hours.</p>\n\n<h3>The bottle is the consumable</h3>\n<p>The base is a screw-on bottle of bubble liquid with a printed label, not a sealed reservoir, so it unscrews and refills. If you are buying by the container, plan the liquid side as well: a shop that sells the wand will be asked for refills within a week, and bulk liquid is a separate line item. The wand is 27 cm tall and 13.1 x 8.5 cm across the body.</p>\n\n<h3>Two colours, one code</h3>\n<p>Blue with a green handle and grey with a white handle. Both ship under the same item number, so you can split a carton between colours; tell us the ratio when you order.</p>\n\n<h3>Power</h3>\n<p>It runs on four AA cells at 1.5 V. The box artwork says \"install 4 AA batteries\" but does not make it clear whether cells ship with the unit, so confirm that with us before you promise batteries in your listing - it changes both your landed cost and which courier channel you can use.</p>\n\n<h3>Carton figures</h3>\n<p>Seventy-two wands go into a carton of 59.5 x 41 x 86 cm, 0.21 CBM, 18.5 kg gross against 17 kg net. That works out at 0.002917 CBM per unit, which is the flattest cube in the bubble range, so this is the SKU to use when you need to fill a container cheaply.</p>\n<p>At MOQ 216 you are buying exactly three cartons, about 0.63 CBM. A 40HQ at roughly 68 CBM takes 323 cartons, or about 23,250 pieces, if you load this item on its own. Gross weight per unit is around 0.26 kg, so a mixed container will not be weight-limited by this line.</p>\n\n<h3>Age grading</h3>\n<p>The box is marked 3+. Bubble liquid is a swallow risk for smaller children, so keep the age marking on your own listing and do not discount it to reach a lower price point.</p>\n\n<table class=\"w-full text-sm\">\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Item No.</td><td>S218764</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Factory No.</td><td>YX-1133</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Product Category</td><td>Electric bubble wand, shark bubble stick</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Product Size</td><td>13.1 x 8.5 x 27 cm</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Package Type &amp; Size</td><td>Colour Box, 13 x 21 x 9.8 cm</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Battery</td><td>4 x AA, 1.5 V</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Colour Options</td><td>Blue with green handle / grey with white handle</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Age Grading</td><td>3+</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Export Carton Qty</td><td>72 pcs</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Carton Dimension</td><td>59.5 x 41 x 86 cm</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Carton Volume</td><td>0.21 CBM</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Carton Gross Weight</td><td>18.5 KG</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Carton Net Weight</td><td>17 KG</td></tr>\n</table>",
+      "vendor": "Kidtoy Factory",
+      "product_type": "Electric bubble wand",
+      "tags": [
+        "bubble wand",
+        "shark",
+        "light up",
+        "bubble toy",
+        "battery operated"
+      ],
+      "price": 1.46,
+      "compare_at_price": 0,
+      "moq": 216,
+      "unit": "pcs",
+      "collections": [
+        "bubble-toys"
+      ],
+      "images": [
+        {
+          "src": "/images/218764.webp",
+          "alt": "Magical Bubble shark bubble wand in blue and grey, both blowing lit bubbles in a garden"
+        },
+        {
+          "src": "/images/218764-1.webp",
+          "alt": "A boy holding the blue shark bubble wand in a garden as lit bubbles stream from its mouth"
+        },
+        {
+          "src": "/images/218764-2.webp",
+          "alt": "Four close-up panels: shark head, on-off button, refillable bubble tank and the lit bubble stream"
+        },
+        {
+          "src": "/images/218764-3.webp",
+          "alt": "Size sheet showing the 27 cm wand height, 13.1 x 8.5 cm body and the 21 x 13 x 9.5 cm box"
+        },
+        {
+          "src": "/images/218764-4.webp",
+          "alt": "The blue and grey wands side by side on white with height and body dimensions"
+        },
+        {
+          "src": "/images/218764-5.webp",
+          "alt": "Colour box showing the grey wand, the three-step instructions and the 3+ marking"
+        }
+      ],
+      "variants": [
+        {
+          "sku": "S218764",
+          "title": "Blue with green handle",
+          "price": 1.46,
+          "image": "/images/218764-sw-blue.webp"
+        },
+        {
+          "sku": "S218764",
+          "title": "Grey with white handle",
+          "price": 1.46,
+          "image": "/images/218764-sw-grey.webp"
+        }
+      ]
     }
   ],
   "collections": [
