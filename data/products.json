@@ -5635,6 +5635,64 @@
           "image": "/images/218764-sw-grey.webp"
         }
       ]
+    },
+    {
+      "id": 218761,
+      "title": "Electric Train Bubble Wand with LED Light",
+      "handle": "electric-train-bubble-wand-with-led-light",
+      "body_html": "<p>An electric bubble wand shaped like a steam train, with an LED ring in the boiler door and a screw-on bubble bottle in the base. USD 1.56 at MOQ 216.</p>\n\n<h3>The shape does the work</h3>\n<p>Shark wands sell to one half of the market; a train with gold trim and moulded wheels on the other. The LED sits where a headlight would be, so the bubbles come out of the light, and the whole thing still reads as a toy in daylight. It is 27.5 cm tall and 12.5 x 6.5 cm across the body, which is small enough for a five-year-old to hold one-handed and big enough not to disappear in a display box.</p>\n\n<h3>It is the flattest carton in the range</h3>\n<p>Seventy-two wands go into 68 x 30.5 x 77 cm, 0.16 CBM, 20 kg gross against 18.5 kg net. That is 0.002222 CBM per unit, lower than the shark wand on the same shelf and low enough that this SKU is the one to use when you are a few cubic metres short of a full container.</p>\n<p>At MOQ 216 you are buying three cartons, about 0.48 CBM. A 40HQ at roughly 68 CBM takes 425 cartons, or about 30,600 pieces, on its own. Gross weight per unit is around 0.28 kg, so weight will not be the limit on a mixed load.</p>\n\n<h3>Two colourways, crossed</h3>\n<p>The blue version is a blue train on a red handle; the red version is a red train on a blue handle. Both ship under one item number at one price, so a carton can be split between them; tell us the ratio when you order.</p>\n\n<h3>The bottle is the consumable</h3>\n<p>The base is a labelled bottle of bubble liquid that unscrews, not a sealed reservoir. If you are stocking the wand, plan the refill side as well: a shop will be asked for liquid within a week of the first sale, and bulk liquid is a separate line item.</p>\n\n<h3>Power</h3>\n<p>It runs on four AA cells. The box front marks batteries as required rather than included, so budget for cells separately and check which courier channel you can use once batteries are in the box.</p>\n\n<h3>Age grading</h3>\n<p>The box is marked 3+. Bubble liquid is a swallow risk for smaller children, so keep the age marking on your own listing.</p>\n\n<table class=\"w-full text-sm\">\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Item No.</td><td>S218761</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Factory No.</td><td>YX-1130</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Product Category</td><td>Electric bubble wand, train bubble stick</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Product Size</td><td>12.5 x 6.5 x 27.5 cm</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Package Type &amp; Size</td><td>Colour Box, 12.5 x 22 x 7.2 cm</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Battery</td><td>4 x AA</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Colour Options</td><td>Blue train on red handle / red train on blue handle</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Age Grading</td><td>3+</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Export Carton Qty</td><td>72 pcs</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Carton Dimension</td><td>68 x 30.5 x 77 cm</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Carton Volume</td><td>0.16 CBM</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Carton Gross Weight</td><td>20 KG</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Carton Net Weight</td><td>18.5 KG</td></tr>\n</table>",
+      "vendor": "Kidtoy Factory",
+      "product_type": "Electric bubble wand",
+      "tags": [
+        "bubble wand",
+        "train",
+        "light up",
+        "bubble toy",
+        "battery operated"
+      ],
+      "price": 1.56,
+      "compare_at_price": 0,
+      "moq": 216,
+      "unit": "pcs",
+      "collections": [
+        "bubble-toys"
+      ],
+      "images": [
+        {
+          "src": "/images/218761.webp",
+          "alt": "Magical Bubble train bubble wands in blue and red with lit bubbles, on a wooden table"
+        },
+        {
+          "src": "/images/218761-1.webp",
+          "alt": "A boy holding the blue train bubble wand in a garden as lit bubbles stream from the boiler door"
+        },
+        {
+          "src": "/images/218761-2.webp",
+          "alt": "Four close-up panels: train head, on-off button, refillable bubble tank and the lit bubble stream"
+        },
+        {
+          "src": "/images/218761-3.webp",
+          "alt": "Size sheet showing the 27.5 cm wand, 12.5 x 6.5 cm body, 22 cm box and the 4 x AA battery note"
+        },
+        {
+          "src": "/images/218761-4.webp",
+          "alt": "Close-up of the blue train head with gold trim, moulded wheels and the LED ring in the boiler door"
+        }
+      ],
+      "variants": [
+        {
+          "sku": "S218761",
+          "title": "Blue train on red handle",
+          "price": 1.56,
+          "image": "/images/218761-sw-blue.webp"
+        },
+        {
+          "sku": "S218761",
+          "title": "Red train on blue handle",
+          "price": 1.56,
+          "image": "/images/218761-sw-red.webp"
+        }
+      ]
     }
   ],
   "collections": [
