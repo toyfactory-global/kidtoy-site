@@ -43,13 +43,6 @@ const videoMaxWidth = !video ? 420 : video.width >= video.height ? 760 : 420;
  * Now the card quotes the product's own specification table, and falls back to
  * an invitation to ask rather than a claim.
  */
-const certMatch = String(product.body_html || '').match(
-  /<td[^>]*>\s*Certification\s*<\/td>\s*<td[^>]*>([\s\S]*?)<\/td>/i
-);
-const certRaw = certMatch
-  ? certMatch[1].replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim()
-  : '';
-const certText = /^[-–—0]?$|^n\/?a$|^none$/i.test(certRaw) ? '' : certRaw;
 
 /* ---- Key facts ----------------------------------------------------------
    Buyers and AI engines both want the same few numbers before anything else:
@@ -100,7 +93,6 @@ const keyFacts = [
   fCartonCbm ? { k: 'Carton volume', v: fCartonCbm } : null,
   fCartonGw ? { k: 'Carton gross weight', v: fCartonGw } : null,
   fPack ? { k: 'Inner packing', v: fPack } : null,
-  { k: 'Testing scope', v: certText || 'Testing on request — ask us what applies' },
 ].filter(Boolean);
 
 /* ---- SEO helpers ------------------------------------------------------- */
@@ -186,8 +178,7 @@ const metaDescFinal = (() => {
   const qty = String(fCartonQty || '').match(/^(\d+)/)?.[1] || '';
   const cartonBit = qty ? `${qty} per carton${fCartonSize ? `, ${fCartonSize}` : ''}.` : '';
   const cbmBit = cbmValue ? `Carton volume ${cbmValue} CBM.` : '';
-  const certBit = certText ? `${certText}.` : 'Testing on request.';
-  for (const bit of [cartonBit, cbmBit, certBit]) {
+  for (const bit of [cartonBit, cbmBit]) {
     if (text.length >= 120) break;
     if (bit && !text.includes(bit)) text = `${text} ${bit}`;
   }
@@ -251,12 +242,9 @@ const faqs = [
         )} cartons in a 40HQ loaded to roughly 68 CBM. Mixed containers are quoted per SKU.`,
       }
     : null,
-  {
-    q: 'Is it certified for my market?',
-    a: certText
-      ? `${certText} for item ${productSku}. Ask us for the current report against this item before you print your listing, because certificates are issued per production run.`
-      : `No test report is bound to item ${productSku} in our records, so testing is quoted per destination market with the order rather than claimed here.`,
-  },
+
+  /* Brand rule: no statement about certificates on any page, in either
+     direction. Removed 2026-12-10. */
   {
     q: 'Can you produce it under our own brand?',
     a: `Yes. OEM and ODM are available for item ${productSku}, including custom packaging, artwork and colourways. Send your artwork and target quantity and we will confirm the print or tooling cost with the quotation.`,
@@ -358,14 +346,7 @@ const absoluteImage = (src) => (src?.startsWith('http') ? src : SITE + src);
               <p class="text-xs text-gray-400">Custom branding available</p>
             </div>
           </div>
-          <div class="flex items-start gap-2.5 bg-gray-50 rounded-lg p-3.5">
-            <span class="text-green-600 text-lg leading-none mt-0.5">✓</span>
-            <div>
-              <p class="text-sm font-bold text-navy leading-tight">{certText ? 'Certified Safety' : 'Testing on Request'}</p>
-              <p class="text-xs text-gray-400 line-clamp-2">{certText || 'Ask us what applies'}</p>
-            </div>
-          </div>
-          <div class="flex items-start gap-2.5 bg-gray-50 rounded-lg p-3.5">
+                    <div class="flex items-start gap-2.5 bg-gray-50 rounded-lg p-3.5">
             <span class="text-green-600 text-lg leading-none mt-0.5">✓</span>
             <div>
               <p class="text-sm font-bold text-navy leading-tight">Global Shipping</p>

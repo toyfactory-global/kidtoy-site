@@ -38,22 +38,13 @@ const row = (rows, ...keys) => {
   return '';
 };
 
-// Only the explicit "Certification" spec row counts. Scanning the body copy for
-// tokens like "CE" would match inside ordinary words and end up advertising a
-// certificate the item does not carry - the same rule the product page follows.
-const certLabel = (rows) => {
-  const explicit = row(rows, 'certification', 'certifications');
-  if (explicit && !/^(0|-|n\/a|none|no)$/i.test(explicit)) return explicit;
-  return 'testing on request';
-};
-
 const lines = [];
 lines.push(START);
 lines.push('');
 lines.push(`## Product index (${products.products.length} items)`);
 lines.push('');
 lines.push(
-  'One line per sellable item: FOB unit price in USD, MOQ, units per export carton, carton CBM and the testing position recorded for that item. Every line links to the product page that carries the full spec table.'
+  'One line per sellable item: FOB unit price in USD, MOQ, units per export carton, carton CBM recorded for that item. Every line links to the product page that carries the full spec table.'
 );
 lines.push('');
 
@@ -74,7 +65,6 @@ for (const collection of products.collections) {
     if (qty) bits.push(`${qty}/carton`);
     if (cbm) bits.push(`${cbm} CBM per carton`);
     if (!qty && !cbm && cartonSize) bits.push(`carton ${cartonSize}`);
-    bits.push(certLabel(rows));
     lines.push(`- [${p.title}](https://kidtoycn.com/products/${p.handle}/) - ${bits.join(', ')}`);
     listed += 1;
   }

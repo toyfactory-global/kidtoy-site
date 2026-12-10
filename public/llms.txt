@@ -10,7 +10,7 @@
 - Location: Chenghai District, Shantou, Guangdong, China
 - Facility: 5,000 m² manufacturing site in Chenghai, the toy production cluster of Guangdong
 - Business model: B2B wholesale, factory direct. OEM (build to buyer specification) and ODM (buyer selects from existing moulds, factory applies their branding)
-- Catalogue size: 95 product lines across 5 categories
+- Catalogue size: 96 product lines across 5 categories
 - Minimum order quantity: from 40 pcs on selected items; the range is 30–576 pcs depending on the item and the packaging
 - FOB price range: USD 0.83–24.80 per piece across the current catalogue
 - Safety standards referenced: CE, EN71, ASTM, CPSIA. Testing scope is item-specific
@@ -26,124 +26,125 @@
 - [Water guns](https://kidtoycn.com/collections/water-guns/): battery-powered electric water blasters and bubble/water combos — 11 lines
 - [STEM toys](https://kidtoycn.com/collections/stem-toys/): soft sensory construction blocks, gel craft kits, touch-reactive music toys, face-changing cube games, handheld rhythm pads, electronic XO chess, magic sets, tabletop football games, buildable robot kits, app and voice control robots, engineering vehicle sets, bluetooth speaker builds, desert rescue robot sets, dinosaur robot builds — 19 lines
 - [Kids makeup](https://kidtoycn.com/collections/kids-makeup/): washable cosmetics, nail art, craft boxes and pretend-play beauty cases, DIY beading machines and charm jewellery boxes, nail art dressing tables and beaded dressing tables and charm jewellery tins and three-tier aluminium cases and plush bag sets and light-up drawing board sets and trolley cases makeup handbags and charm jewellery display boxes and beaded designer boxes and unicorn and butterfly makeup cases — 40 lines
-- [DOLLHOUSE](https://kidtoycn.com/collections/dollhouse/): flat-packed princess villa dollhouses from 64 to 493 pieces, with dolls, furniture, roof lights and glow-in-the-dark versions, sold by the carton — 13 lines
+- [DOLLHOUSE](https://kidtoycn.com/collections/dollhouse/): flat-packed princess villa dollhouses from 64 to 493 pieces, with dolls, furniture, roof lights and glow-in-the-dark versions, sold by the carton — 14 lines
 - [Full catalogue](https://kidtoycn.com/collections/all/)
 
 <!-- PRODUCT-INDEX:START -->
 
-## Product index (95 items)
+## Product index (96 items)
 
-One line per sellable item: FOB unit price in USD, MOQ, units per export carton, carton CBM and the testing position recorded for that item. Every line links to the product page that carries the full spec table.
+One line per sellable item: FOB unit price in USD, MOQ, units per export carton, carton CBM recorded for that item. Every line links to the product page that carries the full spec table.
 
 ### Electric Water Guns (11 items)
 
-- [4-Mode Bubble & Water Gun Combo, Dual Function](https://kidtoycn.com/products/4-mode-dual-function-electric-bubble-water-gun-combo/) - USD 6.06/pc, MOQ 80, testing on request
-- [Automatic Drum-Mag Water Blaster, Fully Auto + LED](https://kidtoycn.com/products/automatic-electric-water-gun-fully-automatic-drum-magazine-water-blaster-toy-with-light/) - USD 5.91/pc, MOQ 144, 48/carton, 0.142 CBM per carton, testing on request
-- [Next-Gen LED High-Pressure Electric Water Gun](https://kidtoycn.com/products/next-gen-led-high-pressure-electric-water-gun/) - USD 8.31/pc, MOQ 108, carton 59 × 36.1 × 63.9 cm, testing on request
-- [Factory Direct Dual-Nozzle Water Gun, High Power](https://kidtoycn.com/products/factory-direct-high-power-electric-water-gun-toy-dual-nozzle-automatic-water-blaster-with-accessories/) - USD 8.95/pc, MOQ 108, 36/carton, 0.248 CBM per carton, testing on request
-- [Ice Burst LED Water Gun, Rechargeable Blaster](https://kidtoycn.com/products/high-powered-electric-ice-burst-water-gun-with-led/) - USD 16.06/pc, MOQ 54, carton 74 × 44 × 74 cm, testing on request
-- [Wholesale Kids Water Blaster, Fully Auto + LED](https://kidtoycn.com/products/kids-electric-water-blaster-fully-automatic-water-gun-with-led-light-large-capacity-tank/) - USD 5.65/pc, MOQ 108, 36/carton, 0.152 CBM per carton, testing on request
-- [Pro LED Water Gun with Recoil, Rechargeable](https://kidtoycn.com/products/wholesale-pro-electric-water-gun-with-led-recoil/) - USD 10.38/pc, MOQ 72, 24/carton, 0.218 CBM per carton, testing on request
-- [Transforming Mechanical Water Gun, Futuristic](https://kidtoycn.com/products/futuristic-mechanical-transforming-electric-water-gun/) - USD 8.54/pc, MOQ 54, 18/carton, 0.127 CBM per carton, testing on request
-- [Shark MK Electric Water Gun, Lit Jet, 7-8m Range](https://kidtoycn.com/products/shark-mk-electric-water-gun-lit-jet/) - USD 2.10/pc, MOQ 240, 80/carton, 0.155 CBM per carton, testing on request
-- [Auto-Fire Pistol Water Gun, Blink Muzzle, 40 Min Run](https://kidtoycn.com/products/auto-fire-pistol-water-gun-blink-muzzle/) - USD 2.16/pc, MOQ 288, 96/carton, 0.231 CBM per carton, testing on request
-- [Electric Space Water Gun, Auto-Fire, 8m Range](https://kidtoycn.com/products/electric-space-water-gun-auto-fire/) - USD 3.60/pc, MOQ 108, 36/carton, 0.159 CBM per carton, testing on request
+- [4-Mode Bubble & Water Gun Combo, Dual Function](https://kidtoycn.com/products/4-mode-dual-function-electric-bubble-water-gun-combo/) - USD 6.06/pc, MOQ 80
+- [Automatic Drum-Mag Water Blaster, Fully Auto + LED](https://kidtoycn.com/products/automatic-electric-water-gun-fully-automatic-drum-magazine-water-blaster-toy-with-light/) - USD 5.91/pc, MOQ 144, 48/carton, 0.142 CBM per carton
+- [Next-Gen LED High-Pressure Electric Water Gun](https://kidtoycn.com/products/next-gen-led-high-pressure-electric-water-gun/) - USD 8.31/pc, MOQ 108, carton 59 × 36.1 × 63.9 cm
+- [Factory Direct Dual-Nozzle Water Gun, High Power](https://kidtoycn.com/products/factory-direct-high-power-electric-water-gun-toy-dual-nozzle-automatic-water-blaster-with-accessories/) - USD 8.95/pc, MOQ 108, 36/carton, 0.248 CBM per carton
+- [Ice Burst LED Water Gun, Rechargeable Blaster](https://kidtoycn.com/products/high-powered-electric-ice-burst-water-gun-with-led/) - USD 16.06/pc, MOQ 54, carton 74 × 44 × 74 cm
+- [Wholesale Kids Water Blaster, Fully Auto + LED](https://kidtoycn.com/products/kids-electric-water-blaster-fully-automatic-water-gun-with-led-light-large-capacity-tank/) - USD 5.65/pc, MOQ 108, 36/carton, 0.152 CBM per carton
+- [Pro LED Water Gun with Recoil, Rechargeable](https://kidtoycn.com/products/wholesale-pro-electric-water-gun-with-led-recoil/) - USD 10.38/pc, MOQ 72, 24/carton, 0.218 CBM per carton
+- [Transforming Mechanical Water Gun, Futuristic](https://kidtoycn.com/products/futuristic-mechanical-transforming-electric-water-gun/) - USD 8.54/pc, MOQ 54, 18/carton, 0.127 CBM per carton
+- [Shark MK Electric Water Gun, Lit Jet, 7-8m Range](https://kidtoycn.com/products/shark-mk-electric-water-gun-lit-jet/) - USD 2.10/pc, MOQ 240, 80/carton, 0.155 CBM per carton
+- [Auto-Fire Pistol Water Gun, Blink Muzzle, 40 Min Run](https://kidtoycn.com/products/auto-fire-pistol-water-gun-blink-muzzle/) - USD 2.16/pc, MOQ 288, 96/carton, 0.231 CBM per carton
+- [Electric Space Water Gun, Auto-Fire, 8m Range](https://kidtoycn.com/products/electric-space-water-gun-auto-fire/) - USD 3.60/pc, MOQ 108, 36/carton, 0.159 CBM per carton
 
 ### Kids Makeup Sets (40 items)
 
-- [All-in-One Kids Makeup Set, Washable Bag + Jewelry](https://kidtoycn.com/products/all-in-one-kids-makeup-toy-washable-cosmetics-bag-jewelry-for-pretend-play-wholesale-bulk-order/) - USD 7.73/pc, MOQ 72, testing on request
-- [DIY Kids Makeup Craft Box with Electric Nail Grinder](https://kidtoycn.com/products/diy-kids-makeup-craft-box-with-electric-nail-grinder/) - USD 9.15/pc, MOQ 72, carton 81.5 × 24 × 70 cm, testing on request
-- [Wholesale Premium Girls Makeup & Jewelry Set](https://kidtoycn.com/products/girls-premium-complete-makeup-jewelry-toy-set/) - USD 6.88/pc, MOQ 72, 24/carton, 0.126 CBM per carton, testing on request
-- [Washable Kids Makeup Kit with Rainbow Carry Bag](https://kidtoycn.com/products/washable-kids-makeup-toy-kit-with-cute-bag/) - USD 7.02/pc, MOQ 108, 36/carton, testing on request
-- [Manufacturer Direct Girls Makeup Set, Princess](https://kidtoycn.com/products/manufacturer-direct-girls-makeup-toy-set-safe-washable-pretend-play-dress-up-kit/) - USD 7.96/pc, MOQ 72, carton 81.5 × 24 × 70 cm, testing on request
-- [Non-Toxic Kids Makeup Box with Drawer](https://kidtoycn.com/products/non-toxic-childrens-makeup-box-washable-cosmetic-set-safe-beauty-toy-for-girls-oem-odm/) - USD 5.72/pc, MOQ 72, 36/carton, 0.163 CBM per carton, testing on request
-- [Bulk Washable Kids Makeup Kit with Jewelry](https://kidtoycn.com/products/wholesale-washable-kids-makeup-toy-set-girls-cosmetic-kit-oem-odm-supported/) - USD 7.62/pc, MOQ 72, 36/carton, 0.137 CBM per carton, testing on request
-- [Fashion Girl 3-Layer Aluminium Makeup Case, 18-Color](https://kidtoycn.com/products/wholesale-fashion-girl-makeup-set-3-layer-aluminum-case-laser-surface-18-color-eyeshadow-lip-gloss-kit-kids-cosmetic-pretend-play-toy/) - USD 12.69/pc, MOQ 100, 20/carton, 0.143 CBM per carton, testing on request
-- [Unicorn Backpack Makeup Kit, Polish + Lip Gloss](https://kidtoycn.com/products/wholesale-kids-diy-makeup-set-unicorn-rainbow-backpack-cosmetic-kit-with-nail-polish-lip-gloss-childrens-pretend-play-beauty-toy-for-girls/) - USD 5.95/pc, MOQ 108, 36/carton, 0.09 CBM per carton, testing on request
-- [Princess Trolley Makeup Case, 14-Color Aluminium](https://kidtoycn.com/products/wholesale-princess-kids-makeup-set-2-layer-pink-glitter-aluminum-trolley-case-with-14-color-eyeshadow-lip-gloss-girls-cosmetic-kit-for-pretend-play/) - USD 23.03/pc, MOQ 60, 12/carton, 0.259 CBM per carton, testing on request
-- [Mermaid LED Mirror Makeup Case, 9-Color](https://kidtoycn.com/products/wholesale-mermaid-kids-makeup-set-portable-aluminum-case-with-led-light-mirror-glitter-leather-surface-9-color-eyeshadow-nail-polish-kit-for-girls/) - USD 9.92/pc, MOQ 120, 40/carton, 0.207 CBM per carton, testing on request
-- [Blue Suitcase Kids Makeup Set, Water-Soluble](https://kidtoycn.com/products/wholesale-makeup-blue-suitcase-for-kids-water-soluble-safe-cosmetic-set-with-9-color-eyeshadow-nail-polish-nail-art-kit-girls-pretend-play-beauty-case/) - USD 6.83/pc, MOQ 80, 16/carton, 0.193 CBM per carton, testing on request
-- [Treasure Box Kids Makeup Set, Pink Vanity Case](https://kidtoycn.com/products/wholesale-kids-makeup-treasure-box-pink-vanity-case-with-seashell-compact-4-color-eyeshadow-nail-art-kit-girls-cosmetic-pretend-play-set-for-children/) - USD 6.42/pc, MOQ 108, 36/carton, 0.095 CBM per carton, testing on request
-- [Glam 3-Tier Makeup & Jewelry Vanity, 18-Color](https://kidtoycn.com/products/wholesale-glam-kids-makeup-jewelry-vanity-set-3-tier-lavender-case-with-18-color-eyeshadow-nail-polish-beaded-bracelet-girls-dress-up-play-cosmetic-kit/) - USD 7.57/pc, MOQ 120, 24/carton, 0.149 CBM per carton, testing on request
-- [GLAM MAKER Unicorn Iron Vanity Set, 12-Color](https://kidtoycn.com/products/wholesale-glam-maker-unicorn-kids-makeup-set-pink-iron-vanity-case-with-mirror-12-color-eyeshadow-7-brushes-beauty-blender-girls-cosmetic-pretend-play-kit/) - USD 8.75/pc, MOQ 60, 12/carton, 0.105 CBM per carton, testing on request
-- [Princess Unicorn 3-Layer Makeup Set, 18-Color](https://kidtoycn.com/products/wholesale-princess-unicorn-beauty-set-3-layer-aluminum-case-with-laser-surface-18-color-eyeshadow-lip-gloss-kit-magical-girls-cosmetic-makeup-set/) - USD 12.69/pc, MOQ 100, 20/carton, 0.143 CBM per carton, testing on request
-- [Unicorn Kids Makeup Set & Vanity Case, 5+](https://kidtoycn.com/products/unicorn-kids-makeup-set-vanity-case/) - USD 8.37/pc, MOQ 72, 24/carton, 0.078 CBM per carton, testing on request
-- [Kids Makeup Case with Hairbrush & Folding Mirror](https://kidtoycn.com/products/kids-makeup-case-hairbrush-mirror/) - USD 5.44/pc, MOQ 54, 18/carton, 0.169 CBM per carton, testing on request
-- [Unicorn Double-Door Kids Makeup Suitcase, 5+](https://kidtoycn.com/products/unicorn-double-door-kids-makeup-suitcase/) - USD 4.13/pc, MOQ 144, 48/carton, 0.196 CBM per carton, testing on request
-- [Kids Vanity Makeup Table with Heart Mirror, 5+](https://kidtoycn.com/products/kids-vanity-makeup-table-heart-mirror/) - USD 4.98/pc, MOQ 60, 12/carton, 0.268 CBM per carton, testing on request
-- [Mermaid 19-Piece Kids Makeup Set with Handbag](https://kidtoycn.com/products/mermaid-19-piece-kids-makeup-set-handbag/) - USD 8.34/set, MOQ 120, 24/carton, 0.203 CBM per carton, testing on request
-- [32-Piece Kids Makeup Set with Nail Dryer](https://kidtoycn.com/products/kids-makeup-set-32-piece-nail-dryer/) - USD 8.50/set, MOQ 120, 24/carton, 0.122 CBM per carton, testing on request
-- [DIY Beading Machine, Kids Jewellery Maker, 3+](https://kidtoycn.com/products/diy-beading-machine-kids-jewellery-set/) - USD 4.40/pc, MOQ 180, 36/carton, 0.132 CBM per carton, testing on request
-- [DIY Charm Jewellery Box Set with Mirror & Beads](https://kidtoycn.com/products/diy-charm-jewellery-box-set-beads/) - USD 7.96/pc, MOQ 160, 32/carton, 0.214 CBM per carton, testing on request
-- [Kids Nail Art Dressing Table Set, 4 Polishes, 3+](https://kidtoycn.com/products/kids-nail-art-dressing-table-set/) - USD 6.40/pc, MOQ 100, 20/carton, 0.26 CBM per carton, testing on request
-- [DIY Charm Bead Dressing Table with Bracelet, 3+](https://kidtoycn.com/products/diy-charm-bead-dressing-table/) - USD 6.40/pc, MOQ 100, 20/carton, 0.26 CBM per carton, testing on request
-- [3-in-1 DIY Charm Jewellery Set in Carry Tin](https://kidtoycn.com/products/diy-charm-jewellery-tin-3-in-1/) - USD 7.00/pc, MOQ 144, 48/carton, 0.176 CBM per carton, testing on request
-- [Unicorn 3-Layer Aluminium Makeup Case, Washable](https://kidtoycn.com/products/unicorn-3-layer-aluminium-makeup-case/) - USD 11.00/pc, MOQ 100, 20/carton, 0.139 CBM per carton, testing on request
-- [Unicorn Plush Bag Kids Makeup Set, Peel-Off Polish](https://kidtoycn.com/products/unicorn-plush-bag-kids-makeup-set/) - USD 6.31/pc, MOQ 60, 12/carton, 0.227 CBM per carton, testing on request
-- [Kids Makeup Set with Light-Up Drawing Board](https://kidtoycn.com/products/kids-makeup-set-light-up-drawing-board/) - USD 5.67/pc, MOQ 60, 12/carton, 0.227 CBM per carton, EN71, CE, CPC, ASTM, GCC, MSDS
-- [Mermaid Trolley Case Makeup Set, 46-Colour Double Layer](https://kidtoycn.com/products/mermaid-trolley-case-kids-makeup-set/) - USD 24.80/pc, MOQ 40, 8/carton, 0.2 CBM per carton, testing on request
-- [Mermaid Makeup Handbag for Kids, 5+](https://kidtoycn.com/products/mermaid-makeup-handbag-kids-set/) - USD 5.50/pc, MOQ 180, 60/carton, 0.214 CBM per carton, testing on request
-- [DIY Charm Jewellery Display Box with Bracelet Kit](https://kidtoycn.com/products/diy-charm-jewellery-display-box/) - USD 6.60/pc, MOQ 144, 48/carton, 0.219 CBM per carton, testing on request
-- [DIY Beaded Jewellery Designer Box, 1,600 Pcs, 6+](https://kidtoycn.com/products/diy-beaded-jewellery-designer-box/) - USD 13.60/pc, MOQ 60, 12/carton, 0.191 CBM per carton, testing on request
-- [Purple Unicorn Makeup Handbag with Jewellery, 5+](https://kidtoycn.com/products/purple-unicorn-makeup-handbag-jewellery/) - USD 6.40/pc, MOQ 180, 60/carton, 0.214 CBM per carton, testing on request
-- [Butterfly Makeup Handbag, 18-Colour Palette, 5+](https://kidtoycn.com/products/butterfly-makeup-handbag-18-colour-palette/) - USD 9.80/pc, MOQ 150, 30/carton, 0.218 CBM per carton, testing on request
-- [Purple Unicorn Double-Layer Makeup Case, 18 Colours, 5+](https://kidtoycn.com/products/purple-unicorn-makeup-case-double-layer/) - USD 9.80/pc, MOQ 150, 30/carton, 0.218 CBM per carton, testing on request
-- [Girls Makeup Vanity Suitcase, 2-in-1, 18 Pcs](https://kidtoycn.com/products/2-in-1-makeup-vanity-suitcase-18-pcs/) - USD 11.24/SET, MOQ 30, 6/carton, 0.151 CBM per carton, testing on request
-- [Nail Art Studio Set, Fan Dryer, Gems & 3 Polishes](https://kidtoycn.com/products/nail-art-studio-set-dryer-gems-polishes/) - USD 3.90/SET, MOQ 108, 36/carton, 0.203 CBM per carton, testing on request
-- [Electric Princess Wings, Mist, Lights & Music](https://kidtoycn.com/products/electric-princess-wings-mist-lights-music/) - USD 9.16/SET, MOQ 108, 36/carton, 0.325 CBM per carton, testing on request
+- [All-in-One Kids Makeup Set, Washable Bag + Jewelry](https://kidtoycn.com/products/all-in-one-kids-makeup-toy-washable-cosmetics-bag-jewelry-for-pretend-play-wholesale-bulk-order/) - USD 7.73/pc, MOQ 72
+- [DIY Kids Makeup Craft Box with Electric Nail Grinder](https://kidtoycn.com/products/diy-kids-makeup-craft-box-with-electric-nail-grinder/) - USD 9.15/pc, MOQ 72, carton 81.5 × 24 × 70 cm
+- [Wholesale Premium Girls Makeup & Jewelry Set](https://kidtoycn.com/products/girls-premium-complete-makeup-jewelry-toy-set/) - USD 6.88/pc, MOQ 72, 24/carton, 0.126 CBM per carton
+- [Washable Kids Makeup Kit with Rainbow Carry Bag](https://kidtoycn.com/products/washable-kids-makeup-toy-kit-with-cute-bag/) - USD 7.02/pc, MOQ 108, 36/carton
+- [Manufacturer Direct Girls Makeup Set, Princess](https://kidtoycn.com/products/manufacturer-direct-girls-makeup-toy-set-safe-washable-pretend-play-dress-up-kit/) - USD 7.96/pc, MOQ 72, carton 81.5 × 24 × 70 cm
+- [Non-Toxic Kids Makeup Box with Drawer](https://kidtoycn.com/products/non-toxic-childrens-makeup-box-washable-cosmetic-set-safe-beauty-toy-for-girls-oem-odm/) - USD 5.72/pc, MOQ 72, 36/carton, 0.163 CBM per carton
+- [Bulk Washable Kids Makeup Kit with Jewelry](https://kidtoycn.com/products/wholesale-washable-kids-makeup-toy-set-girls-cosmetic-kit-oem-odm-supported/) - USD 7.62/pc, MOQ 72, 36/carton, 0.137 CBM per carton
+- [Fashion Girl 3-Layer Aluminium Makeup Case, 18-Color](https://kidtoycn.com/products/wholesale-fashion-girl-makeup-set-3-layer-aluminum-case-laser-surface-18-color-eyeshadow-lip-gloss-kit-kids-cosmetic-pretend-play-toy/) - USD 12.69/pc, MOQ 100, 20/carton, 0.143 CBM per carton
+- [Unicorn Backpack Makeup Kit, Polish + Lip Gloss](https://kidtoycn.com/products/wholesale-kids-diy-makeup-set-unicorn-rainbow-backpack-cosmetic-kit-with-nail-polish-lip-gloss-childrens-pretend-play-beauty-toy-for-girls/) - USD 5.95/pc, MOQ 108, 36/carton, 0.09 CBM per carton
+- [Princess Trolley Makeup Case, 14-Color Aluminium](https://kidtoycn.com/products/wholesale-princess-kids-makeup-set-2-layer-pink-glitter-aluminum-trolley-case-with-14-color-eyeshadow-lip-gloss-girls-cosmetic-kit-for-pretend-play/) - USD 23.03/pc, MOQ 60, 12/carton, 0.259 CBM per carton
+- [Mermaid LED Mirror Makeup Case, 9-Color](https://kidtoycn.com/products/wholesale-mermaid-kids-makeup-set-portable-aluminum-case-with-led-light-mirror-glitter-leather-surface-9-color-eyeshadow-nail-polish-kit-for-girls/) - USD 9.92/pc, MOQ 120, 40/carton, 0.207 CBM per carton
+- [Blue Suitcase Kids Makeup Set, Water-Soluble](https://kidtoycn.com/products/wholesale-makeup-blue-suitcase-for-kids-water-soluble-safe-cosmetic-set-with-9-color-eyeshadow-nail-polish-nail-art-kit-girls-pretend-play-beauty-case/) - USD 6.83/pc, MOQ 80, 16/carton, 0.193 CBM per carton
+- [Treasure Box Kids Makeup Set, Pink Vanity Case](https://kidtoycn.com/products/wholesale-kids-makeup-treasure-box-pink-vanity-case-with-seashell-compact-4-color-eyeshadow-nail-art-kit-girls-cosmetic-pretend-play-set-for-children/) - USD 6.42/pc, MOQ 108, 36/carton, 0.095 CBM per carton
+- [Glam 3-Tier Makeup & Jewelry Vanity, 18-Color](https://kidtoycn.com/products/wholesale-glam-kids-makeup-jewelry-vanity-set-3-tier-lavender-case-with-18-color-eyeshadow-nail-polish-beaded-bracelet-girls-dress-up-play-cosmetic-kit/) - USD 7.57/pc, MOQ 120, 24/carton, 0.149 CBM per carton
+- [GLAM MAKER Unicorn Iron Vanity Set, 12-Color](https://kidtoycn.com/products/wholesale-glam-maker-unicorn-kids-makeup-set-pink-iron-vanity-case-with-mirror-12-color-eyeshadow-7-brushes-beauty-blender-girls-cosmetic-pretend-play-kit/) - USD 8.75/pc, MOQ 60, 12/carton, 0.105 CBM per carton
+- [Princess Unicorn 3-Layer Makeup Set, 18-Color](https://kidtoycn.com/products/wholesale-princess-unicorn-beauty-set-3-layer-aluminum-case-with-laser-surface-18-color-eyeshadow-lip-gloss-kit-magical-girls-cosmetic-makeup-set/) - USD 12.69/pc, MOQ 100, 20/carton, 0.143 CBM per carton
+- [Unicorn Kids Makeup Set & Vanity Case, 5+](https://kidtoycn.com/products/unicorn-kids-makeup-set-vanity-case/) - USD 8.37/pc, MOQ 72, 24/carton, 0.078 CBM per carton
+- [Kids Makeup Case with Hairbrush & Folding Mirror](https://kidtoycn.com/products/kids-makeup-case-hairbrush-mirror/) - USD 5.44/pc, MOQ 54, 18/carton, 0.169 CBM per carton
+- [Unicorn Double-Door Kids Makeup Suitcase, 5+](https://kidtoycn.com/products/unicorn-double-door-kids-makeup-suitcase/) - USD 4.13/pc, MOQ 144, 48/carton, 0.196 CBM per carton
+- [Kids Vanity Makeup Table with Heart Mirror, 5+](https://kidtoycn.com/products/kids-vanity-makeup-table-heart-mirror/) - USD 4.98/pc, MOQ 60, 12/carton, 0.268 CBM per carton
+- [Mermaid 19-Piece Kids Makeup Set with Handbag](https://kidtoycn.com/products/mermaid-19-piece-kids-makeup-set-handbag/) - USD 8.34/set, MOQ 120, 24/carton, 0.203 CBM per carton
+- [32-Piece Kids Makeup Set with Nail Dryer](https://kidtoycn.com/products/kids-makeup-set-32-piece-nail-dryer/) - USD 8.50/set, MOQ 120, 24/carton, 0.122 CBM per carton
+- [DIY Beading Machine, Kids Jewellery Maker, 3+](https://kidtoycn.com/products/diy-beading-machine-kids-jewellery-set/) - USD 4.40/pc, MOQ 180, 36/carton, 0.132 CBM per carton
+- [DIY Charm Jewellery Box Set with Mirror & Beads](https://kidtoycn.com/products/diy-charm-jewellery-box-set-beads/) - USD 7.96/pc, MOQ 160, 32/carton, 0.214 CBM per carton
+- [Kids Nail Art Dressing Table Set, 4 Polishes, 3+](https://kidtoycn.com/products/kids-nail-art-dressing-table-set/) - USD 6.40/pc, MOQ 100, 20/carton, 0.26 CBM per carton
+- [DIY Charm Bead Dressing Table with Bracelet, 3+](https://kidtoycn.com/products/diy-charm-bead-dressing-table/) - USD 6.40/pc, MOQ 100, 20/carton, 0.26 CBM per carton
+- [3-in-1 DIY Charm Jewellery Set in Carry Tin](https://kidtoycn.com/products/diy-charm-jewellery-tin-3-in-1/) - USD 7.00/pc, MOQ 144, 48/carton, 0.176 CBM per carton
+- [Unicorn 3-Layer Aluminium Makeup Case, Washable](https://kidtoycn.com/products/unicorn-3-layer-aluminium-makeup-case/) - USD 11.00/pc, MOQ 100, 20/carton, 0.139 CBM per carton
+- [Unicorn Plush Bag Kids Makeup Set, Peel-Off Polish](https://kidtoycn.com/products/unicorn-plush-bag-kids-makeup-set/) - USD 6.31/pc, MOQ 60, 12/carton, 0.227 CBM per carton
+- [Kids Makeup Set with Light-Up Drawing Board](https://kidtoycn.com/products/kids-makeup-set-light-up-drawing-board/) - USD 5.67/pc, MOQ 60, 12/carton, 0.227 CBM per carton
+- [Mermaid Trolley Case Makeup Set, 46-Colour Double Layer](https://kidtoycn.com/products/mermaid-trolley-case-kids-makeup-set/) - USD 24.80/pc, MOQ 40, 8/carton, 0.2 CBM per carton
+- [Mermaid Makeup Handbag for Kids, 5+](https://kidtoycn.com/products/mermaid-makeup-handbag-kids-set/) - USD 5.50/pc, MOQ 180, 60/carton, 0.214 CBM per carton
+- [DIY Charm Jewellery Display Box with Bracelet Kit](https://kidtoycn.com/products/diy-charm-jewellery-display-box/) - USD 6.60/pc, MOQ 144, 48/carton, 0.219 CBM per carton
+- [DIY Beaded Jewellery Designer Box, 1,600 Pcs, 6+](https://kidtoycn.com/products/diy-beaded-jewellery-designer-box/) - USD 13.60/pc, MOQ 60, 12/carton, 0.191 CBM per carton
+- [Purple Unicorn Makeup Handbag with Jewellery, 5+](https://kidtoycn.com/products/purple-unicorn-makeup-handbag-jewellery/) - USD 6.40/pc, MOQ 180, 60/carton, 0.214 CBM per carton
+- [Butterfly Makeup Handbag, 18-Colour Palette, 5+](https://kidtoycn.com/products/butterfly-makeup-handbag-18-colour-palette/) - USD 9.80/pc, MOQ 150, 30/carton, 0.218 CBM per carton
+- [Purple Unicorn Double-Layer Makeup Case, 18 Colours, 5+](https://kidtoycn.com/products/purple-unicorn-makeup-case-double-layer/) - USD 9.80/pc, MOQ 150, 30/carton, 0.218 CBM per carton
+- [Girls Makeup Vanity Suitcase, 2-in-1, 18 Pcs](https://kidtoycn.com/products/2-in-1-makeup-vanity-suitcase-18-pcs/) - USD 11.24/SET, MOQ 30, 6/carton, 0.151 CBM per carton
+- [Nail Art Studio Set, Fan Dryer, Gems & 3 Polishes](https://kidtoycn.com/products/nail-art-studio-set-dryer-gems-polishes/) - USD 3.90/SET, MOQ 108, 36/carton, 0.203 CBM per carton
+- [Electric Princess Wings, Mist, Lights & Music](https://kidtoycn.com/products/electric-princess-wings-mist-lights-music/) - USD 9.16/SET, MOQ 108, 36/carton, 0.325 CBM per carton
 
 ### Premium Bubble Toys (12 items)
 
-- [Cactus Bubble Machine, Electric with LED & Music](https://kidtoycn.com/products/wholesale-cactus-bubble-machine-toy-automatic-electric-bubble-blower-with-light-music/) - USD 3.42/pc, MOQ 96, 48/carton, 0.225 CBM per carton, testing on request
-- [Wholesale Cartoon Bubble Gun, Automatic Outdoor](https://kidtoycn.com/products/wholesale-cartoon-bubble-gun-automatic-electric-bubble-blower-for-kids-outdoor-play-safe-summer-toy/) - USD 1.82/pc, MOQ 216, 72/carton, 0.146 CBM per carton, testing on request
-- [Bulk High-Volume Bubble Gun, 12,000 Bubbles/Min](https://kidtoycn.com/products/high-volume-cartoon-bubble-blower-gun-12000-per-min/) - USD 1.96/pc, MOQ 360, carton 65 × 32 × 66 cm, testing on request
-- [Christmas Bubble Stick, 6-Hole Electric Wand](https://kidtoycn.com/products/wholesale-christmas-themed-bubble-stick-6-hole-electric-bubble-wand-with-light-kids-holiday-party-toy/) - USD 3.14/pc, MOQ 288, 96/carton, 0.327 CBM per carton, testing on request
-- [Rose Flower Bubble Machine, LED Light & Music](https://kidtoycn.com/products/summer-rose-flower-outdoor-automatic-bubble-machine/) - USD 3.65/pc, MOQ 144, 48/carton, 0.232 CBM per carton, testing on request
-- [Torch Bubble Garden Toy, Light & Music](https://kidtoycn.com/products/kids-torch-bubble-garden-toy-with-light-music/) - USD 16.13/pc, MOQ 60, 12/carton, 0.275 CBM per carton, testing on request
-- [Streetlight Party Bubble Toy with Stand](https://kidtoycn.com/products/streetlight-party-bubble-garden-toy-with-stand/) - USD 4.34/pc, MOQ 72, 36/carton, 0.28 CBM per carton, testing on request
-- [Winged Mermaid Bubble Stick, 6-Hole Wand + LED](https://kidtoycn.com/products/wholesale-winged-mermaid-bubble-stick-electric-6-hole-bubble-wand-with-light/) - USD 3.14/pc, MOQ 288, 96/carton, 0.327 CBM per carton, testing on request
-- [Dinosaur Egg Bubble Machine, Music & Cool LED](https://kidtoycn.com/products/wholesale-dinosaur-egg-bubble-machine-toy-automatic-electric-bubble-blower-with-dynamic-music-cool-led-lights-for-kids-outdoor-play/) - USD 2.65/pc, MOQ 360, 72/carton, 0.254 CBM per carton, testing on request
-- [Wholesale USB Sunflower Bubble Machine, LED](https://kidtoycn.com/products/wholesale-electric-sunflower-bubble-machine-usb-rechargeable-flower-bubble-blower-with-cool-led-lights-for-kids-outdoor-play/) - USD 3.14/pc, MOQ 240, 48/carton, 0.237 CBM per carton, testing on request
-- [Electric Bubble Gun, 4 Designs, Unicorn & Dinosaur](https://kidtoycn.com/products/electric-bubble-gun-4-designs-unicorn-dinosaur/) - USD 1.36/pc, MOQ 288, 96/carton, 0.166 CBM per carton, testing on request
-- [Dinosaur Electric Bubble Gun, Light-Up, 90ml Solution](https://kidtoycn.com/products/dinosaur-electric-bubble-gun-light-up-90ml/) - USD 1.98/pc, MOQ 180, 60/carton, 0.194 CBM per carton, testing on request
+- [Cactus Bubble Machine, Electric with LED & Music](https://kidtoycn.com/products/wholesale-cactus-bubble-machine-toy-automatic-electric-bubble-blower-with-light-music/) - USD 3.42/pc, MOQ 96, 48/carton, 0.225 CBM per carton
+- [Wholesale Cartoon Bubble Gun, Automatic Outdoor](https://kidtoycn.com/products/wholesale-cartoon-bubble-gun-automatic-electric-bubble-blower-for-kids-outdoor-play-safe-summer-toy/) - USD 1.82/pc, MOQ 216, 72/carton, 0.146 CBM per carton
+- [Bulk High-Volume Bubble Gun, 12,000 Bubbles/Min](https://kidtoycn.com/products/high-volume-cartoon-bubble-blower-gun-12000-per-min/) - USD 1.96/pc, MOQ 360, carton 65 × 32 × 66 cm
+- [Christmas Bubble Stick, 6-Hole Electric Wand](https://kidtoycn.com/products/wholesale-christmas-themed-bubble-stick-6-hole-electric-bubble-wand-with-light-kids-holiday-party-toy/) - USD 3.14/pc, MOQ 288, 96/carton, 0.327 CBM per carton
+- [Rose Flower Bubble Machine, LED Light & Music](https://kidtoycn.com/products/summer-rose-flower-outdoor-automatic-bubble-machine/) - USD 3.65/pc, MOQ 144, 48/carton, 0.232 CBM per carton
+- [Torch Bubble Garden Toy, Light & Music](https://kidtoycn.com/products/kids-torch-bubble-garden-toy-with-light-music/) - USD 16.13/pc, MOQ 60, 12/carton, 0.275 CBM per carton
+- [Streetlight Party Bubble Toy with Stand](https://kidtoycn.com/products/streetlight-party-bubble-garden-toy-with-stand/) - USD 4.34/pc, MOQ 72, 36/carton, 0.28 CBM per carton
+- [Winged Mermaid Bubble Stick, 6-Hole Wand + LED](https://kidtoycn.com/products/wholesale-winged-mermaid-bubble-stick-electric-6-hole-bubble-wand-with-light/) - USD 3.14/pc, MOQ 288, 96/carton, 0.327 CBM per carton
+- [Dinosaur Egg Bubble Machine, Music & Cool LED](https://kidtoycn.com/products/wholesale-dinosaur-egg-bubble-machine-toy-automatic-electric-bubble-blower-with-dynamic-music-cool-led-lights-for-kids-outdoor-play/) - USD 2.65/pc, MOQ 360, 72/carton, 0.254 CBM per carton
+- [Wholesale USB Sunflower Bubble Machine, LED](https://kidtoycn.com/products/wholesale-electric-sunflower-bubble-machine-usb-rechargeable-flower-bubble-blower-with-cool-led-lights-for-kids-outdoor-play/) - USD 3.14/pc, MOQ 240, 48/carton, 0.237 CBM per carton
+- [Electric Bubble Gun, 4 Designs, Unicorn & Dinosaur](https://kidtoycn.com/products/electric-bubble-gun-4-designs-unicorn-dinosaur/) - USD 1.36/pc, MOQ 288, 96/carton, 0.166 CBM per carton
+- [Dinosaur Electric Bubble Gun, Light-Up, 90ml Solution](https://kidtoycn.com/products/dinosaur-electric-bubble-gun-light-up-90ml/) - USD 1.98/pc, MOQ 180, 60/carton, 0.194 CBM per carton
 
 ### STEM Toys (19 items)
 
-- [Banana Sensor Rhythm Piano, Touch-Reactive Plush](https://kidtoycn.com/products/wholesale-banana-sensor-rhythm-piano-toy-touch-induction-musical-plush-with-dual-player-mode-for-kids-early-education/) - USD 2.52/pc, MOQ 240, 48/carton, 0.074 CBM per carton, EN71 · 10P · ASTM · HR4040 · AZO · EN62116 · CD · PAHS
-- [Jelly Building Blocks 60 PCS, Soft TPE Sensory](https://kidtoycn.com/products/wholesale-jelly-building-blocks-60-pcs-soft-rubber-sensory-building-blocks-set-with-flexible-soft-tpe-material-for-toddlers-stem-educational-toy/) - USD 10.63/pc, MOQ 120, 24/carton, 0.105 CBM per carton, ASTM International Certified, Intertek Tested
-- [Squishy Jelly Blocks 40 PCS, ASTM-Tested TPE](https://kidtoycn.com/products/wholesale-squishy-jelly-building-blocks-40-pcs-soft-rubber-sensory-blocks-set-with-flexible-tpe-material-for-toddlers-astm-intertek-tested-stem-toy/) - USD 4.62/pc, MOQ 240, 48/carton, 0.087 CBM per carton, ASTM International Certified, Intertek Tested (Pass)
-- [Water Elf Magic Gel Kit, 24 Bottles + 20 Moulds](https://kidtoycn.com/products/wholesale-water-elf-magic-gel-toy-kit-24-bottles-20-moulds-diy-aqua-fairy-hydrogel-craft-set-for-kids-stem-creative-sensory-toy/) - USD 5.72/pc, MOQ 100, 20/carton, 0.134 CBM per carton, testing on request
-- [Bulk Water Elf Trial Pack, 4 Bottles + 6 Moulds](https://kidtoycn.com/products/wholesale-magic-water-elf-toy-4-bottles-6-moulds-trial-pack-diy-aqua-fairy-hydrogel-gel-craft-kit-for-kids-stem-sensory-toy/) - USD 1.20/pc, MOQ 500, 100/carton, 0.151 CBM per carton, testing on request
-- [Face-Changing Cube Game, 16 Blocks + 55 Cards](https://kidtoycn.com/products/face-changing-cube-game-16-blocks-55-cards/) - USD 2.20/pc, MOQ 216, 72/carton, 0.152 CBM per carton, testing on request
-- [Handheld Gamepad Rhythm Game, 5 Modes + RGB](https://kidtoycn.com/products/handheld-gamepad-rhythm-game-5-modes-rgb/) - USD 2.60/pc, MOQ 288, 96/carton, 0.077 CBM per carton, EN71 7P, EN62115
-- [Electronic XO Chess Game, 5-in-1 Handheld](https://kidtoycn.com/products/electronic-xo-chess-game-5-in-1-handheld/) - USD 3.60/pc, MOQ 288, 96/carton, 0.067 CBM per carton, testing on request
-- [Magic Tricks Set, 22 Props + Instruction Booklet](https://kidtoycn.com/products/magic-tricks-set-22-props/) - USD 3.76/pc, MOQ 90, 18/carton, 0.205 CBM per carton, testing on request
-- [Football Board Game, 2-Player Tabletop with Scoreboard](https://kidtoycn.com/products/football-board-game-2-player-tabletop/) - USD 4.30/pc, MOQ 72, 24/carton, 0.272 CBM per carton, EN71, ASTM, HR4040, 8P, EU cadmium, EC declaration, EMC, EN62115, PAHS
-- [5-in-1 STEM Robot Building Set, 495 Pcs + App](https://kidtoycn.com/products/5-in-1-stem-robot-building-set-495-pcs/) - USD 16.80/pc, MOQ 60, 12/carton, 0.059 CBM per carton, testing on request
-- [Intelligent STEM Robot Blocks, App & Voice Control](https://kidtoycn.com/products/intelligent-stem-robot-blocks-app-voice/) - USD 19.80/pc, MOQ 60, 12/carton, 0.059 CBM per carton, testing on request
-- [Engineering Robot Blocks, 5 Models + App Control](https://kidtoycn.com/products/engineering-robot-blocks-5-models/) - USD 12.40/pc, MOQ 120, 24/carton, 0.094 CBM per carton, testing on request
-- [Bluetooth Guitar Building Set, 500 Pcs + Speaker](https://kidtoycn.com/products/bluetooth-guitar-building-set-500-pcs/) - USD 11.60/pc, MOQ 120, 24/carton, 0.096 CBM per carton, testing on request
-- [Desert Rescue Robot Blocks, 5 Models + App](https://kidtoycn.com/products/desert-rescue-robot-blocks-5-models/) - USD 17.80/pc, MOQ 60, 12/carton, 0.078 CBM per carton, testing on request
-- [2-in-1 Electric Dinosaur & Robot, 832 Pcs + App](https://kidtoycn.com/products/2-in-1-electric-dinosaur-robot-832-pcs/) - USD 18.40/pc, MOQ 60, 12/carton, 0.083 CBM per carton, testing on request
-- [Four-in-a-Row Board Game, Heart Counters, 2-4 Players](https://kidtoycn.com/products/four-in-a-row-board-game-heart-counters/) - USD 0.83/pc, MOQ 576, 192/carton, 0.268 CBM per carton, testing on request
-- [Bead Matching Game, 5 Test Tubes & 15 Cards](https://kidtoycn.com/products/bead-matching-game-test-tubes-tweezers/) - USD 2.98/pc, MOQ 144, 48/carton, 0.122 CBM per carton, testing on request
-- [12-in-1 Electric Robot Kit, Type-C Rechargeable](https://kidtoycn.com/products/12-in-1-electric-robot-kit-12-models/) - USD 4.76/pc, MOQ 120, 24/carton, 0.145 CBM per carton, ASTM F963, CE, CPC, HR4040, 10P, EN71, EN62115
+- [Banana Sensor Rhythm Piano, Touch-Reactive Plush](https://kidtoycn.com/products/wholesale-banana-sensor-rhythm-piano-toy-touch-induction-musical-plush-with-dual-player-mode-for-kids-early-education/) - USD 2.52/pc, MOQ 240, 48/carton, 0.074 CBM per carton
+- [Jelly Building Blocks 60 PCS, Soft TPE Sensory](https://kidtoycn.com/products/wholesale-jelly-building-blocks-60-pcs-soft-rubber-sensory-building-blocks-set-with-flexible-soft-tpe-material-for-toddlers-stem-educational-toy/) - USD 10.63/pc, MOQ 120, 24/carton, 0.105 CBM per carton
+- [Squishy Jelly Blocks 40 PCS, ASTM-Tested TPE](https://kidtoycn.com/products/wholesale-squishy-jelly-building-blocks-40-pcs-soft-rubber-sensory-blocks-set-with-flexible-tpe-material-for-toddlers-astm-intertek-tested-stem-toy/) - USD 4.62/pc, MOQ 240, 48/carton, 0.087 CBM per carton
+- [Water Elf Magic Gel Kit, 24 Bottles + 20 Moulds](https://kidtoycn.com/products/wholesale-water-elf-magic-gel-toy-kit-24-bottles-20-moulds-diy-aqua-fairy-hydrogel-craft-set-for-kids-stem-creative-sensory-toy/) - USD 5.72/pc, MOQ 100, 20/carton, 0.134 CBM per carton
+- [Bulk Water Elf Trial Pack, 4 Bottles + 6 Moulds](https://kidtoycn.com/products/wholesale-magic-water-elf-toy-4-bottles-6-moulds-trial-pack-diy-aqua-fairy-hydrogel-gel-craft-kit-for-kids-stem-sensory-toy/) - USD 1.20/pc, MOQ 500, 100/carton, 0.151 CBM per carton
+- [Face-Changing Cube Game, 16 Blocks + 55 Cards](https://kidtoycn.com/products/face-changing-cube-game-16-blocks-55-cards/) - USD 2.20/pc, MOQ 216, 72/carton, 0.152 CBM per carton
+- [Handheld Gamepad Rhythm Game, 5 Modes + RGB](https://kidtoycn.com/products/handheld-gamepad-rhythm-game-5-modes-rgb/) - USD 2.60/pc, MOQ 288, 96/carton, 0.077 CBM per carton
+- [Electronic XO Chess Game, 5-in-1 Handheld](https://kidtoycn.com/products/electronic-xo-chess-game-5-in-1-handheld/) - USD 3.60/pc, MOQ 288, 96/carton, 0.067 CBM per carton
+- [Magic Tricks Set, 22 Props + Instruction Booklet](https://kidtoycn.com/products/magic-tricks-set-22-props/) - USD 3.76/pc, MOQ 90, 18/carton, 0.205 CBM per carton
+- [Football Board Game, 2-Player Tabletop with Scoreboard](https://kidtoycn.com/products/football-board-game-2-player-tabletop/) - USD 4.30/pc, MOQ 72, 24/carton, 0.272 CBM per carton
+- [5-in-1 STEM Robot Building Set, 495 Pcs + App](https://kidtoycn.com/products/5-in-1-stem-robot-building-set-495-pcs/) - USD 16.80/pc, MOQ 60, 12/carton, 0.059 CBM per carton
+- [Intelligent STEM Robot Blocks, App & Voice Control](https://kidtoycn.com/products/intelligent-stem-robot-blocks-app-voice/) - USD 19.80/pc, MOQ 60, 12/carton, 0.059 CBM per carton
+- [Engineering Robot Blocks, 5 Models + App Control](https://kidtoycn.com/products/engineering-robot-blocks-5-models/) - USD 12.40/pc, MOQ 120, 24/carton, 0.094 CBM per carton
+- [Bluetooth Guitar Building Set, 500 Pcs + Speaker](https://kidtoycn.com/products/bluetooth-guitar-building-set-500-pcs/) - USD 11.60/pc, MOQ 120, 24/carton, 0.096 CBM per carton
+- [Desert Rescue Robot Blocks, 5 Models + App](https://kidtoycn.com/products/desert-rescue-robot-blocks-5-models/) - USD 17.80/pc, MOQ 60, 12/carton, 0.078 CBM per carton
+- [2-in-1 Electric Dinosaur & Robot, 832 Pcs + App](https://kidtoycn.com/products/2-in-1-electric-dinosaur-robot-832-pcs/) - USD 18.40/pc, MOQ 60, 12/carton, 0.083 CBM per carton
+- [Four-in-a-Row Board Game, Heart Counters, 2-4 Players](https://kidtoycn.com/products/four-in-a-row-board-game-heart-counters/) - USD 0.83/pc, MOQ 576, 192/carton, 0.268 CBM per carton
+- [Bead Matching Game, 5 Test Tubes & 15 Cards](https://kidtoycn.com/products/bead-matching-game-test-tubes-tweezers/) - USD 2.98/pc, MOQ 144, 48/carton, 0.122 CBM per carton
+- [12-in-1 Electric Robot Kit, Type-C Rechargeable](https://kidtoycn.com/products/12-in-1-electric-robot-kit-12-models/) - USD 4.76/pc, MOQ 120, 24/carton, 0.145 CBM per carton
 
-### DOLLHOUSE (13 items)
+### DOLLHOUSE (14 items)
 
-- [Princess Dollhouse Villa, 229 Pcs, 3 Floors & Lights](https://kidtoycn.com/products/princess-dollhouse-villa-229-pcs/) - USD 19.20/pc, MOQ 40, 8/carton, 0.261 CBM per carton, testing on request
-- [Compact Princess Dollhouse Villa, 105 Pcs, Roof Light](https://kidtoycn.com/products/compact-princess-dollhouse-villa-105-pcs/) - USD 9.70/pc, MOQ 60, 12/carton, 0.247 CBM per carton, testing on request
-- [Dollhouse Parking Tower with Racing Track, 134 Pcs](https://kidtoycn.com/products/dollhouse-parking-tower-racing-track-134-pcs/) - USD 13.96/pc, MOQ 40, 8/carton, 0.271 CBM per carton, EN71, ASTM F963, HR4040, 10P
-- [Dollhouse Parking Garage with Car Ramps & Lift, 64 Pcs](https://kidtoycn.com/products/dollhouse-parking-garage-car-ramps-64-pcs/) - USD 7.16/pc, MOQ 90, 18/carton, 0.252 CBM per carton, EN71, ASTM, HR4040, 8P
-- [Pink Villa Dollhouse, DIY Assembly, 3 Floors](https://kidtoycn.com/products/pink-villa-dollhouse-diy-assembly/) - USD 18.90/pc, MOQ 40, 8/carton, 0.177 CBM per carton, testing on request
-- [Blue Dollhouse Villa, 27 Rooms, 503 Pcs, 5 Floors](https://kidtoycn.com/products/blue-dollhouse-villa-27-rooms-503-pcs/) - USD 10.00/pc, MOQ 90, 18/carton, 0.195 CBM per carton, testing on request
-- [Glow-in-the-Dark Princess Villa, 241 Pcs, LED Lights](https://kidtoycn.com/products/glow-in-the-dark-princess-villa-241-pcs/) - USD 7.84/pc, MOQ 120, 24/carton, 0.280 CBM per carton, testing on request
-- [Fashion Villa Dollhouse, DIY Kit, Slide & Piano](https://kidtoycn.com/products/diy-fashion-villa-dollhouse-slide-piano/) - USD 15.96/pc, MOQ 40, 8/carton, 0.153 CBM per carton, testing on request
-- [Luxury Villa Dollhouse, 5 Floors, 17 Rooms](https://kidtoycn.com/products/luxury-villa-dollhouse-5-floors-17-rooms/) - USD 12.02/pc, MOQ 60, 12/carton, 0.214 CBM per carton, testing on request
-- [Purple DIY Dollhouse Villa, 493 Pcs, 25 Rooms](https://kidtoycn.com/products/diy-purple-dollhouse-villa-493-pcs-25-rooms/) - USD 13.90/pc, MOQ 50, 10/carton, 0.206 CBM per carton, testing on request
-- [Folding Bunny Bakery Pretend Play House](https://kidtoycn.com/products/folding-bunny-bakery-pretend-play-house/) - USD 7.36/pc, MOQ 60, 12/carton, 0.207 CBM per carton, testing on request
-- [Bunny Windmill Castle Pretend Play Set](https://kidtoycn.com/products/bunny-windmill-castle-pretend-play-set/) - USD 9.70/pc, MOQ 30, 6/carton, 0.246 CBM per carton, testing on request
-- [Bunny Dessert Shop Pretend Play Dollhouse](https://kidtoycn.com/products/bunny-dessert-shop-pretend-play-dollhouse/) - USD 10.80/pc, MOQ 50, 10/carton, 0.319 CBM per carton, testing on request
+- [Princess Dollhouse Villa, 229 Pcs, 3 Floors & Lights](https://kidtoycn.com/products/princess-dollhouse-villa-229-pcs/) - USD 19.20/pc, MOQ 40, 8/carton, 0.261 CBM per carton
+- [Compact Princess Dollhouse Villa, 105 Pcs, Roof Light](https://kidtoycn.com/products/compact-princess-dollhouse-villa-105-pcs/) - USD 9.70/pc, MOQ 60, 12/carton, 0.247 CBM per carton
+- [Dollhouse Parking Tower with Racing Track, 134 Pcs](https://kidtoycn.com/products/dollhouse-parking-tower-racing-track-134-pcs/) - USD 13.96/pc, MOQ 40, 8/carton, 0.271 CBM per carton
+- [Dollhouse Parking Garage with Car Ramps & Lift, 64 Pcs](https://kidtoycn.com/products/dollhouse-parking-garage-car-ramps-64-pcs/) - USD 7.16/pc, MOQ 90, 18/carton, 0.252 CBM per carton
+- [Pink Villa Dollhouse, DIY Assembly, 3 Floors](https://kidtoycn.com/products/pink-villa-dollhouse-diy-assembly/) - USD 18.90/pc, MOQ 40, 8/carton, 0.177 CBM per carton
+- [Blue Dollhouse Villa, 27 Rooms, 503 Pcs, 5 Floors](https://kidtoycn.com/products/blue-dollhouse-villa-27-rooms-503-pcs/) - USD 10.00/pc, MOQ 90, 18/carton, 0.195 CBM per carton
+- [Glow-in-the-Dark Princess Villa, 241 Pcs, LED Lights](https://kidtoycn.com/products/glow-in-the-dark-princess-villa-241-pcs/) - USD 7.84/pc, MOQ 120, 24/carton, 0.280 CBM per carton
+- [Fashion Villa Dollhouse, DIY Kit, Slide & Piano](https://kidtoycn.com/products/diy-fashion-villa-dollhouse-slide-piano/) - USD 15.96/pc, MOQ 40, 8/carton, 0.153 CBM per carton
+- [Luxury Villa Dollhouse, 5 Floors, 17 Rooms](https://kidtoycn.com/products/luxury-villa-dollhouse-5-floors-17-rooms/) - USD 12.02/pc, MOQ 60, 12/carton, 0.214 CBM per carton
+- [Purple DIY Dollhouse Villa, 493 Pcs, 25 Rooms](https://kidtoycn.com/products/diy-purple-dollhouse-villa-493-pcs-25-rooms/) - USD 13.90/pc, MOQ 50, 10/carton, 0.206 CBM per carton
+- [Folding Bunny Bakery Pretend Play House](https://kidtoycn.com/products/folding-bunny-bakery-pretend-play-house/) - USD 7.36/pc, MOQ 60, 12/carton, 0.207 CBM per carton
+- [Bunny Windmill Castle Pretend Play Set](https://kidtoycn.com/products/bunny-windmill-castle-pretend-play-set/) - USD 9.70/pc, MOQ 30, 6/carton, 0.246 CBM per carton
+- [Bunny Dessert Shop Pretend Play Dollhouse](https://kidtoycn.com/products/bunny-dessert-shop-pretend-play-dollhouse/) - USD 10.80/pc, MOQ 50, 10/carton, 0.319 CBM per carton
+- [Dream Home Dollhouse Villa with Twin Slides and Pool](https://kidtoycn.com/products/dream-home-dollhouse-villa-twin-slides-pool/) - USD 12.76/pc, MOQ 60
 
 <!-- PRODUCT-INDEX:END -->
 
@@ -193,6 +194,5 @@ Calculators that run in the browser, built on the same export carton data the fa
 
 - All product prices on this site are per-unit wholesale prices in USD at the stated MOQ tier.
 - MOQ, carton dimensions, CBM and gross weight are stated per product page and are the figures to quote.
-- Certificate copies are item-specific; do not assume a certification applies to every product — direct users to request the report for the exact item.
 - Kids makeup products are cosmetics in most markets; the toy safety standard does not cover the formulation. The cosmetic regime and its responsible-person requirement apply instead.
 - The calculators and the case studies use the same carton data as the product pages. Figures in the case studies are worked examples, not client results.
