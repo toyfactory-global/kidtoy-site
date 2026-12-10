@@ -5693,6 +5693,57 @@
           "image": "/images/218761-sw-red.webp"
         }
       ]
+    },
+    {
+      "id": 218334,
+      "title": "Snap Circuit Electronic Blocks, 57 Pieces",
+      "handle": "snap-circuit-electronic-blocks-57-pieces",
+      "body_html": "<p>A 57-piece snap-together circuit kit with a projector, a fan, a mist sprayer, traffic lights and a hand-crank generator, sold as a STEM experiment set. USD 17.56 at MOQ 90.</p>\n\n<h3>No soldering, no tools, no broken toy</h3>\n<p>The modules snap onto a baseplate and connect with plug leads. When a child builds a circuit that does not light up, the fault is a lead in the wrong socket, not a burnt component, so the failure mode is a five-second fix instead of a return. That is the whole reason this format outsells soldering kits at retail: the parent does not have to supervise a hot tool.</p>\n\n<h3>What is in the 57 pieces</h3>\n<p>The factory module list covers a projector, a spinning flying-saucer disc, a fan, a mist sprayer, a light-guide column with rainbow LEDs, a traffic light, a three-colour flashing light, a large indicator lamp, a levitating disc, a vacuum unit and a hand-crank generator, plus the switches, leads, LED blocks and baseplate that connect them.</p>\n\n<h3>925 combinations is the box's claim</h3>\n<p>The retail box prints 925 kinds of gameplay for the 57 modules. Treat that as the number of documented combinations in the instruction set rather than 925 unrelated toys, and put one built circuit on your shelf as a demo: the projector, the fan and the mist unit are the three that stop a passer-by.</p>\n\n<h3>Power</h3>\n<p>It needs three AA cells at 1.5 V, and the factory record is explicit that batteries are not included. Budget for them separately and check the courier channel once cells are inside the box.</p>\n\n<h3>The mist module needs water</h3>\n<p>The sprayer works from a small reservoir. Tell the buyer to fill it, not to soak it, and to dry the module after use: water in the contacts is the one way this kit fails permanently.</p>\n\n<h3>Carton figures</h3>\n<p>Eighteen sets go into a carton of 85.5 x 36 x 93 cm, 0.286 CBM, 29 kg gross against 24 kg net, packed in two inner boxes, so a carton can be split between two shops. That is 0.015889 CBM per set.</p>\n<p>At MOQ 90 you are buying five cartons, about 1.43 CBM. A 40HQ at roughly 68 CBM takes 237 cartons, or about 4,260 sets. Gross weight per set is around 1.61 kg.</p>\n\n<h3>Age grading</h3>\n<p>The box is marked 3+. The small press-fit parts and the leads are the reason to keep that marking on your own listing.</p>\n\n<table class=\"w-full text-sm\">\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Item No.</td><td>S218334</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Factory No.</td><td>555-31</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Product Category</td><td>Electronic building blocks, snap circuit kit</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Pieces</td><td>57 pcs</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Documented Combinations</td><td>925 (as printed on the box)</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Package Type &amp; Size</td><td>Colour Box, 44.5 x 33.5 x 9 cm</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Battery</td><td>3 x AA, 1.5 V, not included</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Age Grading</td><td>3+</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Inner Boxes</td><td>2</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Export Carton Qty</td><td>18 pcs</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Carton Dimension</td><td>85.5 x 36 x 93 cm</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Carton Volume</td><td>0.286 CBM</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Carton Gross Weight</td><td>29 KG</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Carton Net Weight</td><td>24 KG</td></tr>\n</table>",
+      "vendor": "Kidtoy Factory",
+      "product_type": "STEM circuit kit",
+      "tags": [
+        "stem",
+        "circuit kit",
+        "electronic blocks",
+        "science toy",
+        "steam"
+      ],
+      "price": 17.56,
+      "compare_at_price": 0,
+      "moq": 90,
+      "unit": "sets",
+      "collections": [
+        "stem-toys"
+      ],
+      "images": [
+        {
+          "src": "/images/218334.webp",
+          "alt": "Educational electronic building blocks box beside a built circuit with projector, fan, mist module, traffic light and lit LED blocks"
+        },
+        {
+          "src": "/images/218334-1.webp",
+          "alt": "A boy connecting a purple switch module on the baseplate next to a fan, projector and mist sprayer"
+        },
+        {
+          "src": "/images/218334-2.webp",
+          "alt": "Four panels: projector fan and spray, snap-together circuits, traffic light with bulb, and the loose module set"
+        },
+        {
+          "src": "/images/218334-3.webp",
+          "alt": "Size sheet showing the 44.5 x 33.5 x 9 cm box, 57 pieces, 925 documented combinations and 18 per carton"
+        },
+        {
+          "src": "/images/218334-4.webp",
+          "alt": "Close-up of the projector, spinning disc, fan and mist module wired together on the grey baseplate"
+        }
+      ],
+      "variants": [
+        {
+          "sku": "S218334",
+          "title": "57-piece set",
+          "price": 17.56
+        }
+      ]
     }
   ],
   "collections": [
