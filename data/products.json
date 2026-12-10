@@ -5351,6 +5351,61 @@
           "inventory_quantity": 0
         }
       ]
+    },
+    {
+      "id": 200210,
+      "title": "Dream Home Princess Dollhouse, Three Towers and Spiral Slide",
+      "handle": "dream-home-princess-dollhouse-three-towers-spiral-slide",
+      "body_html": "<p>A pink dollhouse built as three towers and two lower blocks, with a red-blue-green spiral slide winding through the centre. USD 9.36 at MOQ 90.</p>\n\n<h3>An L-shaped street, not a single column</h3>\n<p>Two towers with red gable roofs stand on the right; two lower two-storey blocks with pink mansard roofs and wood-look printed walls step down on the left. The result is a wide street facade rather than a tower on a base, and it is why the set reads as a place rather than a box. Assembly is flat: the colour box is only 8 cm deep.</p>\n\n<h3>The spiral slide is the play action</h3>\n<p>A red, blue and green spiral drops through two storeys in the middle of the composition, and a white staircase slide falls from the left block to the ground. Two children can send dolls down two different routes at once, which is usually the difference between a toy that gets played with and one that gets looked at.</p>\n\n<h3>Printed interiors on every floor</h3>\n<p>The floors are printed, not empty: a bedroom with a dark bed at the top of the tall tower, a children's room with a blue bed below it, a living room with sofa and television, a kitchen with table and chairs, a wardrobe room and a mirror salon. That is what carries the price at retail when a buyer looks at it across a shelf.</p>\n\n<h3>What comes with it</h3>\n<p>The factory set includes a parasol table with three chairs, a purple table with two chairs, a pink vanity with a lamp and four pink chairs, a pink sofa set, a wardrobe and a doll at the entrance, plus a red bicycle and a yellow scooter. The pack shots show one doll at the entrance and three more posed around the parasol table; confirm the shipped figure count with us before you print a piece count on your listing.</p>\n\n<h3>Carton figures</h3>\n<p>Eighteen colour boxes go into a carton of 78 x 45 x 68 cm, 0.239 CBM, 32 kg gross against 30 kg net. Eighteen boxes at 0.0114 CBM each come to 0.204 CBM inside a 0.239 CBM carton, so about 15 per cent of the carton is air - normal for a flat-packed house, and the reason the cube per unit is 0.0133 CBM.</p>\n<p>At MOQ 90 you are buying five cartons, about 1.2 CBM. A 40HQ at roughly 68 CBM takes 284 cartons, or just over 5,100 pieces, if you load this item on its own. Of the dollhouses on this site, this is the cheapest to ship per unit.</p>\n\n<h3>Age grading and small parts</h3>\n<p>The box is marked 3+ and carries a small-parts warning. The chairs, tableware, bicycle and scooter are all small enough to matter, so if your market needs a translated choking-hazard statement, confirm that before you print your own marking.</p>\n\n<h3>Production notes</h3>\n<p>The factory record leaves the assembled size blank, so measure a sample against your planogram before committing to a quantity: assembled width decides shelf depth and whether two units can sit back to back. The house ships as panels in a flat colour box and is put together by the buyer; whether the build is tool-free is not recorded, so confirm that before your listing promises it.</p>\n\n<table class=\"w-full text-sm\">\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Item No.</td><td>S200210</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Factory No.</td><td>SH379-208</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Product Category</td><td>DIY assembling dollhouse, princess doll villa</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Package Type &amp; Size</td><td>Colour Box, 43 x 8 x 33 cm</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Age Grading</td><td>3+ with small-parts warning</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Export Carton Qty</td><td>18 pcs</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Carton Dimension</td><td>78 x 45 x 68 cm</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Carton Volume</td><td>0.239 CBM</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Carton Gross Weight</td><td>32 KG</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Carton Net Weight</td><td>30 KG</td></tr>\n</table>",
+      "vendor": "Kidtoy Factory",
+      "product_type": "Pretend play dollhouse",
+      "tags": [
+        "dollhouse",
+        "princess",
+        "spiral slide",
+        "diy assembly",
+        "pretend play"
+      ],
+      "price": 9.36,
+      "compare_at_price": 0,
+      "moq": 90,
+      "unit": "pcs",
+      "collections": [
+        "dollhouse"
+      ],
+      "images": [
+        {
+          "src": "/images/200210.webp",
+          "alt": "DREAM HOME pink dollhouse with three towers, red roofs, a spiral slide, a white staircase slide and the accessory set laid out on white"
+        },
+        {
+          "src": "/images/200210-1.webp",
+          "alt": "A girl kneeling in a bedroom reaching up to the spiral slide of the pink three-tower dollhouse"
+        },
+        {
+          "src": "/images/200210-2.webp",
+          "alt": "A girl lying on a pink rug at eye level with the dollhouse, chin on her hands"
+        },
+        {
+          "src": "/images/200210-3.webp",
+          "alt": "Close-up of the spiral slide, the white staircase, the printed kitchen and bedroom floors and the doll at the entrance"
+        },
+        {
+          "src": "/images/200210-4.webp",
+          "alt": "The assembled dollhouse beside its colour box on white"
+        },
+        {
+          "src": "/images/200210-5.webp",
+          "alt": "Colour box measuring 43 by 8 by 33 cm, marked 3+"
+        }
+      ],
+      "variants": [
+        {
+          "sku": "S200210",
+          "price": 9.36,
+          "inventory_quantity": 0
+        }
+      ]
     }
   ],
   "collections": [
