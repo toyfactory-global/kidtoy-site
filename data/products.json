@@ -7334,6 +7334,66 @@
           "image": "/images/215114.webp"
         }
       ]
+    },
+    {
+      "id": 215116,
+      "handle": "manual-water-park-table-38-pcs-hand-pump",
+      "title": "Manual Water Park Table, 38 pcs, Hand Pump",
+      "vendor": "Kidtoy Factory",
+      "product_type": "Water play table",
+      "tags": [
+        "pretend play",
+        "water table",
+        "no battery",
+        "fishing",
+        "sand and water"
+      ],
+      "collections": [
+        "pretend-play-toys"
+      ],
+      "price": 7.16,
+      "compare_at_price": 0,
+      "moq": 40,
+      "unit": "sets",
+      "body_html": "<p>The cordless version of our water table: 38 pieces, a hand pump instead of cells, and a rainbow arch that pours into the basin.</p>\n\n<h3>Not one battery</h3>\n<p>Press the grey hand pump on the front rail and water climbs the column and falls from the rainbow arch. There is nothing electrical on the toy, so it can go in a bath, a paddling pool or a sink, and there are no contacts to corrode or cells to leak between shipments. That is the whole reason this line exists next to the electric one.</p>\n\n<h3>The same water path, minus the motor</h3>\n<p>The clear spiral slide carries the water down past the teal tree. The grey gate with its bead curtain cuts the flow and makes a second way to play. The sunflower turns into a shower head. The frog hops in its lily pad, the duck and two fish float, and two rods let children compare catches. Brush, colander, spatula, spoon and a glass hang on the left basket; the brown bin on the right holds the tomato, corn and greens.</p>\n\n<h3>Where it fits</h3>\n<p>42.3 x 36.8 cm on the floor and 58 cm up to the top of the arch. There are no legs, so it sits flat on a table, in a basin or on the ground, which also means it packs into a 44 x 11 x 33 cm box.</p>\n\n<h3>Electric or manual</h3>\n<p>Our other water table, S215114, has four legs, an electric spray and 45 pieces at USD 10.96 and 1.93 kg. This one is 38 pieces, 1.48 kg and USD 7.16 with the same slide, gate and fishing, so a shop can carry both at two price points without stocking two different play patterns.</p>\n\n<h3>Freight</h3>\n<p>Eight pieces to a 46 x 46 x 69 cm carton at 0.146 CBM - 0.0183 CBM and 1.48 kg per unit. A 40HQ holds about 465 cartons, roughly 3,720 pieces. MOQ 40 is five cartons at about 0.73 CBM.</p>\n\n<table class=\"w-full text-sm\">\n  <tbody>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Item No.</td><td>S215116</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Factory No.</td><td>889-391</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Product Type</td><td>Manual water play table and vegetable washing basin</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Pieces</td><td>38 pcs</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Functions</td><td>Hand pump fountain, rainbow arch, rotating spiral water slide, waterproof gate with bead curtain, jumping frog, fishing rods, sunflower shower</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Product Size</td><td>42.3 x 36.8 x 58 cm</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Age Grading</td><td>3+ (printed on the box)</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Power</td><td>None - hand pump, no batteries</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Package Type &amp; Size</td><td>Colour box, 44 x 11 x 33 cm</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Export Carton Qty</td><td>8 sets</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Carton Dimension</td><td>46 x 46 x 69 cm</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Carton Volume</td><td>0.146 CBM</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Carton Gross Weight</td><td>11.87 kg</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Carton Net Weight</td><td>10.37 kg</td></tr>\n  </tbody>\n</table>",
+      "images": [
+        {
+          "src": "/images/215116.webp"
+        },
+        {
+          "src": "/images/215116-1.webp"
+        },
+        {
+          "src": "/images/215116-2.webp"
+        },
+        {
+          "src": "/images/215116-3.webp"
+        },
+        {
+          "src": "/images/215116-4.webp"
+        },
+        {
+          "src": "/images/215116-5.webp"
+        }
+      ],
+      "video": {
+        "src": "/videos/215116.mp4",
+        "poster": "/videos/215116-poster.webp",
+        "width": 720,
+        "height": 960,
+        "duration": "PT30S",
+        "durationLabel": "30 seconds",
+        "uploadDate": "2026-12-11",
+        "caption": "Hand pump running: rainbow arch, spiral slide and gate in one pass"
+      },
+      "variants": [
+        {
+          "sku": "S215116",
+          "title": "Manual hand pump, no legs",
+          "price": 7.16,
+          "image": "/images/215116.webp"
+        }
+      ]
     }
   ],
   "collections": [
