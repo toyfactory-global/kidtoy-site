@@ -7277,6 +7277,63 @@
           "image": "/images/216302.webp"
         }
       ]
+    },
+    {
+      "id": 215114,
+      "handle": "dinosaur-water-play-table-45-pcs-spray-tower",
+      "title": "Dinosaur Water Play Table, 45 pcs, Spray Tower",
+      "vendor": "Kidtoy Factory",
+      "product_type": "Water play table",
+      "tags": [
+        "pretend play",
+        "water table",
+        "dinosaur",
+        "fishing",
+        "sand and water"
+      ],
+      "collections": [
+        "pretend-play-toys"
+      ],
+      "price": 10.96,
+      "compare_at_price": 0,
+      "moq": 40,
+      "unit": "sets",
+      "body_html": "<p>A 45-piece dinosaur water table with a spray tower, a spiral water channel, two fishing rods and a washing basin, standing on four legs.</p>\n\n<h3>Six things the child can do to it</h3>\n<p>Fill the small bottle with 15 ml and inject it at the marked inlet on the dinosaur and the spray is primed. Turn the orange handle by hand and the wave machine rolls the water. Drop the grey gate and the waterfall stops, which opens a second way to play. The frog in its lily pad hops. The covered dome showers. And two rods mean two children can fish at the same table and count who lands more.</p>\n\n<h3>It is a washing basin as much as a water table</h3>\n<p>The front bay is a shallow basin with a tap and a water wheel, so vegetables, fish and the brush and colander that come with it can be washed the way a child has watched someone wash them at home. The two red side baskets clip on for the loose pieces.</p>\n\n<h3>Cells</h3>\n<p>Four AA and two AAA cells, not included - two different sizes, so stock both before the season. The factory's sheet does not split which function runs off which pair.</p>\n\n<h3>What we do not have</h3>\n<p>Our system records this item's assembled dimensions as blank, so we are not printing a size. Ask us and we will measure a sample for you before you commit to retail shelving.</p>\n\n<h3>Freight</h3>\n<p>Eight pieces to a 60 x 45.5 x 69 cm carton at 0.188 CBM, so 0.0235 CBM and 1.93 kg per unit. A 40HQ holds about 361 cartons, roughly 2,890 tables. MOQ 40 is five cartons at about 0.94 CBM, which is a comfortable half pallet.</p>\n\n<table class=\"w-full text-sm\">\n  <tbody>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Item No.</td><td>S215114</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Factory No.</td><td>889-389</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Product Type</td><td>Dinosaur water play table and washing basin</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Pieces</td><td>45 pcs</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Functions</td><td>Spray tower with dome, spiral water channel, hand-crank wave machine, waterfall gate, jumping frog, water wheel, two fishing rods, washing basin with tap</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Battery</td><td>4 x AA + 2 x AAA, not included</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Package Type &amp; Size</td><td>Colour box, 44 x 14.5 x 33 cm</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Export Carton Qty</td><td>8 sets</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Carton Dimension</td><td>60 x 45.5 x 69 cm</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Carton Volume</td><td>0.188 CBM</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Carton Gross Weight</td><td>15.46 kg</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Carton Net Weight</td><td>13.96 kg</td></tr>\n  </tbody>\n</table>",
+      "images": [
+        {
+          "src": "/images/215114.webp"
+        },
+        {
+          "src": "/images/215114-1.webp"
+        },
+        {
+          "src": "/images/215114-2.webp"
+        },
+        {
+          "src": "/images/215114-3.webp"
+        },
+        {
+          "src": "/images/215114-4.webp"
+        }
+      ],
+      "video": {
+        "src": "/videos/215114.mp4",
+        "poster": "/videos/215114-poster.webp",
+        "width": 720,
+        "height": 960,
+        "duration": "PT30S",
+        "durationLabel": "30 seconds",
+        "uploadDate": "2026-12-11",
+        "caption": "Pump running: shower dome, spiral channel and wave machine in one pass"
+      },
+      "variants": [
+        {
+          "sku": "S215114",
+          "title": "Electric spray, with legs",
+          "price": 10.96,
+          "image": "/images/215114.webp"
+        }
+      ]
     }
   ],
   "collections": [

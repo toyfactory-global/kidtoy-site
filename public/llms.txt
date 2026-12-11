@@ -10,7 +10,7 @@
 - Location: Chenghai District, Shantou, Guangdong, China
 - Facility: 5,000 m² manufacturing site in Chenghai, the toy production cluster of Guangdong
 - Business model: B2B wholesale, factory direct. OEM (build to buyer specification) and ODM (buyer selects from existing moulds, factory applies their branding)
-- Catalogue size: 130 product lines across 8 categories
+- Catalogue size: 131 product lines across 8 categories
 - Minimum order quantity: from 20 pcs on selected items; the range is 20–576 pcs depending on the item and the packaging
 - FOB price range: USD 0.83–24.80 per piece across the current catalogue
 - Safety standards referenced: CE, EN71, ASTM, CPSIA. Testing scope is item-specific
@@ -29,12 +29,12 @@
 - [DOLLHOUSE](https://kidtoycn.com/collections/dollhouse/): flat-packed princess villa dollhouses from 64 to 493 pieces, with dolls, furniture, roof lights and glow-in-the-dark versions, sold by the carton — 18 lines
 - [Baby toys](https://kidtoycn.com/collections/baby-toys/): air-powered push-along crocodiles with floating ball, lights and music, graded 18M+ for first-year play — 8 lines
 - [Sport toys](https://kidtoycn.com/collections/sport-toys/): indoor boxing targets and rebound trainers for children, with speed settings, lights and Bluetooth audio — 4 lines
-- [Pretend play toys](https://kidtoycn.com/collections/pretend-play-toys/): role-play kits in carry cases, including magnetic cut fruit and table service sets — 9 lines
+- [Pretend play toys](https://kidtoycn.com/collections/pretend-play-toys/): role-play kits in carry cases, including magnetic cut fruit and table service sets — 10 lines
 - [Full catalogue](https://kidtoycn.com/collections/all/)
 
 <!-- PRODUCT-INDEX:START -->
 
-## Product index (130 items)
+## Product index (131 items)
 
 One line per sellable item: FOB unit price in USD, MOQ, units per export carton, carton CBM recorded for that item. Every line links to the product page that carries the full spec table.
 
@@ -180,7 +180,7 @@ One line per sellable item: FOB unit price in USD, MOQ, units per export carton,
 - [LED Cornhole Toss Game, 2 Targets, 12 Bean Bags](https://kidtoycn.com/products/led-cornhole-toss-game-2-targets-12-bean-bags/) - USD 13.40/set, MOQ 60, 12/carton, 0.141 CBM per carton
 - [Toss and Catch Paddle Game, 2 Paddles, 2 Sticky Balls](https://kidtoycn.com/products/toss-and-catch-paddle-game-2-paddles-2-sticky-balls/) - USD 3.40/set, MOQ 180, 36/carton, 0.162 CBM per carton
 
-### Pretend Play Toys (9 items)
+### Pretend Play Toys (10 items)
 
 - [Magnetic Cut Fruit Picnic Box, 25 Pieces](https://kidtoycn.com/products/magnetic-cut-fruit-picnic-box-25-pieces/) - USD 5.96/set, MOQ 72, 24/carton, 0.243 CBM per carton
 - [Spraying Kitchen, 103 cm, 110 Pieces](https://kidtoycn.com/products/spraying-kitchen-103cm-110-pieces/) - USD 20.96/pc, MOQ 20, 4/carton, 0.186 CBM per carton
@@ -191,6 +191,7 @@ One line per sellable item: FOB unit price in USD, MOQ, units per export carton,
 - [Mini Seafood Restaurant Stall, 47 Pieces](https://kidtoycn.com/products/mini-seafood-restaurant-stall-47-pieces/) - USD 4.92/pc, MOQ 120, 24/carton, 0.187 CBM per carton
 - [Spraying Kitchen 106 cm, 118 pcs, Misting Rice Cooker](https://kidtoycn.com/products/spraying-kitchen-106cm-118-pieces/) - USD 23.76/pc, MOQ 20, 4/carton, 0.184 CBM per carton
 - [Spraying Kitchen 88 cm, 69 pcs, Green or Pink](https://kidtoycn.com/products/spraying-kitchen-88cm-69-pieces-green-pink/) - USD 11.36/pc, MOQ 40, 8/carton, 0.248 CBM per carton
+- [Dinosaur Water Play Table, 45 pcs, Spray Tower](https://kidtoycn.com/products/dinosaur-water-play-table-45-pcs-spray-tower/) - USD 10.96/set, MOQ 40, 8/carton, 0.188 CBM per carton
 
 <!-- PRODUCT-INDEX:END -->
 
