@@ -51,6 +51,7 @@ export const GUIDE_MAP: Record<string, GuideLink[]> = {
     { slug: 'carton-drop-test-and-crushed-boxes', title: 'Drop tests and crushed cartons' },
   ],
   'baby-toys': [
+    { slug: 'bath-toys-pumps-seals-and-returns', title: 'Bath toys: seals and returns' },
     { slug: 'toy-age-grading-explained', title: 'Age grading: what 18M+ actually means' },
     { slug: 'toy-safety-labeling-requirements', title: 'What has to be on the label' },
     { slug: 'battery-toys-un383-air-freight', title: 'UN38.3 for battery toys, in plain terms' },
@@ -59,6 +60,7 @@ export const GUIDE_MAP: Record<string, GuideLink[]> = {
     { slug: 'hs-code-9503-toy-import-duty', title: 'How toy import duty is calculated' },
   ],
   'sport-toys': [
+    { slug: 'tabletop-sports-games-buyers-checklist', title: 'Tabletop sports: buyer checklist' },
     { slug: 'toy-age-grading-explained', title: 'Age grading: what the number actually means' },
     { slug: 'battery-toys-un383-air-freight', title: 'UN38.3 for battery toys, in plain terms' },
     { slug: 'wholesale-toy-price-points-by-channel', title: 'Price points by sales channel' },
@@ -67,6 +69,7 @@ export const GUIDE_MAP: Record<string, GuideLink[]> = {
     { slug: 'toy-safety-labeling-requirements', title: 'What has to be on the label' },
   ],
   'pretend-play-toys': [
+    { slug: 'water-tables-manual-vs-battery-pump', title: 'Manual or battery water table?' },
     { slug: 'toy-age-grading-explained', title: 'Age grading: what the number actually means' },
     { slug: 'toy-safety-labeling-requirements', title: 'What has to be on the label' },
     { slug: 'wholesale-toy-price-points-by-channel', title: 'Price points by sales channel' },
