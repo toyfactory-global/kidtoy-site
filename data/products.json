@@ -8240,6 +8240,79 @@
       "seo_title": "4-in-1 Turtle Water Toy - Ring Toss and Ball Catch Sprinkler Wholesale",
       "unit": "pcs",
       "product_type": "Water game set"
+    },
+    {
+      "id": 200625,
+      "title": "Hose-Powered Animal Sprinkler for Kids, Turtle or Bird Water Spray Toy",
+      "handle": "hose-powered-animal-sprinkler-turtle-bird",
+      "body_html": "<p>A hose-powered sprinkler in two characters - a red or green bird, or a blue turtle - each with three wobbly spray heads on flexible tubes.</p>\n\n<h3>One mechanism, two characters</h3>\n<p>Same body, same valve, same three tubes: the only difference between the bird (6054A) and the turtle (6053A) is the moulding and the colour. They are listed together because they ship together - identical box, identical carton, identical price - and because a shop that takes one usually takes the other for the second facing. Order them mixed or single, the packing does not change.</p>\n\n<h3>Why the tubes move</h3>\n<p>Three flexible tubes stand up out of the body and each ends in a small animal head with its own jet. Water pressure makes them sway, so the spray wanders around the lawn instead of hitting one spot - which is what makes a child chase it rather than stand in it. The valve on the tail rotates to change the flow, and the plastic stake pushes into the grass so the toy stays upright when the hose is dragged.</p>\n\n<h3>Three steps to run it</h3>\n<p>Push the connector onto the hose, screw the collar onto the tail, rotate the valve, and push the stake in. The factory prints those three steps on the artwork because they are also the three support questions: which connector, how tight, and why it fell over. Nothing else to assemble and nothing to charge.</p>\n\n<h3>The carton that makes the price work</h3>\n<p>A 13 x 16.3 x 13.5 cm window box, 144 pieces to a 103.5 x 56 x 88 cm carton at 0.51 CBM, 22 kg gross and 20 kg net. The boxes tile six across, four deep and six high for an 81 percent fill: 0.0035 CBM and 0.14 kg net per piece, about 133 cartons to a 40HQ, roughly 19,150 pieces. MOQ 720 is five cartons at 2.55 CBM - a volume line, and the lowest unit cost in this group by a wide margin.</p>\n\n<h3>What to check before you print</h3>\n<p>The factory record does not carry an age grading for either character and the artwork pack shots do not show the box face, so confirm the age mark with us before it goes on your own carton. The assembled height is not recorded either - the tubes stand well above the body, so measure a sample if the height matters for your shelf or your photography.</p>\n\n<table class=\"w-full text-sm\">\n  <tbody>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Item No.</td><td>S200625 (bird) / S200624 (turtle)</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Factory No.</td><td>6054A (bird) / 6053A (turtle)</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Product Type</td><td>Hose-powered animal sprinkler</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Variants</td><td>Red bird, green bird, blue turtle - same price and packing</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Contents</td><td>Animal body x1, flexible spray tubes with animal heads x3, ground stake x1, hose connector x1</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Product Size</td><td>Not stated in the factory data - request a measured sample</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Age Grading</td><td>Not stated in the factory data - confirm with us before printing</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Power</td><td>None - runs on garden hose pressure, no batteries</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Package Type &amp; Size</td><td>Window box, 13 x 16.3 x 13.5 cm</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Export Carton Qty</td><td>144 pcs</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Carton Dimension</td><td>103.5 x 56 x 88 cm</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Carton Volume</td><td>0.51 CBM</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Carton Gross Weight</td><td>22 kg</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Carton Net Weight</td><td>20 kg</td></tr>\n  </tbody>\n</table>",
+      "vendor": "Kidtoy Factory",
+      "type": "Water sprinkler toy",
+      "tags": [
+        "water toys",
+        "sand toys",
+        "sprinkler",
+        "outdoor",
+        "garden",
+        "summer",
+        "hose",
+        "animal"
+      ],
+      "price": 1.66,
+      "compare_at_price": 0,
+      "images": [
+        {
+          "src": "/images/200625.webp"
+        },
+        {
+          "src": "/images/200625-1.webp"
+        },
+        {
+          "src": "/images/200625-2.webp"
+        },
+        {
+          "src": "/images/200625-3.webp"
+        },
+        {
+          "src": "/images/200625-4.webp"
+        },
+        {
+          "src": "/images/200625-5.webp"
+        },
+        {
+          "src": "/images/200625-6.webp"
+        },
+        {
+          "src": "/images/200625-7.webp"
+        }
+      ],
+      "variants": [
+        {
+          "sku": "S200625-GR",
+          "title": "Green bird (6054A)",
+          "price": 1.66,
+          "image": "/images/200625.webp"
+        },
+        {
+          "sku": "S200625-RD",
+          "title": "Red bird (6054A)",
+          "price": 1.66,
+          "image": "/images/200625-1.webp"
+        },
+        {
+          "sku": "S200624-BL",
+          "title": "Blue turtle (6053A)",
+          "price": 1.66,
+          "image": "/images/200625-5.webp"
+        }
+      ],
+      "collections": [
+        "water-sand-toys"
+      ],
+      "moq": 720,
+      "seo_title": "Hose-Powered Animal Sprinkler - Turtle or Bird Water Toy Wholesale",
+      "unit": "pcs",
+      "product_type": "Water sprinkler toy"
     }
   ],
   "collections": [
