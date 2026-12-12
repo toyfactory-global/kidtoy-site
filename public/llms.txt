@@ -10,7 +10,7 @@
 - Location: Chenghai District, Shantou, Guangdong, China
 - Facility: 5,000 m² manufacturing site in Chenghai, the toy production cluster of Guangdong
 - Business model: B2B wholesale, factory direct. OEM (build to buyer specification) and ODM (buyer selects from existing moulds, factory applies their branding)
-- Catalogue size: 146 product lines across 9 categories
+- Catalogue size: 147 product lines across 9 categories
 - Minimum order quantity: from 20 pcs on selected items; the range is 20–576 pcs depending on the item and the packaging
 - FOB price range: USD 0.83–24.80 per piece across the current catalogue
 - Safety standards referenced: CE, EN71, ASTM, CPSIA. Testing scope is item-specific
@@ -30,12 +30,12 @@
 - [Baby toys](https://kidtoycn.com/collections/baby-toys/): air-powered push-along crocodiles with floating ball, lights and music, graded 18M+ for first-year play — 9 lines
 - [Sport toys](https://kidtoycn.com/collections/sport-toys/): indoor boxing targets and rebound trainers for children, with speed settings, lights and Bluetooth audio — 5 lines
 - [Pretend play toys](https://kidtoycn.com/collections/pretend-play-toys/): role-play kits in carry cases, including magnetic cut fruit and table service sets — 12 lines
-- [Water & sand toys](https://kidtoycn.com/collections/water-sand-toys/): splash fishing water tables with a reel rod, scoop strainer and floating fish, packed flat for freight — 6 lines
+- [Water & sand toys](https://kidtoycn.com/collections/water-sand-toys/): splash fishing water tables with a reel rod, scoop strainer and floating fish, packed flat for freight — 7 lines
 - [Full catalogue](https://kidtoycn.com/collections/all/)
 
 <!-- PRODUCT-INDEX:START -->
 
-## Product index (146 items)
+## Product index (147 items)
 
 One line per sellable item: FOB unit price in USD, MOQ, units per export carton, carton CBM recorded for that item. Every line links to the product page that carries the full spec table.
 
@@ -203,7 +203,7 @@ One line per sellable item: FOB unit price in USD, MOQ, units per export carton,
 - [Manual Water Park Table, 38 pcs, Hand Pump](https://kidtoycn.com/products/manual-water-park-table-38-pcs-hand-pump/) - USD 7.16/set, MOQ 40, 8/carton, 0.146 CBM per carton
 - [Kids Vanity Sink Set, Press Faucet, 31 pcs](https://kidtoycn.com/products/kids-vanity-sink-set-press-faucet-31-pcs/) - USD 7.16/set, MOQ 72, 24/carton, 0.37 CBM per carton
 
-### Water & Sand Toys (6 items)
+### Water & Sand Toys (7 items)
 
 - [Splash Fishing Water Table, 45 cm Toddler Play Table with Rod and 3 Fish](https://kidtoycn.com/products/splash-fishing-water-table-45cm-rod-3-fish/) - USD 6.60/pc, MOQ 90, 18/carton, 0.24 CBM per carton
 - [Splash Fishing Oval Water Table, 42 cm Toddler Play Table with Reel Rod](https://kidtoycn.com/products/splash-fishing-oval-water-table-42cm-reel-rod/) - USD 5.60/pc, MOQ 90, 18/carton, 0.2 CBM per carton
@@ -211,6 +211,7 @@ One line per sellable item: FOB unit price in USD, MOQ, units per export carton,
 - [Funny Water Fishing Basin, Bathtub Play Set with Pouring Tap and Bear](https://kidtoycn.com/products/funny-water-fishing-basin-tap-bear-2-rods/) - USD 4.84/pc, MOQ 60, 12/carton, 0.142 CBM per carton
 - [Water Spray Frog Sprinkler, Hose-Powered Outdoor Toy with 8 Spray Tubes](https://kidtoycn.com/products/water-spray-frog-sprinkler-hose-powered-8-tubes/) - USD 3.28/pc, MOQ 360, 72/carton, 0.38 CBM per carton
 - [2-in-1 Water Spray Frog with Ball Catch Game, Hose Sprinkler and 2 Scoops](https://kidtoycn.com/products/water-spray-frog-ball-catch-game-hose-sprinkler/) - USD 4.54/pc, MOQ 180, 36/carton, 0.31 CBM per carton
+- [4-in-1 Turtle Water Toy, Ring Toss and Ball Catch Sprinkler with 2 Rackets](https://kidtoycn.com/products/4-in-1-turtle-water-toy-ring-toss-ball-catch/) - USD 8.86/pc, MOQ 120, 24/carton, 0.393 CBM per carton
 
 <!-- PRODUCT-INDEX:END -->
 
