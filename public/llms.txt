@@ -10,7 +10,7 @@
 - Location: Chenghai District, Shantou, Guangdong, China
 - Facility: 5,000 m² manufacturing site in Chenghai, the toy production cluster of Guangdong
 - Business model: B2B wholesale, factory direct. OEM (build to buyer specification) and ODM (buyer selects from existing moulds, factory applies their branding)
-- Catalogue size: 136 product lines across 8 categories
+- Catalogue size: 137 product lines across 8 categories
 - Minimum order quantity: from 20 pcs on selected items; the range is 20–576 pcs depending on the item and the packaging
 - FOB price range: USD 0.83–24.80 per piece across the current catalogue
 - Safety standards referenced: CE, EN71, ASTM, CPSIA. Testing scope is item-specific
@@ -22,7 +22,7 @@
 
 ## Product categories
 
-- [Bubble toys](https://kidtoycn.com/collections/bubble-toys/): electric bubble machines and bubble guns (dinosaur egg, sunflower, cartoon wands, multi-hole blowers) — 15 lines
+- [Bubble toys](https://kidtoycn.com/collections/bubble-toys/): electric bubble machines and bubble guns (dinosaur egg, sunflower, cartoon wands, multi-hole blowers) — 16 lines
 - [Water guns](https://kidtoycn.com/collections/water-guns/): battery-powered electric water blasters and bubble/water combos — 11 lines
 - [STEM toys](https://kidtoycn.com/collections/stem-toys/): soft sensory construction blocks, gel craft kits, touch-reactive music toys, face-changing cube games, handheld rhythm pads, electronic XO chess, magic sets, tabletop football games, buildable robot kits, app and voice control robots, engineering vehicle sets, bluetooth speaker builds, desert rescue robot sets, dinosaur robot builds — 27 lines
 - [Kids makeup](https://kidtoycn.com/collections/kids-makeup/): washable cosmetics, nail art, craft boxes and pretend-play beauty cases, DIY beading machines and charm jewellery boxes, nail art dressing tables and beaded dressing tables and charm jewellery tins and three-tier aluminium cases and plush bag sets and light-up drawing board sets and trolley cases makeup handbags and charm jewellery display boxes and beaded designer boxes and unicorn and butterfly makeup cases — 40 lines
@@ -34,7 +34,7 @@
 
 <!-- PRODUCT-INDEX:START -->
 
-## Product index (136 items)
+## Product index (137 items)
 
 One line per sellable item: FOB unit price in USD, MOQ, units per export carton, carton CBM recorded for that item. Every line links to the product page that carries the full spec table.
 
@@ -95,7 +95,7 @@ One line per sellable item: FOB unit price in USD, MOQ, units per export carton,
 - [Nail Art Studio Set, Fan Dryer, Gems & 3 Polishes](https://kidtoycn.com/products/nail-art-studio-set-dryer-gems-polishes/) - USD 3.90/SET, MOQ 108, 36/carton, 0.203 CBM per carton
 - [Electric Princess Wings, Mist, Lights & Music](https://kidtoycn.com/products/electric-princess-wings-mist-lights-music/) - USD 9.16/SET, MOQ 108, 36/carton, 0.325 CBM per carton
 
-### Premium Bubble Toys (15 items)
+### Premium Bubble Toys (16 items)
 
 - [Cactus Bubble Machine, Electric with LED & Music](https://kidtoycn.com/products/wholesale-cactus-bubble-machine-toy-automatic-electric-bubble-blower-with-light-music/) - USD 3.42/pc, MOQ 96, 48/carton, 0.225 CBM per carton
 - [Wholesale Cartoon Bubble Gun, Automatic Outdoor](https://kidtoycn.com/products/wholesale-cartoon-bubble-gun-automatic-electric-bubble-blower-for-kids-outdoor-play-safe-summer-toy/) - USD 1.82/pc, MOQ 216, 72/carton, 0.146 CBM per carton
@@ -112,6 +112,7 @@ One line per sellable item: FOB unit price in USD, MOQ, units per export carton,
 - [Electric LED Shark Bubble Wand, 27 cm](https://kidtoycn.com/products/electric-led-shark-bubble-wand-27cm/) - USD 1.46/pc, MOQ 216, 72/carton, 0.21 CBM per carton
 - [Electric Train Bubble Wand with LED Light](https://kidtoycn.com/products/electric-train-bubble-wand-with-led-light/) - USD 1.56/pc, MOQ 216, 72/carton, 0.16 CBM per carton
 - [Bluetooth Karaoke Microphone Bubble Machine, Jazz Drum Stand, 116 cm](https://kidtoycn.com/products/bluetooth-karaoke-microphone-bubble-machine-jazz-drum-stand/) - USD 13.98/pc, MOQ 60, 12/carton, 0.275 CBM per carton
+- [Speakers Bubble Machine, Bluetooth Karaoke Mic with Shoulder Strap Recorder](https://kidtoycn.com/products/bluetooth-speakers-bubble-machine-karaoke-mic-shoulder-strap/) - USD 13.98/pc, MOQ 60, 12/carton, 0.255 CBM per carton
 
 ### STEM Toys (27 items)
 
