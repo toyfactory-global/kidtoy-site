@@ -10,7 +10,7 @@
 - Location: Chenghai District, Shantou, Guangdong, China
 - Facility: 5,000 m² manufacturing site in Chenghai, the toy production cluster of Guangdong
 - Business model: B2B wholesale, factory direct. OEM (build to buyer specification) and ODM (buyer selects from existing moulds, factory applies their branding)
-- Catalogue size: 138 product lines across 8 categories
+- Catalogue size: 139 product lines across 8 categories
 - Minimum order quantity: from 20 pcs on selected items; the range is 20–576 pcs depending on the item and the packaging
 - FOB price range: USD 0.83–24.80 per piece across the current catalogue
 - Safety standards referenced: CE, EN71, ASTM, CPSIA. Testing scope is item-specific
@@ -25,7 +25,7 @@
 - [Bubble toys](https://kidtoycn.com/collections/bubble-toys/): electric bubble machines and bubble guns (dinosaur egg, sunflower, cartoon wands, multi-hole blowers) — 16 lines
 - [Water guns](https://kidtoycn.com/collections/water-guns/): battery-powered electric water blasters and bubble/water combos — 11 lines
 - [STEM toys](https://kidtoycn.com/collections/stem-toys/): soft sensory construction blocks, gel craft kits, touch-reactive music toys, face-changing cube games, handheld rhythm pads, electronic XO chess, magic sets, tabletop football games, buildable robot kits, app and voice control robots, engineering vehicle sets, bluetooth speaker builds, desert rescue robot sets, dinosaur robot builds — 27 lines
-- [Kids makeup](https://kidtoycn.com/collections/kids-makeup/): washable cosmetics, nail art, craft boxes and pretend-play beauty cases, DIY beading machines and charm jewellery boxes, nail art dressing tables and beaded dressing tables and charm jewellery tins and three-tier aluminium cases and plush bag sets and light-up drawing board sets and trolley cases makeup handbags and charm jewellery display boxes and beaded designer boxes and unicorn and butterfly makeup cases — 41 lines
+- [Kids makeup](https://kidtoycn.com/collections/kids-makeup/): washable cosmetics, nail art, craft boxes and pretend-play beauty cases, DIY beading machines and charm jewellery boxes, nail art dressing tables and beaded dressing tables and charm jewellery tins and three-tier aluminium cases and plush bag sets and light-up drawing board sets and trolley cases makeup handbags and charm jewellery display boxes and beaded designer boxes and unicorn and butterfly makeup cases — 42 lines
 - [DOLLHOUSE](https://kidtoycn.com/collections/dollhouse/): flat-packed princess villa dollhouses from 64 to 493 pieces, with dolls, furniture, roof lights and glow-in-the-dark versions, sold by the carton — 18 lines
 - [Baby toys](https://kidtoycn.com/collections/baby-toys/): air-powered push-along crocodiles with floating ball, lights and music, graded 18M+ for first-year play — 8 lines
 - [Sport toys](https://kidtoycn.com/collections/sport-toys/): indoor boxing targets and rebound trainers for children, with speed settings, lights and Bluetooth audio — 5 lines
@@ -34,7 +34,7 @@
 
 <!-- PRODUCT-INDEX:START -->
 
-## Product index (138 items)
+## Product index (139 items)
 
 One line per sellable item: FOB unit price in USD, MOQ, units per export carton, carton CBM recorded for that item. Every line links to the product page that carries the full spec table.
 
@@ -52,7 +52,7 @@ One line per sellable item: FOB unit price in USD, MOQ, units per export carton,
 - [Auto-Fire Pistol Water Gun, Blink Muzzle, 40 Min Run](https://kidtoycn.com/products/auto-fire-pistol-water-gun-blink-muzzle/) - USD 2.16/pc, MOQ 288, 96/carton, 0.231 CBM per carton
 - [Electric Space Water Gun, Auto-Fire, 8m Range](https://kidtoycn.com/products/electric-space-water-gun-auto-fire/) - USD 3.60/pc, MOQ 108, 36/carton, 0.159 CBM per carton
 
-### Kids Makeup Sets (41 items)
+### Kids Makeup Sets (42 items)
 
 - [All-in-One Kids Makeup Set, Washable Bag + Jewelry](https://kidtoycn.com/products/all-in-one-kids-makeup-toy-washable-cosmetics-bag-jewelry-for-pretend-play-wholesale-bulk-order/) - USD 7.73/pc, MOQ 72
 - [DIY Kids Makeup Craft Box with Electric Nail Grinder](https://kidtoycn.com/products/diy-kids-makeup-craft-box-with-electric-nail-grinder/) - USD 9.15/pc, MOQ 72, carton 81.5 × 24 × 70 cm
@@ -95,6 +95,7 @@ One line per sellable item: FOB unit price in USD, MOQ, units per export carton,
 - [Nail Art Studio Set, Fan Dryer, Gems & 3 Polishes](https://kidtoycn.com/products/nail-art-studio-set-dryer-gems-polishes/) - USD 3.90/SET, MOQ 108, 36/carton, 0.203 CBM per carton
 - [Electric Princess Wings, Mist, Lights & Music](https://kidtoycn.com/products/electric-princess-wings-mist-lights-music/) - USD 9.16/SET, MOQ 108, 36/carton, 0.325 CBM per carton
 - [Butterfly Wings for Kids, Sound and Light Electric Flapping, DIY Assembly](https://kidtoycn.com/products/butterfly-wings-kids-sound-light-electric-flapping-diy/) - USD 6.96/pc, MOQ 150, 30/carton, 0.182 CBM per carton
+- [Iridescent Butterfly Wings for Kids, Light Up Electric Flapping, DIY Kit](https://kidtoycn.com/products/iridescent-butterfly-wings-light-up-electric-flapping-diy-kit/) - USD 5.96/pc, MOQ 180, 36/carton, 0.343 CBM per carton
 
 ### Premium Bubble Toys (16 items)
 
