@@ -10,7 +10,7 @@
 - Location: Chenghai District, Shantou, Guangdong, China
 - Facility: 5,000 m² manufacturing site in Chenghai, the toy production cluster of Guangdong
 - Business model: B2B wholesale, factory direct. OEM (build to buyer specification) and ODM (buyer selects from existing moulds, factory applies their branding)
-- Catalogue size: 140 product lines across 8 categories
+- Catalogue size: 141 product lines across 9 categories
 - Minimum order quantity: from 20 pcs on selected items; the range is 20–576 pcs depending on the item and the packaging
 - FOB price range: USD 0.83–24.80 per piece across the current catalogue
 - Safety standards referenced: CE, EN71, ASTM, CPSIA. Testing scope is item-specific
@@ -30,11 +30,12 @@
 - [Baby toys](https://kidtoycn.com/collections/baby-toys/): air-powered push-along crocodiles with floating ball, lights and music, graded 18M+ for first-year play — 9 lines
 - [Sport toys](https://kidtoycn.com/collections/sport-toys/): indoor boxing targets and rebound trainers for children, with speed settings, lights and Bluetooth audio — 5 lines
 - [Pretend play toys](https://kidtoycn.com/collections/pretend-play-toys/): role-play kits in carry cases, including magnetic cut fruit and table service sets — 12 lines
+- [Water & sand toys](https://kidtoycn.com/collections/water-sand-toys/): splash fishing water tables with a reel rod, scoop strainer and floating fish, packed flat for freight — 1 line
 - [Full catalogue](https://kidtoycn.com/collections/all/)
 
 <!-- PRODUCT-INDEX:START -->
 
-## Product index (140 items)
+## Product index (141 items)
 
 One line per sellable item: FOB unit price in USD, MOQ, units per export carton, carton CBM recorded for that item. Every line links to the product page that carries the full spec table.
 
@@ -201,6 +202,10 @@ One line per sellable item: FOB unit price in USD, MOQ, units per export carton,
 - [Dinosaur Water Play Table, 45 pcs, Spray Tower](https://kidtoycn.com/products/dinosaur-water-play-table-45-pcs-spray-tower/) - USD 10.96/set, MOQ 40, 8/carton, 0.188 CBM per carton
 - [Manual Water Park Table, 38 pcs, Hand Pump](https://kidtoycn.com/products/manual-water-park-table-38-pcs-hand-pump/) - USD 7.16/set, MOQ 40, 8/carton, 0.146 CBM per carton
 - [Kids Vanity Sink Set, Press Faucet, 31 pcs](https://kidtoycn.com/products/kids-vanity-sink-set-press-faucet-31-pcs/) - USD 7.16/set, MOQ 72, 24/carton, 0.37 CBM per carton
+
+### Water & Sand Toys (1 items)
+
+- [Splash Fishing Water Table, 45 cm Toddler Play Table with Rod and 3 Fish](https://kidtoycn.com/products/splash-fishing-water-table-45cm-rod-3-fish/) - USD 6.60/pc, MOQ 90, 18/carton, 0.24 CBM per carton
 
 <!-- PRODUCT-INDEX:END -->
 

@@ -7850,6 +7850,58 @@
       "seo_title": "Bear Karaoke Microphone - Toddler Sing-Along Toy, 18M+",
       "unit": "pcs",
       "product_type": "Toddler karaoke toy"
+    },
+    {
+      "id": 200583,
+      "title": "Splash Fishing Water Table, 45 cm Toddler Play Table with Rod and 3 Fish",
+      "handle": "splash-fishing-water-table-45cm-rod-3-fish",
+      "body_html": "<p>A 45 cm splash table with a working fishing rod, a scoop and three floating fish, packed flat in an 8.2 cm box.</p>\n\n<h3>Low enough for a toddler to reach into</h3>\n<p>The basin sits 25 cm off the floor on four grey legs, which is the height of a toddler kneeling at it rather than standing over it - the difference between a water toy that gets used and one that gets tipped. The tray is 45 x 31 cm, wide enough for two children to fish at the same time without arguing over space, and the moulded rim catches most of what gets splashed.</p>\n\n<h3>Fishing with a real reel</h3>\n<p>The rod is not a stick with a string: it has a green reel with a crank handle, so a child winds line in rather than dragging a fish across the water. Three fish float - orange, teal and blue - and the scoop strainer takes them out of the water as well as off the floor. Two different ways of catching the same fish is what keeps this in rotation after the first afternoon.</p>\n\n<h3>It packs flat because the legs come off</h3>\n<p>Four legs, one basin, and a box that is 8.2 cm deep instead of 25 cm tall. That is the whole logistics story: 47 x 8 x 31 cm per unit, eighteen to a 77 x 48 x 65 cm carton at 0.24 CBM, 23.5 kg gross and 22 kg net. The boxes tile the carton nine across, one deep and two high, filling about 87 percent of it - 0.0133 CBM and 1.22 kg net per piece, about 283 cartons to a 40HQ, roughly 5,090 pieces. MOQ 90 is five cartons, 1.2 CBM.</p>\n\n<h3>No batteries, no pump, nothing to fail</h3>\n<p>The rod, the reel and the scoop are all mechanical, and the table holds still water rather than circulating it, so there is no pump to clog and no cell to corrode. Nothing in this box stops working in a warehouse or on a shelf. The one thing to check before you print your carton is whether the water goes in from a tap at the top or has to be carried in a jug - the basin has no drain plug in the factory data, so a parent empties it by lifting one end.</p>\n\n<table class=\"w-full text-sm\">\n  <tbody>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Item No.</td><td>S200583</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Factory No.</td><td>HG-5076</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Product Type</td><td>Splash fishing water table</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Contents</td><td>Table basin x1, legs x4, fishing rod with reel x1, scoop strainer x1, floating fish x3</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Product Size</td><td>45 x 31 x 25 cm (assembled, from the factory artwork)</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Age Grading</td><td>3+ (printed on the box)</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Power</td><td>None - mechanical rod, reel and scoop, no batteries</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Package Type &amp; Size</td><td>Colour box with carry handle, 47 x 8 x 31 cm</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Export Carton Qty</td><td>18 pcs</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Carton Dimension</td><td>77 x 48 x 65 cm</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Carton Volume</td><td>0.24 CBM</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Carton Gross Weight</td><td>23.5 kg</td></tr>\n  <tr><td class=\"font-semibold text-navy py-1.5 pr-4\">Carton Net Weight</td><td>22 kg</td></tr>\n  </tbody>\n</table>",
+      "vendor": "Kidtoy Factory",
+      "type": "Water play table",
+      "tags": [
+        "water toys",
+        "sand toys",
+        "water table",
+        "fishing game",
+        "toddler",
+        "outdoor",
+        "beach",
+        "3+"
+      ],
+      "price": 6.6,
+      "compare_at_price": 0,
+      "images": [
+        {
+          "src": "/images/200583.webp"
+        },
+        {
+          "src": "/images/200583-1.webp"
+        },
+        {
+          "src": "/images/200583-2.webp"
+        },
+        {
+          "src": "/images/200583-3.webp"
+        },
+        {
+          "src": "/images/200583-4.webp"
+        }
+      ],
+      "variants": [
+        {
+          "sku": "S200583",
+          "title": "Teal / Grey",
+          "price": 6.6,
+          "image": "/images/200583.webp"
+        }
+      ],
+      "collections": [
+        "water-sand-toys"
+      ],
+      "moq": 90,
+      "seo_title": "Splash Fishing Water Table - 45 cm Toddler Play Table Wholesale",
+      "unit": "pcs",
+      "product_type": "Water play table"
     }
   ],
   "collections": [
@@ -7908,6 +7960,12 @@
       "handle": "pretend-play-toys",
       "body_html": "<p>Role-play sets built around one action a child can repeat: cutting, serving, stacking or filling. Every item here is a self-contained kit in its own carry case, so it travels to a restaurant table or a grandparent's house without losing half its pieces.</p>",
       "banner": "/images/posters/pretend-play-toys-banner.webp"
+    },
+    {
+      "id": 467021955314,
+      "title": "Water & Sand Toys",
+      "handle": "water-sand-toys",
+      "body_html": "<p>Tables, basins and beach sets for the two kinds of mess a parent will actually tolerate: water and sand. Everything in this group ships flat, assembles without tools and drains completely, because a toy that holds water has to be dry again by bedtime or it stops being used.</p>"
     }
   ]
 }
