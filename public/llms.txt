@@ -10,7 +10,7 @@
 - Location: Chenghai District, Shantou, Guangdong, China
 - Facility: 5,000 m² manufacturing site in Chenghai, the toy production cluster of Guangdong
 - Business model: B2B wholesale, factory direct. OEM (build to buyer specification) and ODM (buyer selects from existing moulds, factory applies their branding)
-- Catalogue size: 134 product lines across 8 categories
+- Catalogue size: 135 product lines across 8 categories
 - Minimum order quantity: from 20 pcs on selected items; the range is 20–576 pcs depending on the item and the packaging
 - FOB price range: USD 0.83–24.80 per piece across the current catalogue
 - Safety standards referenced: CE, EN71, ASTM, CPSIA. Testing scope is item-specific
@@ -28,13 +28,13 @@
 - [Kids makeup](https://kidtoycn.com/collections/kids-makeup/): washable cosmetics, nail art, craft boxes and pretend-play beauty cases, DIY beading machines and charm jewellery boxes, nail art dressing tables and beaded dressing tables and charm jewellery tins and three-tier aluminium cases and plush bag sets and light-up drawing board sets and trolley cases makeup handbags and charm jewellery display boxes and beaded designer boxes and unicorn and butterfly makeup cases — 40 lines
 - [DOLLHOUSE](https://kidtoycn.com/collections/dollhouse/): flat-packed princess villa dollhouses from 64 to 493 pieces, with dolls, furniture, roof lights and glow-in-the-dark versions, sold by the carton — 18 lines
 - [Baby toys](https://kidtoycn.com/collections/baby-toys/): air-powered push-along crocodiles with floating ball, lights and music, graded 18M+ for first-year play — 8 lines
-- [Sport toys](https://kidtoycn.com/collections/sport-toys/): indoor boxing targets and rebound trainers for children, with speed settings, lights and Bluetooth audio — 4 lines
+- [Sport toys](https://kidtoycn.com/collections/sport-toys/): indoor boxing targets and rebound trainers for children, with speed settings, lights and Bluetooth audio — 5 lines
 - [Pretend play toys](https://kidtoycn.com/collections/pretend-play-toys/): role-play kits in carry cases, including magnetic cut fruit and table service sets — 12 lines
 - [Full catalogue](https://kidtoycn.com/collections/all/)
 
 <!-- PRODUCT-INDEX:START -->
 
-## Product index (134 items)
+## Product index (135 items)
 
 One line per sellable item: FOB unit price in USD, MOQ, units per export carton, carton CBM recorded for that item. Every line links to the product page that carries the full spec table.
 
@@ -174,12 +174,13 @@ One line per sellable item: FOB unit price in USD, MOQ, units per export carton,
 - [Electric Dancing Octopus, Record & Repeat, USB](https://kidtoycn.com/products/electric-dancing-octopus-rechargeable-record-repeat/) - USD 5.50/pc, MOQ 180, 60/carton, 0.124 CBM per carton
 - [Electric Bath Frog, 4 Water Spray Modes, 3xAAA](https://kidtoycn.com/products/electric-bath-frog-water-spray-toy-4-modes/) - USD 3.90/pc, MOQ 180, 60/carton, 0.098 CBM per carton
 
-### Sport Toys (4 items)
+### Sport Toys (5 items)
 
 - [Dinosaur Boxing Target, Bluetooth Music, 4 Pads](https://kidtoycn.com/products/dinosaur-boxing-target-bluetooth-music-4-pads/) - USD 7.96/pc, MOQ 72, 24/carton, 0.163 CBM per carton
 - [Mecha Robot Boxing Target, 6 Pads, Bluetooth](https://kidtoycn.com/products/mecha-robot-boxing-target-6-pads-bluetooth/) - USD 11.20/pc, MOQ 72, 24/carton, 0.19 CBM per carton
 - [LED Cornhole Toss Game, 2 Targets, 12 Bean Bags](https://kidtoycn.com/products/led-cornhole-toss-game-2-targets-12-bean-bags/) - USD 13.40/set, MOQ 60, 12/carton, 0.141 CBM per carton
 - [Toss and Catch Paddle Game, 2 Paddles, 2 Sticky Balls](https://kidtoycn.com/products/toss-and-catch-paddle-game-2-paddles-2-sticky-balls/) - USD 3.40/set, MOQ 180, 36/carton, 0.162 CBM per carton
+- [Tabletop Soccer Game, 2-Player Desk Football with Slide Scoreboards](https://kidtoycn.com/products/tabletop-soccer-game-2-player-desk-football-slide-scoreboards/) - USD 3.64/pc, MOQ 120, 24/carton, 0.205 CBM per carton
 
 ### Pretend Play Toys (12 items)
 
