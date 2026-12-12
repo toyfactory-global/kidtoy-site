@@ -2,22 +2,101 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 ---
 
-<BaseLayout title="Shipping Policy" description="Kidtoy Factory shipping policy - international delivery options, lead times, and logistics for B2B wholesale orders.">
+<BaseLayout title="Shipping Policy - Sea, Air and Courier for Toy Orders" description="How we ship toy orders from Chenghai: sea, air and courier options, CBM maths, container loading, battery declarations, carton marking and the lead times behind both.">
   <section class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
     <h1 class="text-3xl sm:text-4xl font-extrabold text-navy mb-6">Shipping Policy</h1>
+    <p class="text-gray-600 leading-relaxed mb-8">Every order ships from Chenghai, Shantou. What decides your landed cost is not the freight rate on its own but the cubic volume of the cartons, so this page covers both: the three modes we use, and the numbers that make one order cheaper than another of the same value.</p>
+
     <div class="prose max-w-none text-gray-500 leading-relaxed space-y-4">
-      <h2 class="text-xl font-bold text-navy">Shipping Methods</h2>
+      <h2 class="text-xl font-bold text-navy">Shipping methods</h2>
+      <div class="overflow-x-auto">
+        <table class="w-full text-sm border-collapse">
+          <thead>
+            <tr class="text-left text-navy">
+              <th class="py-2 pr-4 border-b border-gray-200">Mode</th>
+              <th class="py-2 pr-4 border-b border-gray-200">Transit</th>
+              <th class="py-2 pr-4 border-b border-gray-200">Best for</th>
+              <th class="py-2 border-b border-gray-200">Catch</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="py-2 pr-4 align-top"><strong>Sea freight (FCL)</strong></td>
+              <td class="py-2 pr-4 align-top">20-30 days port to port</td>
+              <td class="py-2 pr-4 align-top">Bulk orders, 500+ pcs, full containers</td>
+              <td class="py-2 align-top">Cheapest per CBM; you carry the inventory</td>
+            </tr>
+            <tr>
+              <td class="py-2 pr-4 align-top"><strong>Sea freight (LCL)</strong></td>
+              <td class="py-2 pr-4 align-top">25-35 days, plus consolidation</td>
+              <td class="py-2 pr-4 align-top">First orders that do not fill a container</td>
+              <td class="py-2 align-top">Charged on volume with a minimum; more handling</td>
+            </tr>
+            <tr>
+              <td class="py-2 pr-4 align-top"><strong>Air freight</strong></td>
+              <td class="py-2 pr-4 align-top">7-10 business days</td>
+              <td class="py-2 pr-4 align-top">50-500 pcs, restocks, light high-value lines</td>
+              <td class="py-2 align-top">Priced on chargeable weight; cells need documents</td>
+            </tr>
+            <tr>
+              <td class="py-2 pr-4 align-top"><strong>Express (DHL/UPS/FedEx)</strong></td>
+              <td class="py-2 pr-4 align-top">3-7 business days</td>
+              <td class="py-2 pr-4 align-top">Samples and small orders</td>
+              <td class="py-2 align-top">Highest per kg; keep it to samples</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 class="text-xl font-bold text-navy mt-8">The number that sets your freight: CBM per unit</h2>
+      <p>Cartons are charged on cubic metres, not on weight, unless the goods are dense. To compare two quotes fairly, convert both to cubic metres per piece:</p>
+      <p class="bg-gray-50 border border-gray-200 rounded-lg px-4 py-3 text-sm text-navy font-mono">CBM per piece = carton CBM &divide; pieces per carton</p>
+      <p>Two examples from our own range, same container, very different result:</p>
       <ul class="list-disc pl-5 space-y-1">
-        <li><strong>Air Freight:</strong> 7-10 business days. Recommended for orders 50-500 pcs.</li>
-        <li><strong>Sea Freight:</strong> 20-30 business days. Best for bulk orders 500+ pcs.</li>
-        <li><strong>Express Courier (DHL/UPS/FedEx):</strong> 3-7 business days. Ideal for samples and small orders.</li>
+        <li>A 0.216 CBM carton holding 120 can robots is <strong>0.0018 CBM per piece</strong> - one 40HQ (about 68 CBM) carries roughly 37,700 pieces.</li>
+        <li>A 0.37 CBM carton holding 24 vanity sets is <strong>0.0154 CBM per piece</strong> - the same container carries about 4,390 pieces.</li>
       </ul>
-      <h2 class="text-xl font-bold text-navy mt-6">Processing Time</h2>
-      <p>Standard orders ship within 15-25 business days. Custom OEM orders require 25-40 business days. Samples ship within 2-3 business days.</p>
-      <h2 class="text-xl font-bold text-navy mt-6">Shipping Costs</h2>
-      <p>Shipping costs are calculated based on order volume, destination, and shipping method. Contact our team for a precise freight quote.</p>
-      <h2 class="text-xl font-bold text-navy mt-6">Tracking</h2>
-      <p>Tracking information is provided for all shipments once dispatched.</p>
+      <p>The container costs the same either way. That is why a bulky item can be cheaper per unit to buy and still more expensive to land, and why we publish carton dimensions, carton volume and pieces per carton on every product page rather than on request.</p>
+
+      <h2 class="text-xl font-bold text-navy mt-8">Container loading</h2>
+      <p>A 20GP holds about 28 CBM, a 40GP about 58 CBM and a 40HQ about 68 CBM of usable space. We load to roughly 85-90 percent of nominal volume because cartons never tile perfectly - expect 58-61 CBM of actual cargo in a 40HQ.</p>
+      <p>For a mixed order across categories, we will quote the carton count and CBM per line so you can see when a container is worth upgrading from LCL. Ask for the loading plan before you confirm; changing mode after production is where demurrage starts.</p>
+
+      <h2 class="text-xl font-bold text-navy mt-8">Batteries, liquids and magnets</h2>
+      <ul class="list-disc pl-5 space-y-1">
+        <li><strong>Loose cells in the box</strong> - most carriers require a declaration; some refuse them outright. We will tell you before production whether a line can ship by air with cells included.</li>
+        <li><strong>Built-in rechargeable cells</strong> - need a UN38.3 test summary and a battery declaration for air freight. Sea freight is simpler; ask us for the document set for the specific item.</li>
+        <li><strong>Liquids</strong> - bubble solution, paint, slime and cosmetics are restricted by air and by some sea consolidators. We ship them by sea as a rule.</li>
+        <li><strong>Magnets</strong> - strong magnets are classified for air. A magnetic fishing game is fine; a large neodymium set is not.</li>
+      </ul>
+
+      <h2 class="text-xl font-bold text-navy mt-8">Cartons and marking</h2>
+      <p>Standard marking is item number, colour, quantity per carton, gross and net weight, carton dimensions, made-in origin and your order number. If your warehouse scans the outer carton, send us the barcode spec and its position on the panel before the boxes are printed - reprinting cartons after production is charged in full.</p>
+      <p>Cartons over 23 kg gross are marked as a two-person lift. If your receiving rules cap the weight, tell us at quotation stage: changing the packing configuration later means new cartons and a new production run of packaging.</p>
+
+      <h2 class="text-xl font-bold text-navy mt-8">Processing and production time</h2>
+      <ul class="list-disc pl-5 space-y-1">
+        <li><strong>Samples:</strong> 2-3 business days from stock, longer if a colour or logo change is needed.</li>
+        <li><strong>Stock items:</strong> 15-25 business days after deposit and artwork approval.</li>
+        <li><strong>OEM / ODM:</strong> 25-40 business days, depending on tooling, printing and packaging.</li>
+        <li><strong>Chinese New Year:</strong> production stops for roughly three to four weeks. Orders confirmed after mid-November are usually scheduled after the holiday - plan backwards from your selling season, not from your order date.</li>
+      </ul>
+
+      <h2 class="text-xl font-bold text-navy mt-8">Tracking and documents</h2>
+      <p>We send the bill of lading or air waybill, packing list and invoice once the goods leave, and tracking for courier shipments at dispatch. Certificates of origin, and the test reports recorded against an item, are provided on request for the market you are selling into.</p>
+
+      <h2 class="text-xl font-bold text-navy mt-8">Read more</h2>
+      <ul class="list-disc pl-5 space-y-1">
+        <li><a class="text-navy underline" href="/blog/container-loading-calculation-cartons-cbm/">Container loading: cartons, CBM and how many fit</a></li>
+        <li><a class="text-navy underline" href="/blog/lcl-vs-fcl-toy-shipments/">LCL or FCL - which one for a first order</a></li>
+        <li><a class="text-navy underline" href="/blog/sea-vs-air-freight-toys/">Sea or air freight for toys</a></li>
+        <li><a class="text-navy underline" href="/blog/battery-toys-un383-air-freight/">UN38.3 and battery toys by air</a></li>
+        <li><a class="text-navy underline" href="/blog/carton-marking-requirements/">Carton marking requirements</a></li>
+        <li><a class="text-navy underline" href="/blog/pieces-per-carton-inner-box-configuration/">Pieces per carton and inner box configuration</a></li>
+        <li><a class="text-navy underline" href="/blog/incoterms-for-toy-importers/">Incoterms for toy importers</a></li>
+      </ul>
+
+      <p class="mt-8">Freight is quoted per order, because it depends on volume, destination and mode. Send us the items and quantities and we will return a CBM figure and a shipping option for each mode within one working day.</p>
     </div>
   </section>
 </BaseLayout>

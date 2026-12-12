@@ -12,6 +12,7 @@ export type GuideLink = { slug: string; title: string };
 
 export const GUIDE_MAP: Record<string, GuideLink[]> = {
   'water-guns': [
+    { slug: 'pieces-per-carton-inner-box-configuration', title: 'Pieces per carton and inner boxes' },
     { slug: 'electric-water-gun-specs-that-matter', title: 'Which water gun specs actually matter' },
     { slug: 'water-gun-tank-range-specs', title: 'Tank size, range and why the two conflict' },
     { slug: 'shipping-bubble-toys-batteries-liquids', title: 'Shipping: batteries, liquids and freight' },
@@ -28,6 +29,7 @@ export const GUIDE_MAP: Record<string, GuideLink[]> = {
     { slug: 'container-loading-calculation-cartons-cbm', title: 'How many cartons fit in a container' },
   ],
   'stem-toys': [
+    { slug: 'toy-test-list-abbreviations-explained', title: 'Reading a factory test list' },
     { slug: 'en71-vs-astm-f963-toy-certification', title: 'EN71 vs ASTM F963 vs CPSIA' },
     { slug: 'building-block-sets-piece-count-and-clutch', title: 'What piece count really costs' },
     { slug: 'rc-toys-frequency-range-and-battery-claims', title: 'Frequency, range and battery claims' },
