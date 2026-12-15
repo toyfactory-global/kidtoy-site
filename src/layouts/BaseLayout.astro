@@ -8,9 +8,12 @@ export interface Props {
   title?: string;
   description?: string;
   ogImage?: string;
+  // Page is not part of the indexable catalogue (the 404 page). Emits
+  // noindex instead of the site-wide index,follow directive.
+  noindex?: boolean;
 }
 
-const { title, description, ogImage } = Astro.props;
+const { title, description, ogImage, noindex = false } = Astro.props;
 // Append the brand only when the result still fits a search result. Google
 // truncates around 60 characters, so a 70-character page title plus an
 // 18-character suffix shows as a cut-off fragment — the suffix is the part that
@@ -59,8 +62,14 @@ const fullDesc = clampDesc(
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="robots" content="index, follow, max-image-preview:large" />
-    <meta name="googlebot" content="index, follow" />
+    {noindex ? (
+      <meta name="robots" content="noindex, follow" />
+    ) : (
+      <>
+        <meta name="robots" content="index, follow, max-image-preview:large" />
+        <meta name="googlebot" content="index, follow" />
+      </>
+    )}
     <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site).href} />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
