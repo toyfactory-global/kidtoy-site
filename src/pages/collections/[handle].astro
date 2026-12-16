@@ -196,17 +196,22 @@ if (cbmAvg && cartonsPer40) {
       <p class="text-sm text-gray-500 mb-5 max-w-3xl">
         {catProducts.length} items in this collection. MOQ, FOB price and carton data are the current figures for each SKU — enquiry for volume breaks above the standard quantity.
       </p>
-      <div class="overflow-x-auto rounded-xl border border-gray-100">
+      <div
+        class="range-scroll overflow-x-auto overflow-y-auto rounded-xl border border-gray-100"
+        tabindex="0"
+        role="region"
+        aria-label={`${catProducts.length}-item range table, scrollable`}
+      >
         <table class="w-full text-sm">
           <thead>
             <tr class="bg-navy text-white text-left">
-              <th class="px-4 py-3 font-bold whitespace-nowrap">Item</th>
-              <th class="px-4 py-3 font-bold whitespace-nowrap">Item No.</th>
-              <th class="px-4 py-3 font-bold whitespace-nowrap">MOQ</th>
-              <th class="px-4 py-3 font-bold whitespace-nowrap">FOB / pc</th>
-              <th class="px-4 py-3 font-bold whitespace-nowrap">Units / ctn</th>
-              <th class="px-4 py-3 font-bold whitespace-nowrap">Carton</th>
-              <th class="px-4 py-3 font-bold whitespace-nowrap">CBM</th>
+              <th class="sticky top-0 z-10 bg-navy px-4 py-3 font-bold whitespace-nowrap">Item</th>
+              <th class="sticky top-0 z-10 bg-navy px-4 py-3 font-bold whitespace-nowrap">Item No.</th>
+              <th class="sticky top-0 z-10 bg-navy px-4 py-3 font-bold whitespace-nowrap">MOQ</th>
+              <th class="sticky top-0 z-10 bg-navy px-4 py-3 font-bold whitespace-nowrap">FOB / pc</th>
+              <th class="sticky top-0 z-10 bg-navy px-4 py-3 font-bold whitespace-nowrap">Units / ctn</th>
+              <th class="sticky top-0 z-10 bg-navy px-4 py-3 font-bold whitespace-nowrap">Carton</th>
+              <th class="sticky top-0 z-10 bg-navy px-4 py-3 font-bold whitespace-nowrap">CBM</th>
             </tr>
           </thead>
           <tbody class="divide-y divide-gray-100">
@@ -226,6 +231,11 @@ if (cbmAvg && cartonsPer40) {
           </tbody>
         </table>
       </div>
+      {rows.length > 8 && (
+        <p class="hidden md:block text-xs text-gray-400 mt-2">
+          The table scrolls — {rows.length} items in this range, {Math.max(rows.length - 8, 1)} more below the fold.
+        </p>
+      )}
       {cbmAvg && (
         <p class="text-xs text-gray-400 mt-3">
           Cartons in this range average {cbmAvg.toFixed(3)} CBM, so a 40HQ at roughly {usableCbm} CBM usable holds about {cartonsPer40} cartons of a single line. Mixed loads run lower — ask for a loading plan built on your item list.
@@ -310,4 +320,31 @@ if (cbmAvg && cartonsPer40) {
       }))
     })} />
   </section>
+  <style>
+    /* Compact range table: header + 8 rows, the rest scrolls. */
+    .range-scroll {
+      scrollbar-width: thin;
+      scrollbar-color: #c3c9d1 transparent;
+    }
+    /* Cap the height only where rows are single-line; on phones the table
+       already scrolls sideways and rows grow, so a nested vertical scroll
+       would leave barely two rows visible. */
+    @media (min-width: 768px) {
+      .range-scroll {
+        max-height: 26rem;
+      }
+    }
+    .range-scroll::-webkit-scrollbar {
+      width: 10px;
+      height: 10px;
+    }
+    .range-scroll::-webkit-scrollbar-thumb {
+      background: #c3c9d1;
+      border-radius: 9999px;
+    }
+    .range-scroll::-webkit-scrollbar-track {
+      background: transparent;
+    }
+
+  </style>
 </BaseLayout>
