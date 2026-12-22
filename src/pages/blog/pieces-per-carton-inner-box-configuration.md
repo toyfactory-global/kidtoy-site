@@ -1,6 +1,6 @@
 ---
 layout: ../../layouts/BlogLayout.astro
-title: "Pieces Per Carton and Inner Boxes: What the Configuration Costs"
+title: "Pieces Per Carton and Inner Boxes: What It Costs"
 description: "Why 24 pcs per carton and 120 pcs per carton behave completely differently at retail: the per-unit packaging cost, the weight limit, the MOQ multiple and the container maths, using real cartons from our own range."
 date: "2026-12-12"
 related:
