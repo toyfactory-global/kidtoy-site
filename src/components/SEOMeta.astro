@@ -9,6 +9,11 @@ const { title, description, image } = Astro.props;
 // og:url must be the absolute address of THIS page, derived from the build
 // site so it can never drift from the canonical tag.
 const ogUrl = new URL(Astro.url.pathname, Astro.site ?? Astro.url.origin).href;
+// og:image must be an absolute URL — a root-relative path such as
+// /images/og-default.webp renders as a broken protocol-less value on some
+// scrapers, so resolve it against the site origin.
+const siteOrigin = (Astro.site ?? Astro.url.origin).toString().replace(/\/$/, '');
+const ogImage = image ? (image.startsWith('http') ? image : siteOrigin + image) : '';
 ---
 
 <title>{title}</title>
@@ -21,7 +26,7 @@ const ogUrl = new URL(Astro.url.pathname, Astro.site ?? Astro.url.origin).href;
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content={title} />
 <meta name="twitter:description" content={description} />
-{image && (<>
-  <meta property="og:image" content={image} />
-  <meta name="twitter:image" content={image} />
+{ogImage && (<>
+  <meta property="og:image" content={ogImage} />
+  <meta name="twitter:image" content={ogImage} />
 </>)}

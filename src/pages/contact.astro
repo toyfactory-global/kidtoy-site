@@ -3,55 +3,66 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 ---
 
 <BaseLayout title="Contact Us" description="Contact Kidtoy Factory for wholesale toy inquiries, OEM/ODM requests, and bulk pricing.">
-  <section class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+  <section class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
     <h1 class="text-3xl sm:text-4xl font-extrabold text-navy mb-4">Contact Us</h1>
-    <p class="text-gray-500 mb-10">Get in touch for wholesale inquiries, OEM/ODM requests, or bulk pricing.</p>
+    <p class="text-gray-600 mb-10 max-w-2xl">Get in touch for wholesale inquiries, OEM/ODM requests, or bulk pricing. We typically respond within 2 business hours.</p>
 
-    <div class="grid md:grid-cols-2 gap-10">
-      <div class="space-y-6">
+    <div class="grid md:grid-cols-5 gap-10 lg:gap-14">
+      <!-- Contact details -->
+      <div class="md:col-span-2 space-y-7">
         <div>
-          <h3 class="font-bold text-navy text-sm uppercase tracking-wide">WhatsApp</h3>
-          <a href="https://wa.me/8613715961913" target="_blank" rel="noopener" class="text-orange font-bold text-lg">+86 13715961913</a>
+          <h2 class="font-bold text-navy text-xs uppercase tracking-wider mb-1">Company</h2>
+          <p class="text-gray-600">Kidtoy Factory</p>
+          <p class="text-gray-500 text-sm">Toy manufacturer &amp; exporter, Chenghai — since 2001</p>
         </div>
         <div>
-          <h3 class="font-bold text-navy text-sm uppercase tracking-wide">Email</h3>
-          <p class="text-gray-500">hntoys6@sinuotoys.com</p>
+          <h2 class="font-bold text-navy text-xs uppercase tracking-wider mb-1">WhatsApp</h2>
+          <a href="https://wa.me/8613715961913" target="_blank" rel="noopener" class="text-orange font-bold text-lg">+86 137 1596 1913</a>
+          <p class="text-gray-500 text-sm">Fastest route — send a product photo or item number.</p>
         </div>
         <div>
-          <h3 class="font-bold text-navy text-sm uppercase tracking-wide">Address</h3>
-          <p class="text-gray-500">Chenghai District, Shantou, Guangdong, China</p>
+          <h2 class="font-bold text-navy text-xs uppercase tracking-wider mb-1">Email</h2>
+          <a href="mailto:hntoys6@sinuotoys.com" class="text-orange font-semibold hover:underline">hntoys6@sinuotoys.com</a>
+        </div>
+        <div>
+          <h2 class="font-bold text-navy text-xs uppercase tracking-wider mb-1">Address</h2>
+          <p class="text-gray-600">Chenghai District, Shantou, Guangdong, China</p>
+          <p class="text-gray-500 text-sm">Every order ships from Chenghai, Shantou.</p>
         </div>
       </div>
-      <div>
-        <div class="bg-gray-50 rounded-xl p-8">
-          <p class="text-navy font-extrabold text-xl mb-6 text-center">Send Us a Message</p>
-          <p class="text-gray-400 text-sm mb-6 text-center">We typically respond within 2 business hours</p>
-          <form action="/api/inquiry" method="POST" class="space-y-5">
+
+      <!-- Inquiry form -->
+      <div class="md:col-span-3">
+        <div class="bg-gray-50 rounded-xl p-6 sm:p-8">
+          <p class="text-navy font-extrabold text-xl mb-2">Send Us a Message</p>
+          <p class="text-gray-500 text-sm mb-6">Tell us the item numbers, target quantity and destination port — we reply with FOB pricing and carton data.</p>
+          <form action="/api/inquiry" method="POST" class="space-y-4">
             <input type="hidden" name="subject" value="New Inquiry from Kidtoycn.com" />
             <input type="hidden" name="from_name" value="Kidtoy Website Contact Form" />
-            <div class="grid grid-cols-1 gap-4">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <div>
-                <label class="text-xs font-bold text-gray-400 uppercase tracking-wider">Your Name</label>
-                <input type="text" name="name" required placeholder="Full Name" class="w-full px-4 py-3 bg-white border border-gray-200 focus:border-orange focus:outline-none rounded-lg font-semibold text-navy placeholder:text-gray-300" />
+                <label for="contact-name" class="block text-xs font-bold text-gray-600 uppercase tracking-wider mb-1">Your Name</label>
+                <input id="contact-name" type="text" name="name" required autocomplete="name" placeholder="Full name" class="w-full px-4 py-3 bg-white border border-gray-200 focus:border-orange focus:outline-none rounded-lg font-semibold text-navy placeholder:text-gray-400" />
               </div>
               <div>
-                <label class="text-xs font-bold text-gray-400 uppercase tracking-wider">Work Email</label>
-                <input type="email" name="email" required placeholder="you@company.com" class="w-full px-4 py-3 bg-white border border-gray-200 focus:border-orange focus:outline-none rounded-lg font-semibold text-navy placeholder:text-gray-300" />
+                <label for="contact-email" class="block text-xs font-bold text-gray-600 uppercase tracking-wider mb-1">Work Email</label>
+                <input id="contact-email" type="email" name="email" required autocomplete="email" placeholder="you@company.com" class="w-full px-4 py-3 bg-white border border-gray-200 focus:border-orange focus:outline-none rounded-lg font-semibold text-navy placeholder:text-gray-400" />
               </div>
             </div>
             <div>
-              <label class="text-xs font-bold text-gray-400 uppercase tracking-wider">Subject</label>
-              <input type="text" name="subject2" required placeholder="Bulk Order / OEM Customization" class="w-full px-4 py-3 bg-white border border-gray-200 focus:border-orange focus:outline-none rounded-lg font-semibold text-navy placeholder:text-gray-300" />
+              <label for="contact-subject" class="block text-xs font-bold text-gray-600 uppercase tracking-wider mb-1">Subject</label>
+              <input id="contact-subject" type="text" name="subject2" required placeholder="Bulk order / OEM customization" class="w-full px-4 py-3 bg-white border border-gray-200 focus:border-orange focus:outline-none rounded-lg font-semibold text-navy placeholder:text-gray-400" />
             </div>
             <div>
-              <label class="text-xs font-bold text-gray-400 uppercase tracking-wider">Order Quantity</label>
-              <input type="text" name="quantity" placeholder="e.g. 500 pcs / 1x20GP" class="w-full px-4 py-3 bg-white border border-gray-200 focus:border-orange focus:outline-none rounded-lg font-semibold text-navy placeholder:text-gray-300" />
+              <label for="contact-qty" class="block text-xs font-bold text-gray-600 uppercase tracking-wider mb-1">Order Quantity</label>
+              <input id="contact-qty" type="text" name="quantity" placeholder="e.g. 500 pcs / 1 x 20GP" class="w-full px-4 py-3 bg-white border border-gray-200 focus:border-orange focus:outline-none rounded-lg font-semibold text-navy placeholder:text-gray-400" />
             </div>
             <div>
-              <label class="text-xs font-bold text-gray-400 uppercase tracking-wider">Message</label>
-              <textarea name="message" required rows="5" placeholder="Tell us about your sourcing needs..." class="w-full px-4 py-3 bg-white border border-gray-200 focus:border-orange focus:outline-none rounded-lg font-semibold text-navy placeholder:text-gray-300 resize-none"></textarea>
+              <label for="contact-message" class="block text-xs font-bold text-gray-600 uppercase tracking-wider mb-1">Message</label>
+              <textarea id="contact-message" name="message" required rows="5" placeholder="Item numbers, quantity, destination port, any packaging or certification needs…" class="w-full px-4 py-3 bg-white border border-gray-200 focus:border-orange focus:outline-none rounded-lg font-semibold text-navy placeholder:text-gray-400 resize-y"></textarea>
             </div>
             <button type="submit" class="w-full bg-orange hover:bg-navy text-white py-4 rounded-lg font-bold text-base transition-colors">Send Message</button>
+            <p class="text-xs text-gray-500 text-center">Prefer chat? <a class="text-orange font-semibold hover:underline" href="https://wa.me/8613715961913" target="_blank" rel="noopener">Message us on WhatsApp</a> — send a photo of the item you need.</p>
           </form>
         </div>
       </div>

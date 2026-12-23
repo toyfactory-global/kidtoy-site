@@ -25,8 +25,8 @@ const money = (n: number) => '$' + n.toFixed(2);
 // Hero poster assets: the original V3.8 transparent PNGs. They are deliberately
 // the two categories with the widest price spread (makeup and water guns), so
 // the poster reads as a range rather than a single product.
-const heroMakeup = 'https://sc02.alicdn.com/kf/Af8923c1f621547b6ab6869248b119717w.png';
-const heroWaterGun = 'https://sc02.alicdn.com/kf/Aacb85bc4dfdb40438c391ee78e83a560B.png';
+const heroMakeup = '/images/hero-makeup.webp';
+const heroWaterGun = '/images/hero-watergun.webp';
 
 const faqs = [
   {
@@ -167,12 +167,12 @@ const faqs = [
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-12 items-center">
       <div class="grid grid-cols-2 gap-4 -skew-y-3">
         <div class="space-y-4">
-          <div class="h-44 bg-gray-100 rounded-xl overflow-hidden skew-y-3"><img src="https://sc01.alicdn.com/kf/H428b51622ec946f4932ed35bc5920addu.png" alt="Chenghai toy factory building" class="w-full h-full object-cover" loading="lazy" /></div>
-          <div class="h-44 bg-gray-100 rounded-xl overflow-hidden skew-y-3"><img src="https://sc01.alicdn.com/kf/H86381d3008dd4c6598369147d6676cd3V.png" alt="Toy production workshop" class="w-full h-full object-cover" loading="lazy" /></div>
+          <div class="h-44 bg-gray-100 rounded-xl overflow-hidden skew-y-3"><img src="/images/factory-building.webp" alt="Chenghai toy factory building" class="w-full h-full object-cover" loading="lazy" /></div>
+          <div class="h-44 bg-gray-100 rounded-xl overflow-hidden skew-y-3"><img src="/images/factory-workshop.webp" alt="Toy production workshop" class="w-full h-full object-cover" loading="lazy" /></div>
         </div>
         <div class="space-y-4 mt-8">
-          <div class="h-44 bg-gray-100 rounded-xl overflow-hidden skew-y-3"><img src="https://sc01.alicdn.com/kf/H6b5dd0979c984ccdb93d56d8b7799d670.png" alt="Assembly line" class="w-full h-full object-cover" loading="lazy" /></div>
-          <div class="h-44 bg-gray-100 rounded-xl overflow-hidden skew-y-3"><img src="https://sc01.alicdn.com/kf/H713c066d3f76416b92eedacf7add641eM.png" alt="Quality control inspection" class="w-full h-full object-cover" loading="lazy" /></div>
+          <div class="h-44 bg-gray-100 rounded-xl overflow-hidden skew-y-3"><img src="/images/factory-assembly.webp" alt="Assembly line" class="w-full h-full object-cover" loading="lazy" /></div>
+          <div class="h-44 bg-gray-100 rounded-xl overflow-hidden skew-y-3"><img src="/images/factory-qc.webp" alt="Quality control inspection" class="w-full h-full object-cover" loading="lazy" /></div>
         </div>
       </div>
       <div>

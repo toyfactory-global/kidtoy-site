@@ -267,7 +267,7 @@ const absoluteImage = (src) => (src?.startsWith('http') ? src : SITE + src);
 ---
 
 <BaseLayout title={product.seo_title || product.title} description={metaDescFinal} ogImage={absoluteImage(mainImage)}>
-  <article class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+  <article class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-12 pb-28 lg:pb-12">
     <nav class="text-sm text-gray-400 mb-8">
       <a href="/" class="hover:text-orange">Home</a> / 
       <a href="/collections/all/" class="hover:text-orange">Products</a> / 
@@ -279,14 +279,14 @@ const absoluteImage = (src) => (src?.startsWith('http') ? src : SITE + src);
       <div>
         <div class="relative">
           <div class="aspect-square bg-gray-50 rounded-2xl flex items-center justify-center overflow-hidden mb-4">
-            <img id="main-product-image" src={mainImage} alt={product.title} class="w-full h-full object-contain p-6" />
+            <img id="main-product-image" src={mainImage} alt={product.title} class="w-full h-full object-contain p-6" loading="eager" fetchpriority="high" decoding="async" />
           </div>
           {(() => {
             const allImages = [{ src: mainImage, alt: product.title }, ...detailImages];
             return (
               <div>
-                <button aria-label="Previous image" onclick="prevImage()" class="absolute left-2 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white/80 shadow-md flex items-center justify-center text-navy text-xl hover:bg-white transition-colors z-10">&#8249;</button>
-                <button aria-label="Next image" onclick="nextImage()" class="absolute right-2 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white/80 shadow-md flex items-center justify-center text-navy text-xl hover:bg-white transition-colors z-10">&#8250;</button>
+                <button aria-label="Previous image" onclick="prevImage()" class="absolute left-2 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-white/80 shadow-md flex items-center justify-center text-navy text-xl hover:bg-white transition-colors z-10">&#8249;</button>
+                <button aria-label="Next image" onclick="nextImage()" class="absolute right-2 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-white/80 shadow-md flex items-center justify-center text-navy text-xl hover:bg-white transition-colors z-10">&#8250;</button>
               </div>
             );
           })()}
@@ -315,14 +315,14 @@ const absoluteImage = (src) => (src?.startsWith('http') ? src : SITE + src);
               <span class="text-sm font-bold text-gray-500 uppercase tracking-wide">Standard MOQ ({product.moq || 'Bulk'}+)</span>
               <span class="text-2xl font-extrabold text-navy">{product.price > 0 ? `$${product.price.toFixed(2)}` : 'Price on Request'}<span class="text-sm font-bold text-gray-400">/Piece</span></span>
             </div>
-            <div class="flex items-center justify-between bg-orange-50 border border-orange-200 rounded-lg px-4 py-3.5">
+            <a href="#inquiry" class="flex items-center justify-between bg-orange-50 border border-orange-200 rounded-lg px-4 py-3.5 hover:border-orange hover:bg-orange-100 transition-colors">
               <span class="text-sm font-extrabold text-gray-800 uppercase tracking-wide">Bulk Discount</span>
               <span class="text-sm font-extrabold text-orange uppercase tracking-wide">Contact for Discount</span>
-            </div>
-            <div class="flex items-center justify-between bg-blue-50 border border-blue-100 rounded-lg px-4 py-3.5">
-              <span class="text-sm font-bold text-blue-400 uppercase tracking-wide">Container Load</span>
+            </a>
+            <a href="#inquiry" class="flex items-center justify-between bg-blue-50 border border-blue-100 rounded-lg px-4 py-3.5 hover:border-navy hover:bg-blue-100 transition-colors">
+              <span class="text-sm font-bold text-blue-600 uppercase tracking-wide">Container Load</span>
               <span class="text-sm font-extrabold text-navy uppercase tracking-wide">Best Price | Inquiry Now</span>
-            </div>
+            </a>
           </div>
         </div>
 
@@ -426,12 +426,16 @@ const absoluteImage = (src) => (src?.startsWith('http') ? src : SITE + src);
           </div>
         </div>
 
-        <!-- Description -->
-        <div class="prose prose-sm max-w-none text-gray-500 leading-relaxed">
-          <div set:html={product.body_html || ''} />
-        </div>
       </div>
     </div>
+
+    <!-- Full-width description. It used to sit in the right column, which left
+         the left half of the page empty from the gallery down. -->
+    <section class="mt-14 pt-10 border-t border-gray-100">
+      <div class="prose prose-sm max-w-none text-gray-600 leading-relaxed">
+        <div set:html={product.body_html || ''} />
+      </div>
+    </section>
 
     <!-- Product video. Self-hosted rather than embedded: the clip shows the item
          being played, which is the one thing a still photo cannot convey, and a
@@ -623,6 +627,14 @@ const absoluteImage = (src) => (src?.startsWith('http') ? src : SITE + src);
       </section>
     )}
   </article>
+
+  <!-- Sticky mobile CTA: on a phone the two contact buttons used to sit about
+       two screens down. Fixed to the bottom of the viewport below lg, and the
+       floating WhatsApp bubble is hidden while this bar is present. -->
+  <div class="product-sticky-cta lg:hidden fixed bottom-0 inset-x-0 z-40 bg-white/95 backdrop-blur border-t border-gray-200 px-3 py-2.5 flex gap-2 shadow-[0_-4px_12px_rgba(0,0,0,0.06)]">
+    <a href={`https://wa.me/8613715961913?text=Hello%2C%20I%20am%20interested%20in%20${encodeURIComponent(product.title)}%20(Item%20No.%3A%20${encodeURIComponent(productSku)})`} target="_blank" rel="noopener noreferrer" class="flex-1 bg-green-500 text-white text-center px-4 py-3 rounded-lg font-bold text-sm hover:bg-green-600 transition-colors">WhatsApp</a>
+    <a href="#inquiry" class="flex-1 bg-navy text-white text-center px-4 py-3 rounded-lg font-bold text-sm hover:bg-orange transition-colors">Request Quote</a>
+  </div>
 
   <script type="application/json" id="gallery-data" set:html={JSON.stringify(gallery)}></script>
   <script is:inline>

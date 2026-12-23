@@ -1,47 +1,68 @@
 ---
+import productsData from '../../data/products.json';
+
 /**
- * Nav model: four product categories (the commercial intent), then the three
- * sections a buyer needs before ordering — tools, guides, the factory — then the
- * contact CTA. Every page added in the LuxoPack pass has to be reachable from
- * here or from the footer, otherwise the integrity gate reports it as an orphan.
+ * Nav model: the nav was carrying 13 top-level links in a 64px bar, which forced
+ * the labels to wrap at 1024–1280px and left no breathing room next to the logo.
+ * The nine product ranges now live in one "Products" dropdown; the four
+ * sections a buyer needs before ordering — buyer type, guides, tools, the
+ * factory — stay visible, plus the contact CTA. Every page added in the
+ * LuxoPack pass has to be reachable from here or from the footer, otherwise
+ * the integrity gate reports it as an orphan.
  */
 const cats = [
   { href: '/collections/water-guns/', label: 'Water Guns' },
   { href: '/collections/kids-makeup/', label: 'Makeup' },
   { href: '/collections/bubble-toys/', label: 'Bubble' },
   { href: '/collections/stem-toys/', label: 'STEM' },
-  { href: '/collections/dollhouse/', label: 'DOLLHOUSE' },
-  { href: '/collections/baby-toys/', label: 'BABY' },
-  { href: '/collections/sport-toys/', label: 'SPORT' },
-  { href: '/collections/pretend-play-toys/', label: 'PRETEND' },
+  { href: '/collections/dollhouse/', label: 'Dollhouse' },
+  { href: '/collections/baby-toys/', label: 'Baby' },
+  { href: '/collections/sport-toys/', label: 'Sport' },
+  { href: '/collections/pretend-play-toys/', label: 'Pretend Play' },
+  { href: '/collections/water-sand-toys/', label: 'Water & Sand' },
 ];
+const totalProducts = productsData.products.length;
+
 const sections = [
-  { href: '/tools/', label: 'Tools' },
   { href: '/industries/', label: 'By Buyer' },
   { href: '/blog/', label: 'Guides' },
+  { href: '/tools/', label: 'Tools' },
   { href: '/factory/', label: 'Factory' },
 ];
 ---
 
 <header class="bg-white border-b border-gray-100 sticky top-0 z-50">
-  <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-16">
+  <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-16 relative">
     <a href="/" class="text-navy font-extrabold text-xl tracking-tight shrink-0">
       KIDTOY<span class="text-orange">FACTORY</span>
     </a>
 
-    <div class="hidden lg:flex items-center gap-5">
-      {cats.map((c) => (
-        <a href={c.href} class="text-sm font-semibold text-navy hover:text-orange transition-colors uppercase tracking-wide">{c.label}</a>
-      ))}
-      <span class="w-px h-5 bg-gray-200"></span>
+    <!-- Desktop nav: 5 items + CTA instead of 13 links -->
+    <div class="hidden lg:flex items-center gap-6">
+      <details class="relative group" id="products-menu">
+        <summary class="flex items-center gap-1 cursor-pointer list-none text-sm font-semibold text-navy hover:text-orange transition-colors uppercase tracking-wide [&::-webkit-details-marker]:hidden">
+          Products
+          <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" class="mt-px group-open:rotate-180 transition-transform" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg>
+        </summary>
+        <div class="absolute left-0 top-full mt-3 w-[420px] bg-white border border-gray-100 rounded-xl shadow-xl p-4">
+          <div class="grid grid-cols-2 gap-x-6 gap-y-1">
+            {cats.map((c) => (
+              <a href={c.href} class="block px-2 py-2 text-sm font-semibold text-navy hover:text-orange hover:bg-gray-50 rounded">{c.label}</a>
+            ))}
+          </div>
+          <a href="/collections/all/" class="mt-3 block border-t border-gray-100 pt-3 px-2 text-sm font-bold text-orange hover:underline">All {totalProducts} products →</a>
+        </div>
+      </details>
+
       {sections.map((s) => (
-        <a href={s.href} class="text-sm font-semibold text-navy hover:text-orange transition-colors uppercase tracking-wide">{s.label}</a>
+        <a href={s.href} class="text-sm font-semibold text-navy hover:text-orange transition-colors uppercase tracking-wide whitespace-nowrap">{s.label}</a>
       ))}
-      <a href="/contact/" class="ml-2 bg-navy text-white px-5 py-2 rounded text-sm font-bold hover:bg-orange transition-colors">CONTACT US</a>
+
+      <a href="/contact/" class="bg-navy text-white px-5 py-2 rounded text-sm font-bold hover:bg-orange transition-colors whitespace-nowrap">CONTACT US</a>
     </div>
 
-    <button class="lg:hidden text-navy" id="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
-      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
+    <button class="lg:hidden -mr-2.5 p-2.5 text-navy" id="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
     </button>
   </nav>
 
@@ -64,10 +85,21 @@ const sections = [
   (function () {
     var btn = document.getElementById('menu-toggle');
     var menu = document.getElementById('mobile-menu');
-    if (!btn || !menu) return;
-    btn.addEventListener('click', function () {
-      var open = menu.classList.toggle('hidden');
-      btn.setAttribute('aria-expanded', String(!open));
-    });
+    if (btn && menu) {
+      btn.addEventListener('click', function () {
+        var open = menu.classList.toggle('hidden');
+        btn.setAttribute('aria-expanded', String(!open));
+      });
+    }
+    // Close the products dropdown on outside click or Escape
+    var pm = document.getElementById('products-menu');
+    if (pm) {
+      document.addEventListener('click', function (e) {
+        if (pm.open && !pm.contains(e.target)) pm.open = false;
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && pm.open) { pm.open = false; pm.querySelector('summary').focus(); }
+      });
+    }
   })();
 </script>
