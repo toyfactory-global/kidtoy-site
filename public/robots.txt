@@ -2,38 +2,17 @@ User-agent: *
 Allow: /
 Disallow: /search
 
-# Allow AI crawlers for GEO/AEO visibility
-User-agent: GPTBot
-Allow: /
-
-User-agent: ClaudeBot
-Allow: /
-
-User-agent: Google-Extended
-Allow: /
-
+# AI crawlers.
+# Cloudflare prepends a managed block (Content-Signal: search=yes, ai-train=no)
+# that already disallows the training crawlers: GPTBot, ClaudeBot, CCBot,
+# Google-Extended, Bytespider, Amazonbot, meta-externalagent, Applebot-Extended,
+# Claude-Web and cohere-ai. Listing them here as "Allow" created two
+# contradictory rules for the same user agent, so this file only lists the
+# citation crawlers that Cloudflare's block does not touch.
 User-agent: PerplexityBot
 Allow: /
 
-User-agent: CCBot
-Allow: /
-
-User-agent: Bytespider
-Allow: /
-
-User-agent: Amazonbot
-Allow: /
-
-User-agent: meta-externalagent
-Allow: /
-
-User-agent: Applebot-Extended
-Allow: /
-
-User-agent: Claude-Web
-Allow: /
-
-User-agent: cohere-ai
+User-agent: OAI-SearchBot
 Allow: /
 
 Sitemap: https://kidtoycn.com/sitemap.xml
